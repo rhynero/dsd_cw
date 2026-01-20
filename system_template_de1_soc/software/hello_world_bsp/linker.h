@@ -4,7 +4,7 @@
  * Machine generated for CPU 'cpu' in SOPC Builder design 'first_nios2_system'
  * SOPC Builder design path: D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/system_template_de1_soc/first_nios2_system.sopcinfo
  *
- * Generated: Tue Jan 13 17:11:52 GMT 2026
+ * Generated: Tue Jan 20 16:57:16 GMT 2026
  */
 
 /*
@@ -65,9 +65,9 @@
  *
  */
 
-#define ONCHIP_MEM_REGION_BASE 0x8020
-#define ONCHIP_MEM_REGION_SPAN 20448
-#define RESET_REGION_BASE 0x8000
+#define ONCHIP_MEM_REGION_BASE 0x80020
+#define ONCHIP_MEM_REGION_SPAN 389088
+#define RESET_REGION_BASE 0x80000
 #define RESET_REGION_SPAN 32
 
 

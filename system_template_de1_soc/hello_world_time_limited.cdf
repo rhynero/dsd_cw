@@ -6,7 +6,7 @@ JedecChain;
 	P ActionCode(Ign)
 		Device PartName(SOCVHPS) MfrSpec(OpMask(0));
 	P ActionCode(Cfg)
-		Device PartName(5CSEMA5F31) Path("C:/Users/pangi/DSD_CW_RESOURCES/DSD_CW_Material_Students/DE1-SoC/system_template_de1_soc/") File("hello_world_time_limited.sof") MfrSpec(OpMask(1));
+		Device PartName(5CSEMA5F31) Path("D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/system_template_de1_soc/") File("hello_world_time_limited.sof") MfrSpec(OpMask(1));
 
 ChainEnd;
 

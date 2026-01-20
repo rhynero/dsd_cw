@@ -103,18 +103,18 @@ module first_nios2_system_cpu_cpu_ic_tag_module (
   parameter lpm_file = "UNUSED";
 
 
-  output  [ 13: 0] q;
+  output  [ 17: 0] q;
   input            clock;
-  input   [ 13: 0] data;
+  input   [ 17: 0] data;
   input   [  5: 0] rdaddress;
   input            rden;
   input   [  5: 0] wraddress;
   input            wren;
 
 
-wire    [ 13: 0] q;
-wire    [ 13: 0] ram_data;
-wire    [ 13: 0] ram_q;
+wire    [ 17: 0] q;
+wire    [ 17: 0] ram_data;
+wire    [ 17: 0] ram_q;
   assign q = ram_q;
   assign ram_data = data;
   altsyncram the_altsyncram
@@ -138,8 +138,8 @@ wire    [ 13: 0] ram_q;
            the_altsyncram.ram_block_type = "AUTO",
            the_altsyncram.rdcontrol_reg_b = "CLOCK0",
            the_altsyncram.read_during_write_mode_mixed_ports = "OLD_DATA",
-           the_altsyncram.width_a = 14,
-           the_altsyncram.width_b = 14,
+           the_altsyncram.width_a = 18,
+           the_altsyncram.width_b = 18,
            the_altsyncram.widthad_a = 6,
            the_altsyncram.widthad_b = 6;
 
@@ -372,17 +372,17 @@ module first_nios2_system_cpu_cpu_dc_tag_module (
   parameter lpm_file = "UNUSED";
 
 
-  output  [  7: 0] q;
+  output  [ 11: 0] q;
   input            clock;
-  input   [  7: 0] data;
+  input   [ 11: 0] data;
   input   [  5: 0] rdaddress;
   input   [  5: 0] wraddress;
   input            wren;
 
 
-wire    [  7: 0] q;
-wire    [  7: 0] ram_data;
-wire    [  7: 0] ram_q;
+wire    [ 11: 0] q;
+wire    [ 11: 0] ram_data;
+wire    [ 11: 0] ram_q;
   assign q = ram_q;
   assign ram_data = data;
   altsyncram the_altsyncram
@@ -405,8 +405,8 @@ wire    [  7: 0] ram_q;
            the_altsyncram.ram_block_type = "AUTO",
            the_altsyncram.rdcontrol_reg_b = "CLOCK0",
            the_altsyncram.read_during_write_mode_mixed_ports = "OLD_DATA",
-           the_altsyncram.width_a = 8,
-           the_altsyncram.width_b = 8,
+           the_altsyncram.width_a = 12,
+           the_altsyncram.width_b = 12,
            the_altsyncram.widthad_a = 6,
            the_altsyncram.widthad_b = 6;
 
@@ -1046,7 +1046,7 @@ module first_nios2_system_cpu_cpu_nios2_oci_xbrk (
   input            D_en;
   input            E_en;
   input            E_valid;
-  input   [ 14: 0] F_pc;
+  input   [ 18: 0] F_pc;
   input            M_en;
   input            clk;
   input            reset_n;
@@ -1070,7 +1070,7 @@ reg              M_xbrk_goto1;
 reg              M_xbrk_traceoff;
 reg              M_xbrk_traceon;
 reg              M_xbrk_trigout;
-wire    [ 16: 0] cpu_i_address;
+wire    [ 20: 0] cpu_i_address;
 wire             xbrk0_armed;
 wire             xbrk0_break_hit;
 wire             xbrk0_goto0_hit;
@@ -1302,7 +1302,7 @@ module first_nios2_system_cpu_cpu_nios2_oci_dbrk (
                                                  )
 ;
 
-  output  [ 16: 0] cpu_d_address;
+  output  [ 20: 0] cpu_d_address;
   output           cpu_d_read;
   output  [ 31: 0] cpu_d_readdata;
   output           cpu_d_wait;
@@ -1319,7 +1319,7 @@ module first_nios2_system_cpu_cpu_nios2_oci_dbrk (
   input            A_ctrl_st;
   input            A_en;
   input   [ 31: 0] A_ld_data;
-  input   [ 16: 0] A_mem_baddr;
+  input   [ 20: 0] A_mem_baddr;
   input   [ 31: 0] A_st_data;
   input            A_valid;
   input            clk;
@@ -1327,7 +1327,7 @@ module first_nios2_system_cpu_cpu_nios2_oci_dbrk (
   input            reset_n;
 
 
-wire    [ 16: 0] cpu_d_address;
+wire    [ 20: 0] cpu_d_address;
 wire             cpu_d_read;
 wire    [ 31: 0] cpu_d_readdata;
 wire             cpu_d_wait;
@@ -1524,7 +1524,7 @@ module first_nios2_system_cpu_cpu_nios2_oci_itrace (
   input            A_op_jmp;
   input            A_op_jmpi;
   input            A_op_ret;
-  input   [ 16: 0] A_pcb;
+  input   [ 20: 0] A_pcb;
   input            A_valid;
   input            clk;
   input            dbrk_traceoff;
@@ -1741,7 +1741,7 @@ module first_nios2_system_cpu_cpu_nios2_oci_dtrace (
   output  [ 35: 0] atm;
   output  [ 35: 0] dtm;
   input            clk;
-  input   [ 16: 0] cpu_d_address;
+  input   [ 20: 0] cpu_d_address;
   input            cpu_d_read;
   input   [ 31: 0] cpu_d_readdata;
   input            cpu_d_wait;
@@ -2878,12 +2878,12 @@ defparam first_nios2_system_cpu_cpu_ociram_sp_ram.lpm_file = "first_nios2_system
 defparam first_nios2_system_cpu_cpu_ociram_sp_ram.lpm_file = "first_nios2_system_cpu_cpu_ociram_default_contents.hex";
 `endif
 //synthesis translate_on
-  assign cfgrom_readdata = (MonAReg[4 : 2] == 3'd0)? 32'h00008020 :
-    (MonAReg[4 : 2] == 3'd1)? 32'h00001111 :
+  assign cfgrom_readdata = (MonAReg[4 : 2] == 3'd0)? 32'h00080020 :
+    (MonAReg[4 : 2] == 3'd1)? 32'h00001515 :
     (MonAReg[4 : 2] == 3'd2)? 32'h00440000 :
     (MonAReg[4 : 2] == 3'd3)? 32'h00000100 :
     (MonAReg[4 : 2] == 3'd4)? 32'h20000b0b :
-    (MonAReg[4 : 2] == 3'd5)? 32'h00008000 :
+    (MonAReg[4 : 2] == 3'd5)? 32'h00080000 :
     (MonAReg[4 : 2] == 3'd6)? 32'h00000000 :
     32'h00000000;
 
@@ -2972,7 +2972,7 @@ module first_nios2_system_cpu_cpu_nios2_oci (
   input            A_exc_active_no_crst;
   input   [ 31: 0] A_exc_addr;
   input   [ 31: 0] A_ld_data;
-  input   [ 16: 0] A_mem_baddr;
+  input   [ 20: 0] A_mem_baddr;
   input            A_op_beq;
   input            A_op_bge;
   input            A_op_bgeu;
@@ -2987,13 +2987,13 @@ module first_nios2_system_cpu_cpu_nios2_oci (
   input            A_op_jmp;
   input            A_op_jmpi;
   input            A_op_ret;
-  input   [ 16: 0] A_pcb;
+  input   [ 20: 0] A_pcb;
   input   [ 31: 0] A_st_data;
   input            A_valid;
   input            D_en;
   input            E_en;
   input            E_valid;
-  input   [ 14: 0] F_pc;
+  input   [ 18: 0] F_pc;
   input            M_en;
   input   [  8: 0] address_nxt;
   input   [  3: 0] byteenable_nxt;
@@ -3014,7 +3014,7 @@ reg     [  8: 0] address;
 wire    [ 35: 0] atm;
 wire    [ 31: 0] break_readreg;
 reg     [  3: 0] byteenable;
-wire    [ 16: 0] cpu_d_address;
+wire    [ 20: 0] cpu_d_address;
 wire             cpu_d_read;
 wire    [ 31: 0] cpu_d_readdata;
 wire             cpu_d_wait;
@@ -3479,7 +3479,7 @@ module first_nios2_system_cpu_cpu (
                                   )
 ;
 
-  output  [ 16: 0] d_address;
+  output  [ 20: 0] d_address;
   output  [  3: 0] d_byteenable;
   output           d_read;
   output           d_write;
@@ -3489,7 +3489,7 @@ module first_nios2_system_cpu_cpu (
   output           debug_mem_slave_waitrequest;
   output           debug_reset_request;
   output           dummy_ci_port;
-  output  [ 16: 0] i_address;
+  output  [ 20: 0] i_address;
   output           i_read;
   input            clk;
   input   [ 31: 0] d_readdata;
@@ -3509,9 +3509,9 @@ module first_nios2_system_cpu_cpu (
   input            reset_req;
 
 
-reg     [ 16: 0] A_br_jmp_target_pcb;
-wire    [ 16: 0] A_br_jmp_target_pcb_nxt;
-reg     [ 16: 0] A_br_taken_baddr;
+reg     [ 20: 0] A_br_jmp_target_pcb;
+wire    [ 20: 0] A_br_jmp_target_pcb_nxt;
+reg     [ 20: 0] A_br_taken_baddr;
 wire             A_cancel;
 reg              A_cmp_result;
 reg              A_ctrl_a_not_src;
@@ -3648,8 +3648,6 @@ wire             A_ctrl_mem_dc_data_rd_nxt;
 reg              A_ctrl_mem_dc_tag_rd;
 wire             A_ctrl_mem_dc_tag_rd_nxt;
 wire             A_ctrl_mem_nxt;
-reg              A_ctrl_mul_lsw;
-wire             A_ctrl_mul_lsw_nxt;
 reg              A_ctrl_rd_ctl_reg;
 wire             A_ctrl_rd_ctl_reg_nxt;
 reg              A_ctrl_retaddr;
@@ -3715,14 +3713,14 @@ wire    [  7: 0] A_data_ram_ld_byte0_data;
 wire    [  7: 0] A_data_ram_ld_byte1_data;
 wire    [  7: 0] A_data_ram_ld_byte2_data;
 wire    [  7: 0] A_data_ram_ld_byte3_data;
-reg     [  5: 0] A_dc_actual_tag;
+reg     [  9: 0] A_dc_actual_tag;
 wire             A_dc_data_dcache_management_wr_en;
 wire             A_dc_data_st_wr_en;
 wire             A_dc_dc_addr_wb_inv_done_nxt;
 wire             A_dc_dc_addr_wb_inv_want_xfer;
 reg              A_dc_dcache_management_done;
 wire             A_dc_dcache_management_done_nxt;
-wire    [  5: 0] A_dc_desired_tag;
+wire    [  9: 0] A_dc_desired_tag;
 reg              A_dc_dirty;
 reg              A_dc_fill_active;
 wire             A_dc_fill_active_nxt;
@@ -3768,7 +3766,7 @@ reg              A_dc_wb_rd_data_first;
 wire             A_dc_wb_rd_data_first_nxt;
 reg              A_dc_wb_rd_data_starting;
 wire             A_dc_wb_rd_en;
-reg     [  5: 0] A_dc_wb_tag;
+reg     [  9: 0] A_dc_wb_tag;
 wire             A_dc_wb_update_av_writedata;
 reg              A_dc_wb_wr_active;
 wire             A_dc_wb_wr_active_nxt;
@@ -3820,7 +3818,7 @@ reg              A_exc_ext_intr;
 wire             A_exc_ext_intr_active;
 reg              A_exc_hbreak_pri1;
 wire             A_exc_hbreak_pri1_nxt;
-wire    [ 16: 0] A_exc_highest_pri_baddr;
+wire    [ 20: 0] A_exc_highest_pri_baddr;
 wire    [  4: 0] A_exc_highest_pri_cause_code;
 wire    [ 31: 0] A_exc_highest_pri_exc_id;
 reg              A_exc_illegal_inst_pri15;
@@ -3869,25 +3867,20 @@ wire    [ 31: 0] A_ld_data;
 wire             A_mem16;
 wire             A_mem32;
 wire             A_mem8;
-reg     [ 16: 0] A_mem_baddr;
+reg     [ 20: 0] A_mem_baddr;
 wire    [  1: 0] A_mem_baddr_byte_field;
 wire    [  5: 0] A_mem_baddr_line_field;
 wire    [  8: 0] A_mem_baddr_line_offset_field;
 wire    [  2: 0] A_mem_baddr_offset_field;
-wire    [  5: 0] A_mem_baddr_tag_field;
+wire    [  9: 0] A_mem_baddr_tag_field;
 wire             A_mem_bypass_pending;
 reg     [  3: 0] A_mem_byte_en;
 reg              A_mem_stall;
 wire             A_mem_stall_nxt;
 wire             A_mem_stall_start_nxt;
 wire             A_mem_stall_stop_nxt;
-wire    [ 14: 0] A_mem_waddr;
-wire    [ 14: 0] A_mem_waddr_phy;
-reg     [ 15: 0] A_mul_cell_p1;
-reg     [ 31: 0] A_mul_cell_p3;
-wire    [ 31: 0] A_mul_result;
-reg     [ 16: 0] A_mul_s1;
-wire    [ 17: 0] A_mul_s2;
+wire    [ 18: 0] A_mem_waddr;
+wire    [ 18: 0] A_mem_waddr_phy;
 wire             A_one_post_bret_inst_n;
 wire             A_op_add;
 wire             A_op_addi;
@@ -4016,14 +4009,14 @@ wire             A_op_wrprs;
 wire             A_op_xor;
 wire             A_op_xorhi;
 wire             A_op_xori;
-reg     [ 14: 0] A_pc;
-reg     [ 16: 0] A_pcb /* synthesis ALTERA_IP_DEBUG_VISIBLE = 1 */;
+reg     [ 18: 0] A_pc;
+reg     [ 20: 0] A_pcb /* synthesis ALTERA_IP_DEBUG_VISIBLE = 1 */;
 reg              A_pipe_flush;
-wire    [ 16: 0] A_pipe_flush_baddr;
-wire    [ 16: 0] A_pipe_flush_baddr_nxt;
+wire    [ 20: 0] A_pipe_flush_baddr;
+wire    [ 20: 0] A_pipe_flush_baddr_nxt;
 wire             A_pipe_flush_nxt;
-reg     [ 14: 0] A_pipe_flush_waddr;
-wire    [ 14: 0] A_pipe_flush_waddr_nxt;
+reg     [ 18: 0] A_pipe_flush_waddr;
+wire    [ 18: 0] A_pipe_flush_waddr_nxt;
 wire             A_refetch_required;
 reg              A_sel_data_master;
 wire             A_sel_dtcm;
@@ -4065,12 +4058,12 @@ wire             A_wrctl_status;
 reg     [  1: 0] D_bht_data;
 reg     [  7: 0] D_bht_ptr;
 wire             D_br_cond_pred_taken;
-wire    [  4: 0] D_br_offset_remaining;
+wire    [  8: 0] D_br_offset_remaining;
 wire    [ 19: 0] D_br_offset_sex;
 wire             D_br_pred_not_taken;
 wire             D_br_pred_taken;
-wire    [ 16: 0] D_br_taken_baddr;
-wire    [ 14: 0] D_br_taken_waddr;
+wire    [ 20: 0] D_br_taken_baddr;
+wire    [ 18: 0] D_br_taken_waddr;
 reg     [ 10: 0] D_br_taken_waddr_partial;
 wire    [  1: 0] D_compare_op;
 wire    [ 31: 0] D_control_reg_rddata_muxed;
@@ -4119,7 +4112,6 @@ wire             D_ctrl_logic;
 wire             D_ctrl_mem16;
 wire             D_ctrl_mem32;
 wire             D_ctrl_mem8;
-wire             D_ctrl_mul_lsw;
 wire             D_ctrl_rdprs;
 wire             D_ctrl_retaddr;
 wire             D_ctrl_rot;
@@ -4146,8 +4138,8 @@ wire    [  4: 0] D_dst_regnum;
 wire             D_en;
 wire             D_exc_inst_fetch;
 wire             D_exc_invalidates_inst_value;
-wire    [ 14: 0] D_extra_pc;
-wire    [ 16: 0] D_extra_pcb;
+wire    [ 18: 0] D_extra_pc;
+wire    [ 20: 0] D_extra_pcb;
 wire             D_ic_fill_ignore;
 reg              D_ic_fill_same_tag_line;
 wire             D_ic_fill_starting;
@@ -4176,8 +4168,8 @@ wire    [  1: 0] D_iw_memsz;
 wire    [  5: 0] D_iw_op;
 wire    [  5: 0] D_iw_opx;
 reg              D_iw_valid;
-wire    [ 16: 0] D_jmp_direct_target_baddr;
-wire    [ 14: 0] D_jmp_direct_target_waddr;
+wire    [ 20: 0] D_jmp_direct_target_baddr;
+wire    [ 18: 0] D_jmp_direct_target_waddr;
 reg              D_kill;
 wire    [  1: 0] D_logic_op;
 wire    [  1: 0] D_logic_op_raw;
@@ -4311,12 +4303,12 @@ wire             D_op_wrprs;
 wire             D_op_xor;
 wire             D_op_xorhi;
 wire             D_op_xori;
-reg     [ 14: 0] D_pc;
+reg     [ 18: 0] D_pc;
 wire    [  5: 0] D_pc_line_field;
 wire    [  2: 0] D_pc_offset_field;
-reg     [ 14: 0] D_pc_plus_one;
-wire    [  5: 0] D_pc_tag_field;
-wire    [ 16: 0] D_pcb;
+reg     [ 18: 0] D_pc_plus_one;
+wire    [  9: 0] D_pc_tag_field;
+wire    [ 20: 0] D_pcb;
 wire             D_raw_refetch;
 wire             D_rdprs_stall;
 reg              D_rdprs_stall_done;
@@ -4359,7 +4351,7 @@ wire             E_br_cond_pred_taken;
 wire    [  7: 0] E_br_cond_taken_history;
 wire             E_br_mispredict;
 wire             E_br_result;
-reg     [ 16: 0] E_br_taken_baddr;
+reg     [ 20: 0] E_br_taken_baddr;
 wire             E_cancel;
 wire             E_cmp_result;
 reg     [  1: 0] E_compare_op;
@@ -4469,8 +4461,6 @@ wire             E_ctrl_mem8_nxt;
 wire             E_ctrl_mem_data_access;
 wire             E_ctrl_mem_dc_data_rd;
 wire             E_ctrl_mem_dc_tag_rd;
-reg              E_ctrl_mul_lsw;
-wire             E_ctrl_mul_lsw_nxt;
 wire             E_ctrl_rd_ctl_reg;
 reg              E_ctrl_retaddr;
 wire             E_ctrl_retaddr_nxt;
@@ -4528,8 +4518,8 @@ wire             E_exc_illegal_inst_pri15;
 wire             E_exc_inst_fetch;
 wire             E_exc_trap_inst_pri15;
 wire             E_exc_unimp_inst_pri15;
-reg     [ 14: 0] E_extra_pc;
-wire    [ 16: 0] E_extra_pcb;
+reg     [ 18: 0] E_extra_pc;
+wire    [ 20: 0] E_extra_pcb;
 wire    [ 31: 0] E_fwd_reg_data;
 wire    [ 55: 0] E_inst;
 wire             E_is_opx_inst;
@@ -4561,13 +4551,13 @@ wire             E_lt;
 wire             E_mem16;
 wire             E_mem32;
 wire             E_mem8;
-wire    [ 16: 0] E_mem_baddr;
+wire    [ 20: 0] E_mem_baddr;
 wire    [  1: 0] E_mem_baddr_byte_field;
 wire             E_mem_baddr_corrupt;
 wire    [  5: 0] E_mem_baddr_line_field;
 wire    [  8: 0] E_mem_baddr_line_offset_field;
 wire    [  2: 0] E_mem_baddr_offset_field;
-wire    [  5: 0] E_mem_baddr_tag_field;
+wire    [  9: 0] E_mem_baddr_tag_field;
 wire             E_mem_bypass_non_io;
 wire    [  3: 0] E_mem_byte_en;
 wire             E_oci_sync_hbreak_req;
@@ -4698,8 +4688,8 @@ wire             E_op_wrprs;
 wire             E_op_xor;
 wire             E_op_xorhi;
 wire             E_op_xori;
-reg     [ 14: 0] E_pc;
-reg     [ 16: 0] E_pcb;
+reg     [ 18: 0] E_pc;
+reg     [ 20: 0] E_pcb;
 wire             E_rot_fill_bit;
 wire    [  7: 0] E_rot_left_mask;
 wire    [  7: 0] E_rot_mask;
@@ -4760,12 +4750,12 @@ wire             F_ctrl_src2_choose_imm;
 wire             F_ctrl_unsigned_lo_imm16;
 wire             F_en;
 wire    [  8: 0] F_ic_data_rd_addr_nxt;
-wire    [  5: 0] F_ic_desired_tag;
+wire    [  9: 0] F_ic_desired_tag;
 wire             F_ic_fill_same_tag_line;
 wire             F_ic_hit;
 wire    [ 31: 0] F_ic_iw;
-wire    [  5: 0] F_ic_tag_field;
-wire    [ 13: 0] F_ic_tag_rd;
+wire    [  9: 0] F_ic_tag_field;
+wire    [ 17: 0] F_ic_tag_rd;
 wire    [  5: 0] F_ic_tag_rd_addr_nxt;
 wire             F_ic_valid;
 wire    [  7: 0] F_ic_valid_bits;
@@ -4923,13 +4913,13 @@ wire             F_op_wrprs;
 wire             F_op_xor;
 wire             F_op_xorhi;
 wire             F_op_xori;
-reg     [ 14: 0] F_pc;
+reg     [ 18: 0] F_pc;
 wire    [  5: 0] F_pc_line_field;
-wire    [ 14: 0] F_pc_nxt;
-wire    [ 14: 0] F_pc_plus_one;
-wire    [  5: 0] F_pc_tag_field;
-wire    [ 16: 0] F_pcb;
-wire    [ 16: 0] F_pcb_nxt;
+wire    [ 18: 0] F_pc_nxt;
+wire    [ 18: 0] F_pc_plus_one;
+wire    [  9: 0] F_pc_tag_field;
+wire    [ 20: 0] F_pcb;
+wire    [ 20: 0] F_pcb_nxt;
 wire    [  4: 0] F_rf_rd_addr_a;
 wire    [  4: 0] F_rf_rd_addr_b;
 wire             F_sel_instruction_master;
@@ -4950,7 +4940,7 @@ wire             M_bht_wr_en_unfiltered;
 reg              M_br_actually_taken;
 reg     [  7: 0] M_br_cond_taken_history;
 reg              M_br_mispredict;
-reg     [ 16: 0] M_br_taken_baddr;
+reg     [ 20: 0] M_br_taken_baddr;
 reg              M_cmp_result;
 reg     [ 31: 0] M_control_reg_rddata;
 reg              M_ctrl_a_not_src;
@@ -5087,8 +5077,6 @@ wire             M_ctrl_mem_dc_data_rd_nxt;
 reg              M_ctrl_mem_dc_tag_rd;
 wire             M_ctrl_mem_dc_tag_rd_nxt;
 wire             M_ctrl_mem_nxt;
-reg              M_ctrl_mul_lsw;
-wire             M_ctrl_mul_lsw_nxt;
 reg              M_ctrl_rd_ctl_reg;
 wire             M_ctrl_rd_ctl_reg_nxt;
 reg              M_ctrl_retaddr;
@@ -5150,16 +5138,16 @@ wire             M_ctrl_wrctl_inst_nxt;
 wire             M_data_ram_ld_align_sign_bit;
 wire    [  1: 0] M_data_ram_ld_align_sign_bit_16;
 reg              M_data_ram_ld_align_sign_bit_16_hi;
-wire    [  5: 0] M_dc_actual_tag;
+wire    [  9: 0] M_dc_actual_tag;
 wire             M_dc_bypass_or_dcache_management;
-wire    [  5: 0] M_dc_desired_tag;
+wire    [  9: 0] M_dc_desired_tag;
 wire             M_dc_dirty;
 wire             M_dc_dirty_raw;
 wire             M_dc_hit;
 wire             M_dc_raw_hazard;
 wire    [ 31: 0] M_dc_rd_data;
 wire    [ 31: 0] M_dc_st_data;
-wire    [  7: 0] M_dc_tag_entry;
+wire    [ 11: 0] M_dc_tag_entry;
 wire             M_dc_tag_match;
 wire             M_dc_valid;
 wire             M_dc_want_fill;
@@ -5214,20 +5202,16 @@ wire             M_ld_align_sh8;
 wire             M_mem16;
 wire             M_mem32;
 wire             M_mem8;
-reg     [ 16: 0] M_mem_baddr;
+reg     [ 20: 0] M_mem_baddr;
 wire    [  1: 0] M_mem_baddr_byte_field;
 reg              M_mem_baddr_corrupt;
 wire    [  5: 0] M_mem_baddr_line_field;
 wire    [  8: 0] M_mem_baddr_line_offset_field;
 wire    [  2: 0] M_mem_baddr_offset_field;
-wire    [  5: 0] M_mem_baddr_tag_field;
+wire    [  9: 0] M_mem_baddr_tag_field;
 reg     [  3: 0] M_mem_byte_en;
-wire    [ 14: 0] M_mem_waddr;
-wire    [ 14: 0] M_mem_waddr_phy;
-wire    [ 31: 0] M_mul_cell_p1;
-wire    [ 31: 0] M_mul_cell_p2;
-wire    [ 31: 0] M_mul_cell_p3;
-wire    [ 16: 0] M_mul_s1;
+wire    [ 18: 0] M_mem_waddr;
+wire    [ 18: 0] M_mem_waddr_phy;
 wire             M_non_flushing_wrctl;
 reg              M_norm_intr_req;
 reg              M_oci_sync_hbreak_req;
@@ -5358,15 +5342,15 @@ wire             M_op_wrprs;
 wire             M_op_xor;
 wire             M_op_xorhi;
 wire             M_op_xori;
-reg     [ 14: 0] M_pc;
-reg     [ 14: 0] M_pc_plus_one;
-reg     [ 16: 0] M_pcb;
+reg     [ 18: 0] M_pc;
+reg     [ 18: 0] M_pc_plus_one;
+reg     [ 20: 0] M_pcb;
 reg              M_pipe_flush;
-wire    [ 16: 0] M_pipe_flush_baddr;
-wire    [ 16: 0] M_pipe_flush_baddr_nxt;
+wire    [ 20: 0] M_pipe_flush_baddr;
+wire    [ 20: 0] M_pipe_flush_baddr_nxt;
 wire             M_pipe_flush_nxt;
-reg     [ 14: 0] M_pipe_flush_waddr;
-wire    [ 14: 0] M_pipe_flush_waddr_nxt;
+reg     [ 18: 0] M_pipe_flush_waddr;
+wire    [ 18: 0] M_pipe_flush_waddr_nxt;
 wire    [ 31: 0] M_ram_rd_data;
 wire    [ 31: 0] M_rdctl_data;
 wire    [ 31: 0] M_rdctl_data_inst_result;
@@ -5399,7 +5383,7 @@ reg              M_src2_corrupt;
 reg     [ 31: 0] M_st_data;
 wire             M_st_writes_mem;
 wire             M_stall;
-reg     [ 16: 0] M_target_pcb;
+reg     [ 20: 0] M_target_pcb;
 wire             M_udtlb_refetch;
 wire             M_up_ex_mon_state_latest;
 wire             M_valid;
@@ -5409,10 +5393,10 @@ wire    [ 71: 0] M_vinst;
 wire             M_wr_dst_reg;
 reg              M_wr_dst_reg_from_E;
 wire    [ 31: 0] W_badaddr_reg;
-reg     [ 16: 0] W_badaddr_reg_baddr;
-wire    [ 16: 0] W_badaddr_reg_baddr_nxt;
+reg     [ 20: 0] W_badaddr_reg_baddr;
+wire    [ 20: 0] W_badaddr_reg_baddr_nxt;
 wire             W_badaddr_reg_baddr_wr_en;
-reg     [ 16: 0] W_br_taken_baddr;
+reg     [ 20: 0] W_br_taken_baddr;
 wire    [ 31: 0] W_bstatus_reg;
 reg              W_bstatus_reg_pie;
 wire             W_bstatus_reg_pie_inst_nxt;
@@ -5537,8 +5521,6 @@ wire             W_ctrl_mem8_nxt;
 reg              W_ctrl_mem_data_access;
 wire             W_ctrl_mem_data_access_nxt;
 wire             W_ctrl_mem_nxt;
-reg              W_ctrl_mul_lsw;
-wire             W_ctrl_mul_lsw_nxt;
 reg              W_ctrl_rd_ctl_reg;
 wire             W_ctrl_rd_ctl_reg_nxt;
 reg              W_ctrl_retaddr;
@@ -5652,14 +5634,14 @@ wire    [  5: 0] W_iw_opx;
 wire             W_mem16;
 wire             W_mem32;
 wire             W_mem8;
-reg     [ 16: 0] W_mem_baddr;
+reg     [ 20: 0] W_mem_baddr;
 wire    [  1: 0] W_mem_baddr_byte_field;
 wire    [  5: 0] W_mem_baddr_line_field;
 wire    [  8: 0] W_mem_baddr_line_offset_field;
 wire    [  2: 0] W_mem_baddr_offset_field;
-wire    [  5: 0] W_mem_baddr_tag_field;
+wire    [  9: 0] W_mem_baddr_tag_field;
 reg     [  3: 0] W_mem_byte_en;
-wire    [ 14: 0] W_mem_waddr_phy;
+wire    [ 18: 0] W_mem_waddr_phy;
 wire             W_op_add;
 wire             W_op_addi;
 wire             W_op_and;
@@ -5787,7 +5769,7 @@ wire             W_op_wrprs;
 wire             W_op_xor;
 wire             W_op_xorhi;
 wire             W_op_xori;
-reg     [ 16: 0] W_pcb /* synthesis ALTERA_IP_DEBUG_VISIBLE = 1 */;
+reg     [ 20: 0] W_pcb /* synthesis ALTERA_IP_DEBUG_VISIBLE = 1 */;
 wire    [ 31: 0] W_status_reg;
 wire             W_status_reg_crs;
 reg              W_status_reg_pie;
@@ -5805,15 +5787,15 @@ wire             av_addr_accepted;
 wire             av_rd_addr_accepted;
 wire             av_wr_data_transfer;
 reg              clr_break_line;
-wire    [ 16: 0] d_address;
+wire    [ 20: 0] d_address;
 reg     [  1: 0] d_address_byte_field;
 wire    [  1: 0] d_address_byte_field_nxt;
 reg     [  5: 0] d_address_line_field;
 wire    [  5: 0] d_address_line_field_nxt;
 reg     [  2: 0] d_address_offset_field;
 wire    [  2: 0] d_address_offset_field_nxt;
-reg     [  5: 0] d_address_tag_field;
-wire    [  5: 0] d_address_tag_field_nxt;
+reg     [  9: 0] d_address_tag_field;
+wire    [  9: 0] d_address_tag_field_nxt;
 reg     [  3: 0] d_byteenable;
 wire    [  3: 0] d_byteenable_nxt;
 reg              d_read;
@@ -5837,9 +5819,9 @@ wire             dc_line_dirty_on;
 wire             dc_line_valid_off;
 wire             dc_line_valid_on;
 wire    [  5: 0] dc_tag_rd_port_addr;
-wire    [  7: 0] dc_tag_rd_port_data;
+wire    [ 11: 0] dc_tag_rd_port_data;
 wire    [  5: 0] dc_tag_wr_port_addr;
-wire    [  7: 0] dc_tag_wr_port_data;
+wire    [ 11: 0] dc_tag_wr_port_data;
 wire             dc_tag_wr_port_en;
 wire    [ 31: 0] dc_wb_rd_data;
 wire    [  2: 0] dc_wb_rd_port_addr;
@@ -5856,7 +5838,7 @@ wire             debug_reset_request;
 wire             dummy_ci_port;
 wire             hbreak_enabled;
 wire             hbreak_req;
-wire    [ 16: 0] i_address;
+wire    [ 20: 0] i_address;
 reg              i_read;
 wire             i_read_nxt;
 reg     [ 31: 0] i_readdata_d1;
@@ -5880,7 +5862,7 @@ reg     [  5: 0] ic_fill_line;
 reg              ic_fill_prevent_refill;
 wire             ic_fill_prevent_refill_nxt;
 wire             ic_fill_req_accepted;
-reg     [  5: 0] ic_fill_tag;
+reg     [  9: 0] ic_fill_tag;
 wire    [  7: 0] ic_fill_valid_bit_new;
 reg     [  7: 0] ic_fill_valid_bits;
 wire             ic_fill_valid_bits_en;
@@ -5890,7 +5872,7 @@ wire             ic_tag_clr_valid_bits_nxt;
 wire             ic_tag_rden;
 reg     [  5: 0] ic_tag_wraddress;
 wire    [  5: 0] ic_tag_wraddress_nxt;
-wire    [ 13: 0] ic_tag_wrdata;
+wire    [ 17: 0] ic_tag_wrdata;
 wire             ic_tag_wren;
 reg              latched_oci_tb_hbreak_req;
 wire             latched_oci_tb_hbreak_req_next;
@@ -6835,7 +6817,7 @@ reg              wait_for_one_post_bret_inst;
   assign W_is_opx_inst = W_iw_op == 58;
   assign F_pc_nxt = (A_pipe_flush)? A_pipe_flush_waddr :
     (M_pipe_flush)? M_pipe_flush_waddr :
-    (E_valid_jmp_indirect)? E_src1[16 : 2] :
+    (E_valid_jmp_indirect)? E_src1[20 : 2] :
     (D_raw_refetch)? D_pc :
     ((D_br_pred_taken & D_issue))? D_br_taken_waddr :
     ((D_ctrl_jmp_direct & D_issue))? D_jmp_direct_target_waddr :
@@ -6895,8 +6877,8 @@ reg              wait_for_one_post_bret_inst;
   assign D_raw_refetch = ~D_iw_valid & ~D_kill;
   assign D_refetch = D_raw_refetch & ~(M_pipe_flush | E_valid_jmp_indirect);
   assign D_br_offset_sex = {{16 {D_iw_imm16[15]}}, D_iw_imm16[15 : 12]};
-  assign D_br_offset_remaining = D_br_offset_sex[4 : 0];
-  assign D_br_taken_waddr = { D_pc_plus_one[14 : 10] +
+  assign D_br_offset_remaining = D_br_offset_sex[8 : 0];
+  assign D_br_taken_waddr = { D_pc_plus_one[18 : 10] +
     D_br_offset_remaining + 
     D_br_taken_waddr_partial[10],
     D_br_taken_waddr_partial[9 : 0]};
@@ -7038,9 +7020,9 @@ defparam first_nios2_system_cpu_cpu_ic_tag.lpm_file = "first_nios2_system_cpu_cp
 defparam first_nios2_system_cpu_cpu_ic_tag.lpm_file = "first_nios2_system_cpu_cpu_ic_tag_ram.hex";
 `endif
 //synthesis translate_on
-  assign F_ic_tag_field = F_ic_tag_rd[5 : 0];
-  assign F_ic_valid_bits = F_ic_tag_rd[13 : 6];
-  assign F_ic_desired_tag = F_pc[14 : 9];
+  assign F_ic_tag_field = F_ic_tag_rd[9 : 0];
+  assign F_ic_valid_bits = F_ic_tag_rd[17 : 10];
+  assign F_ic_desired_tag = F_pc[18 : 9];
   assign F_ic_valid = (F_pc[2 : 0] == 3'd0)? F_ic_valid_bits[0] :
     (F_pc[2 : 0] == 3'd1)? F_ic_valid_bits[1] :
     (F_pc[2 : 0] == 3'd2)? F_ic_valid_bits[2] :
@@ -7051,9 +7033,9 @@ defparam first_nios2_system_cpu_cpu_ic_tag.lpm_file = "first_nios2_system_cpu_cp
     F_ic_valid_bits[7];
 
   assign F_ic_hit = F_ic_valid & (F_ic_desired_tag == F_ic_tag_field);
-  assign F_pc_tag_field = F_pc[14 : 9];
+  assign F_pc_tag_field = F_pc[18 : 9];
   assign F_pc_line_field = F_pc[8 : 3];
-  assign D_pc_tag_field = D_pc[14 : 9];
+  assign D_pc_tag_field = D_pc[18 : 9];
   assign D_pc_line_field = D_pc[8 : 3];
   assign D_pc_offset_field = D_pc[2 : 0];
   assign D_ic_want_fill_unfiltered = D_refetch;
@@ -7625,7 +7607,7 @@ defparam first_nios2_system_cpu_cpu_bht.lpm_file = "first_nios2_system_cpu_cpu_b
       if (reset_n == 0)
           M_target_pcb <= 0;
       else if (M_en)
-          M_target_pcb <= E_src1[16 : 0];
+          M_target_pcb <= E_src1[20 : 0];
     end
 
 
@@ -7641,7 +7623,7 @@ defparam first_nios2_system_cpu_cpu_bht.lpm_file = "first_nios2_system_cpu_cpu_b
   always @(posedge clk or negedge reset_n)
     begin
       if (reset_n == 0)
-          M_pipe_flush_waddr <= 8192;
+          M_pipe_flush_waddr <= 131072;
       else if (M_en)
           M_pipe_flush_waddr <= M_pipe_flush_waddr_nxt;
     end
@@ -7688,8 +7670,8 @@ defparam first_nios2_system_cpu_cpu_bht.lpm_file = "first_nios2_system_cpu_cpu_b
     end
 
 
-  assign M_mem_waddr = M_mem_baddr[16 : 2];
-  assign M_mem_waddr_phy = M_mem_baddr[16 : 2];
+  assign M_mem_waddr = M_mem_baddr[20 : 2];
+  assign M_mem_waddr_phy = M_mem_baddr[20 : 2];
   assign M_ram_rd_data = M_dc_rd_data;
   assign M_fwd_reg_data = M_alu_result;
   assign M_rdctl_data_latest = M_rdctl_data;
@@ -7743,10 +7725,10 @@ defparam first_nios2_system_cpu_cpu_bht.lpm_file = "first_nios2_system_cpu_cpu_b
     M_valid_from_E & ~A_pipe_flush) | A_refetch_required;
 
   assign A_pipe_flush_waddr_nxt = (A_refetch_required)? A_pc :
-    (M_exc_break)? 16904 :
-    (M_exc_any)? 8200 :
+    (M_exc_break)? 262664 :
+    (M_exc_any)? 131080 :
     (M_refetch)? M_pc :
-    (M_ctrl_jmp_indirect)? M_target_pcb[16 : 2] :
+    (M_ctrl_jmp_indirect)? M_target_pcb[20 : 2] :
     M_pc_plus_one;
 
   assign A_pipe_flush_baddr_nxt = {A_pipe_flush_waddr_nxt, 2'b00};
@@ -7887,8 +7869,8 @@ defparam first_nios2_system_cpu_cpu_bht.lpm_file = "first_nios2_system_cpu_cpu_b
     end
 
 
-  assign A_mem_waddr = A_mem_baddr[16 : 2];
-  assign A_mem_waddr_phy = A_mem_baddr[16 : 2];
+  assign A_mem_waddr = A_mem_baddr[20 : 2];
+  assign A_mem_waddr_phy = A_mem_baddr[20 : 2];
   assign A_br_jmp_target_pcb_nxt = M_ctrl_br ? 
     ({M_pc_plus_one, 2'b00} + {{16 {M_iw_imm16[15]}}, M_iw_imm16}) :
     M_target_pcb;
@@ -8004,7 +7986,6 @@ defparam first_nios2_system_cpu_cpu_bht.lpm_file = "first_nios2_system_cpu_cpu_b
   assign A_exc_addr = A_inst_result;
   assign A_shift_rot_bmx_result = A_shift_rot_result;
   assign A_wr_data_unfiltered = (A_exc_any)? A_inst_result_aligned :
-    (A_ctrl_mul_lsw)? A_mul_result :
     (A_ctrl_shift_rot)? A_shift_rot_bmx_result :
     ((~A_slow_inst_sel | A_ctrl_st_ex))? A_inst_result_aligned :
     A_slow_inst_result;
@@ -8127,7 +8108,7 @@ defparam first_nios2_system_cpu_cpu_bht.lpm_file = "first_nios2_system_cpu_cpu_b
 
 
   assign W_exc_handler_mode = 0;
-  assign W_mem_waddr_phy = W_mem_baddr[16 : 2];
+  assign W_mem_waddr_phy = W_mem_baddr[20 : 2];
   assign F_iw_a_rf = D_en ? F_iw_a : D_iw_a;
   assign F_iw_b_rf = D_en ? F_iw_b : D_iw_b;
   assign F_rf_rd_addr_a = F_iw_a_rf;
@@ -8206,7 +8187,7 @@ defparam first_nios2_system_cpu_cpu_register_bank_b.lpm_file = "first_nios2_syst
     E_arith_src1 + E_arith_src2;
 
   assign E_mem_baddr_corrupt = E_src1_corrupt;
-  assign E_mem_baddr = E_arith_result[16 : 0];
+  assign E_mem_baddr = E_arith_result[20 : 0];
   always @(posedge clk or negedge reset_n)
     begin
       if (reset_n == 0)
@@ -8231,7 +8212,7 @@ defparam first_nios2_system_cpu_cpu_register_bank_b.lpm_file = "first_nios2_syst
   assign E_br_result = E_cmp_result;
   assign E_alu_result = ({32 {E_ctrl_cmp}} & {31'b0, E_cmp_result}) |
     ({32 {E_ctrl_logic}} & E_logic_result) |
-    ({32 {E_ctrl_retaddr}} & {{15{1'b0}},{E_extra_pc, 2'b00}}) |
+    ({32 {E_ctrl_retaddr}} & {{11{1'b0}},{E_extra_pc, 2'b00}}) |
     ({32 {E_ctrl_st_ex}} & {31'b0, E_up_ex_mon_state_latest}) |
     ({32 {(~(E_ctrl_cmp)) && (~(E_ctrl_logic)) && (~(E_ctrl_retaddr)) && (~(E_ctrl_st_ex))}} & E_arith_result[31 : 0]);
 
@@ -8602,48 +8583,6 @@ defparam first_nios2_system_cpu_cpu_register_bank_b.lpm_file = "first_nios2_syst
           A_shift_rot_result[31 : 24] <= M_rot_pass3 ? M_rot[31 : 24] : M_rot_lut3;
     end
 
-
-  assign M_mul_s1 = M_mul_cell_p2[15 : 0] + M_mul_cell_p1[31 : 16];
-  assign A_mul_s2 = A_mul_cell_p3[15 : 0] + A_mul_s1;
-  assign A_mul_result = {A_mul_s2[15 : 0], A_mul_cell_p1[15 : 0]};
-  always @(posedge clk or negedge reset_n)
-    begin
-      if (reset_n == 0)
-          A_mul_cell_p1 <= 0;
-      else if (A_en)
-          A_mul_cell_p1 <= M_mul_cell_p1[15 : 0];
-    end
-
-
-  always @(posedge clk or negedge reset_n)
-    begin
-      if (reset_n == 0)
-          A_mul_cell_p3 <= 0;
-      else if (A_en)
-          A_mul_cell_p3 <= M_mul_cell_p3;
-    end
-
-
-  always @(posedge clk or negedge reset_n)
-    begin
-      if (reset_n == 0)
-          A_mul_s1 <= 0;
-      else if (A_en)
-          A_mul_s1 <= M_mul_s1;
-    end
-
-
-  first_nios2_system_cpu_cpu_mult_cell the_first_nios2_system_cpu_cpu_mult_cell
-    (
-      .E_src1        (E_src1),
-      .E_src2        (E_src2),
-      .M_en          (M_en),
-      .M_mul_cell_p1 (M_mul_cell_p1),
-      .M_mul_cell_p2 (M_mul_cell_p2),
-      .M_mul_cell_p3 (M_mul_cell_p3),
-      .clk           (clk),
-      .reset_n       (reset_n)
-    );
 
   assign E_mem_bypass_non_io = E_arith_result[31];
   assign A_valid_st_writes_mem = A_ctrl_st & A_valid & A_st_writes_mem;
@@ -9019,22 +8958,22 @@ defparam first_nios2_system_cpu_cpu_register_bank_b.lpm_file = "first_nios2_syst
     end
 
 
-  assign E_mem_baddr_tag_field = E_mem_baddr[16 : 11];
+  assign E_mem_baddr_tag_field = E_mem_baddr[20 : 11];
   assign E_mem_baddr_line_field = E_mem_baddr[10 : 5];
   assign E_mem_baddr_offset_field = E_mem_baddr[4 : 2];
   assign E_mem_baddr_line_offset_field = E_mem_baddr[10 : 2];
   assign E_mem_baddr_byte_field = E_mem_baddr[1 : 0];
-  assign M_mem_baddr_tag_field = M_mem_baddr[16 : 11];
+  assign M_mem_baddr_tag_field = M_mem_baddr[20 : 11];
   assign M_mem_baddr_line_field = M_mem_baddr[10 : 5];
   assign M_mem_baddr_offset_field = M_mem_baddr[4 : 2];
   assign M_mem_baddr_line_offset_field = M_mem_baddr[10 : 2];
   assign M_mem_baddr_byte_field = M_mem_baddr[1 : 0];
-  assign A_mem_baddr_tag_field = A_mem_baddr[16 : 11];
+  assign A_mem_baddr_tag_field = A_mem_baddr[20 : 11];
   assign A_mem_baddr_line_field = A_mem_baddr[10 : 5];
   assign A_mem_baddr_offset_field = A_mem_baddr[4 : 2];
   assign A_mem_baddr_line_offset_field = A_mem_baddr[10 : 2];
   assign A_mem_baddr_byte_field = A_mem_baddr[1 : 0];
-  assign W_mem_baddr_tag_field = W_mem_baddr[16 : 11];
+  assign W_mem_baddr_tag_field = W_mem_baddr[20 : 11];
   assign W_mem_baddr_line_field = W_mem_baddr[10 : 5];
   assign W_mem_baddr_offset_field = W_mem_baddr[4 : 2];
   assign W_mem_baddr_line_offset_field = W_mem_baddr[10 : 2];
@@ -9052,9 +8991,9 @@ defparam first_nios2_system_cpu_cpu_register_bank_b.lpm_file = "first_nios2_syst
   assign dc_line_valid_on = 1'b1;
   assign dc_line_valid_off = 1'b0;
   assign M_dc_tag_entry = dc_tag_rd_port_data;
-  assign M_dc_dirty_raw = M_dc_tag_entry[7];
-  assign M_dc_valid = M_dc_tag_entry[6];
-  assign M_dc_actual_tag = M_dc_tag_entry[5 : 0];
+  assign M_dc_dirty_raw = M_dc_tag_entry[11];
+  assign M_dc_valid = M_dc_tag_entry[10];
+  assign M_dc_actual_tag = M_dc_tag_entry[9 : 0];
   assign dc_tag_rd_port_addr = M_en ? E_mem_baddr_line_field : M_mem_baddr_line_field;
 //first_nios2_system_cpu_cpu_dc_tag, which is an nios_sdp_ram
 first_nios2_system_cpu_cpu_dc_tag_module first_nios2_system_cpu_cpu_dc_tag
@@ -9074,9 +9013,9 @@ defparam first_nios2_system_cpu_cpu_dc_tag.lpm_file = "first_nios2_system_cpu_cp
 defparam first_nios2_system_cpu_cpu_dc_tag.lpm_file = "first_nios2_system_cpu_cpu_dc_tag_ram.hex";
 `endif
 //synthesis translate_on
-  assign M_dc_desired_tag = M_mem_baddr[16 : 11];
+  assign M_dc_desired_tag = M_mem_baddr[20 : 11];
   assign M_dc_tag_match = M_dc_desired_tag == M_dc_actual_tag;
-  assign A_dc_desired_tag = A_mem_baddr[16 : 11];
+  assign A_dc_desired_tag = A_mem_baddr[20 : 11];
   assign M_dc_hit = M_dc_tag_match & M_dc_valid;
   always @(posedge clk or negedge reset_n)
     begin
@@ -9994,7 +9933,7 @@ first_nios2_system_cpu_cpu_dc_victim_module first_nios2_system_cpu_cpu_dc_victim
   assign W_ipending_reg = { 15'd0, W_ipending_reg_irq16, 14'd0, W_ipending_reg_irq1, 1'd0 };
   assign W_cpuid_reg = { 31'd0, 1'd0 };
   assign W_exception_reg = { 25'd0, W_exception_reg_cause, 2'd0 };
-  assign W_badaddr_reg = { 15'd0, W_badaddr_reg_baddr };
+  assign W_badaddr_reg = { 11'd0, W_badaddr_reg_baddr };
   assign W_cdsr_reg = { W_cdsr_reg_status };
   assign D_control_reg_rddata_muxed = (D_iw_control_regnum == 5'd0)? W_status_reg :
     (D_iw_control_regnum == 5'd1)? W_estatus_reg :
@@ -10084,7 +10023,7 @@ first_nios2_system_cpu_cpu_dc_victim_module first_nios2_system_cpu_cpu_dc_victim
   //debug_mem_slave, which is an e_avalon_slave
   assign debug_mem_slave_clk = clk;
   assign debug_mem_slave_reset = ~reset_n;
-  assign D_ctrl_unimp_trap = D_op_div|D_op_divu|D_op_mulxss|D_op_mulxsu|D_op_mulxuu;
+  assign D_ctrl_unimp_trap = D_op_div|D_op_divu|D_op_mul|D_op_muli|D_op_mulxss|D_op_mulxsu|D_op_mulxuu;
   assign E_ctrl_unimp_trap_nxt = D_ctrl_unimp_trap;
   always @(posedge clk or negedge reset_n)
     begin
@@ -10544,47 +10483,6 @@ first_nios2_system_cpu_cpu_dc_victim_module first_nios2_system_cpu_cpu_dc_victim
     end
 
 
-  assign D_ctrl_mul_lsw = D_op_muli|D_op_mul|D_op_opx_rsv47|D_op_opx_rsv55|D_op_opx_rsv63;
-  assign E_ctrl_mul_lsw_nxt = D_ctrl_mul_lsw;
-  always @(posedge clk or negedge reset_n)
-    begin
-      if (reset_n == 0)
-          E_ctrl_mul_lsw <= 0;
-      else if (E_en)
-          E_ctrl_mul_lsw <= E_ctrl_mul_lsw_nxt;
-    end
-
-
-  assign M_ctrl_mul_lsw_nxt = E_ctrl_mul_lsw;
-  always @(posedge clk or negedge reset_n)
-    begin
-      if (reset_n == 0)
-          M_ctrl_mul_lsw <= 0;
-      else if (M_en)
-          M_ctrl_mul_lsw <= M_ctrl_mul_lsw_nxt;
-    end
-
-
-  assign A_ctrl_mul_lsw_nxt = M_ctrl_mul_lsw;
-  always @(posedge clk or negedge reset_n)
-    begin
-      if (reset_n == 0)
-          A_ctrl_mul_lsw <= 0;
-      else if (A_en)
-          A_ctrl_mul_lsw <= A_ctrl_mul_lsw_nxt;
-    end
-
-
-  assign W_ctrl_mul_lsw_nxt = A_ctrl_mul_lsw;
-  always @(posedge clk or negedge reset_n)
-    begin
-      if (reset_n == 0)
-          W_ctrl_mul_lsw <= 0;
-      else if (W_en)
-          W_ctrl_mul_lsw <= W_ctrl_mul_lsw_nxt;
-    end
-
-
   assign F_ctrl_implicit_dst_retaddr = F_op_call|F_op_op_rsv02;
   assign D_ctrl_implicit_dst_retaddr_nxt = F_ctrl_implicit_dst_retaddr;
   always @(posedge clk or negedge reset_n)
@@ -10638,6 +10536,8 @@ first_nios2_system_cpu_cpu_dc_victim_module first_nios2_system_cpu_cpu_dc_victim
 
   assign F_ctrl_implicit_dst_eretaddr = F_op_div|
     F_op_divu|
+    F_op_mul|
+    F_op_muli|
     F_op_mulxss|
     F_op_mulxsu|
     F_op_mulxuu|
@@ -10738,6 +10638,8 @@ first_nios2_system_cpu_cpu_dc_victim_module first_nios2_system_cpu_cpu_dc_victim
     D_op_opx_rsv44|
     D_op_div|
     D_op_divu|
+    D_op_mul|
+    D_op_muli|
     D_op_mulxss|
     D_op_mulxsu|
     D_op_mulxuu|
@@ -10995,6 +10897,8 @@ first_nios2_system_cpu_cpu_dc_victim_module first_nios2_system_cpu_cpu_dc_victim
     D_op_opx_rsv44|
     D_op_div|
     D_op_divu|
+    D_op_mul|
+    D_op_muli|
     D_op_mulxss|
     D_op_mulxsu|
     D_op_mulxuu|
@@ -13331,7 +13235,6 @@ first_nios2_system_cpu_cpu_dc_victim_module first_nios2_system_cpu_cpu_dc_victim
 
 
   assign F_ctrl_b_not_src = F_op_addi|
-    F_op_muli|
     F_op_andhi|
     F_op_orhi|
     F_op_xorhi|
@@ -13422,7 +13325,6 @@ first_nios2_system_cpu_cpu_dc_victim_module first_nios2_system_cpu_cpu_dc_victim
 
 
   assign F_ctrl_b_is_dst = F_op_addi|
-    F_op_muli|
     F_op_andhi|
     F_op_orhi|
     F_op_xorhi|
@@ -13588,7 +13490,6 @@ first_nios2_system_cpu_cpu_dc_victim_module first_nios2_system_cpu_cpu_dc_victim
 
 
   assign F_ctrl_src2_choose_imm = F_op_addi|
-    F_op_muli|
     F_op_andhi|
     F_op_orhi|
     F_op_xorhi|
@@ -13818,6 +13719,8 @@ first_nios2_system_cpu_cpu_dc_victim_module first_nios2_system_cpu_cpu_dc_victim
     D_op_opx_rsv44|
     D_op_div|
     D_op_divu|
+    D_op_mul|
+    D_op_muli|
     D_op_mulxss|
     D_op_mulxsu|
     D_op_mulxuu|
@@ -14029,12 +13932,7 @@ first_nios2_system_cpu_cpu_dc_victim_module first_nios2_system_cpu_cpu_dc_victim
     D_op_ror|
     D_op_opx_rsv42|
     D_op_opx_rsv43|
-    D_op_rdctl|
-    D_op_muli|
-    D_op_mul|
-    D_op_opx_rsv47|
-    D_op_opx_rsv55|
-    D_op_opx_rsv63;
+    D_op_rdctl;
 
   assign E_ctrl_late_result_nxt = D_ctrl_late_result;
   always @(posedge clk or negedge reset_n)
