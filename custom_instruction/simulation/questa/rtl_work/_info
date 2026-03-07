@@ -1,0 +1,121 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2023.3 2023.07, Jul 17 2023
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/simulation/questa
+T_opt
+!s110 1769357057
+V7CKXdNe7bfn=PUJe031Wg1
+04 2 4 work tb fast 0
+=1-74977959ca25-69763f00-24c-52e0
+R0
+!s12b OEM100
+!s124 OEM10U3 
+o-quiet -auto_acc_if_foreign -work work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2023.3;77
+vmul
+2D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/mul.v
+Z3 !s110 1769357055
+!i10b 1
+!s100 93@2JMQh6?841=G1@]M4K3
+IZFd53R7=;lfOze6zRleQ]2
+R1
+w1768942067
+8D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/mul.v
+FD:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/mul.v
+!i122 0
+L0 40 31
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2023.3;77
+r1
+!s85 0
+31
+!s108 1769357054.000000
+!s107 D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/mul.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction|D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/mul.v|
+!i113 0
+Z6 o-vlog01compat -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z7 !s92 -vlog01compat -work work +incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vmul_top
+2D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/mul_top.v
+R3
+!i10b 1
+!s100 8C:l_VI9Yf3gJlaa_cYfg2
+I9S[SK8giV;3@`NU@5<4[52
+R1
+w1768942650
+8D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/mul_top.v
+FD:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/mul_top.v
+!i122 1
+L0 1 19
+R4
+R5
+r1
+!s85 0
+31
+Z8 !s108 1769357055.000000
+!s107 D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/mul_top.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction|D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/mul_top.v|
+!i113 0
+R6
+R7
+R2
+vmult_b8n
+2D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/db/mult_b8n.v
+R3
+!i10b 1
+!s100 lKXkD<_G0hB@^LfUE8h3d1
+IR9[=XYYPT2i_LdIc?V?871
+R1
+w1768944130
+8D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/db/mult_b8n.v
+FD:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/db/mult_b8n.v
+!i122 2
+L0 29 21
+R4
+R5
+r1
+!s85 0
+31
+R8
+!s107 D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/db/mult_b8n.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/db|D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/db/mult_b8n.v|
+!i113 0
+R6
+!s92 -vlog01compat -work work +incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/db -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vtb
+2D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/../../testbench_1.v
+R3
+!i10b 1
+!s100 I]aE>S>TV2B[LGBBzQ95K1
+IkRi3_dmog8lA4dm]foZBC0
+R1
+w1768944122
+8D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/../../testbench_1.v
+FD:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/../../testbench_1.v
+!i122 3
+L0 2 55
+R4
+R5
+r1
+!s85 0
+31
+R8
+!s107 D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/../../testbench_1.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/../..|D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/../../testbench_1.v|
+!i113 0
+R6
+!s92 -vlog01compat -work work +incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/custom_instruction/../.. -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2

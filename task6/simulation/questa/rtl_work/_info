@@ -1,0 +1,142 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2023.3 2023.07, Jul 17 2023
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/simulation/questa
+T_opt
+!s110 1770252445
+VGe4O;1WXlP5VAmdJYoRzP3
+04 2 4 work tb fast 0
+=1-74977959ca25-6983e89d-1d-39b8
+R0
+!s12b OEM100
+!s124 OEM10U5 
+o-quiet -auto_acc_if_foreign -work work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2023.3;77
+vfp_add
+2D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_add_sim/fp_add.vo
+Z3 !s110 1770252443
+!i10b 1
+!s100 >SW^]PW9OzXel@KUjCVBn1
+I>Mh1dC4cR0MX3h2Q`6RH;2
+R1
+w1770249038
+8D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_add_sim/fp_add.vo
+FD:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_add_sim/fp_add.vo
+!i122 0
+Z4 L0 32 3189
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2023.3;77
+r1
+!s85 0
+31
+Z7 !s108 1770252443.000000
+!s107 D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_add_sim/fp_add.vo|
+!s90 -reportprogress|300|D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_add_sim/fp_add.vo|
+!i113 0
+Z8 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vfp_mul
+2D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_mul_sim/fp_mul.vo
+Z9 !s110 1770252444
+!i10b 1
+!s100 JmeJ`<AeKK:b7UX9]c[T`0
+I3oQhnQihREkobA@H]84Jb2
+R1
+w1770252402
+8D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_mul_sim/fp_mul.vo
+FD:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_mul_sim/fp_mul.vo
+!i122 2
+L0 32 996
+R5
+R6
+r1
+!s85 0
+31
+Z10 !s108 1770252444.000000
+!s107 D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_mul_sim/fp_mul.vo|
+!s90 -reportprogress|300|D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_mul_sim/fp_mul.vo|
+!i113 0
+R8
+R2
+vfp_sub
+2D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_sub_sim/fp_sub.vo
+R3
+!i10b 1
+!s100 :lWP525757<2B3Y2MAc8Z0
+I_0eBA>FXm[gXO2Noj^e>W1
+R1
+w1770250319
+8D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_sub_sim/fp_sub.vo
+FD:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_sub_sim/fp_sub.vo
+!i122 1
+R4
+R5
+R6
+r1
+!s85 0
+31
+R7
+!s107 D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_sub_sim/fp_sub.vo|
+!s90 -reportprogress|300|D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_sub_sim/fp_sub.vo|
+!i113 0
+R8
+R2
+vtask6
+2D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/task6.v
+R9
+!i10b 1
+!s100 1BYK3gT4C_ScgZhzCF2:R1
+IFGgAU9`P[?zknF<6enC8C2
+R1
+w1770252228
+8D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/task6.v
+FD:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/task6.v
+!i122 3
+L0 1 38
+R5
+R6
+r1
+!s85 0
+31
+R10
+!s107 D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/task6.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6|D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/task6.v|
+!i113 0
+Z11 o-vlog01compat -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+!s92 -vlog01compat -work work +incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6 -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vtb
+2D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/../../tb_task6.v
+R9
+!i10b 1
+!s100 VUbSKhM33_5FgCiJ@oo^[2
+I00V6:[3H@IkRz9nfc7T]c0
+R1
+w1770251550
+8D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/../../tb_task6.v
+FD:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/../../tb_task6.v
+!i122 4
+L0 2 66
+R5
+R6
+r1
+!s85 0
+31
+R10
+!s107 D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/../../tb_task6.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/../..|D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/../../tb_task6.v|
+!i113 0
+R11
+!s92 -vlog01compat -work work +incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/../.. -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2

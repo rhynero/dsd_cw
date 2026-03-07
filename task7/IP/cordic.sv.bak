@@ -1,0 +1,118 @@
+module cordic #(
+    parameter WORD_LENGTH = 32,
+    parameter ITER = 30
+)(
+    input logic clk,
+    input logic areset,
+    input logic start,
+    input logic signed [WORD_LENGTH-1:0] angle_in, // fixed point in radians 1 signed, 1 quotient, 30 fractional
+    output logic signed [WORD_LENGTH-1:0] cos_out, // fixed point
+    output logic signed [WORD_LENGTH-1:0] sin_out,
+    output logic signed [WORD_LENGTH-1:0] z_out,
+    output logic done
+);
+
+// K = 0.6072529350088814 * 2^30 = 652032874
+localparam logic [WORD_LENGTH-1:0] K = 32'sd652032874;
+logic signed [WORD_LENGTH-1:0] ram [ITER-1:0]; // precomputed arctan values for each iteration
+
+// take the arctan and then multiply by 2^30 
+always_comb begin
+    ram[0] = 32'sd843314857; // atan(2^-0)
+    ram[1] = 32'sd497837829; // atan(2^-1)
+    ram[2] = 32'sd263043837; // atan(2^-2)
+    ram[3] = 32'sd133525159; // atan(2^-3)
+    ram[4] = 32'sd67021687; // atan(2^-4)
+    ram[5] = 32'sd33543516; // atan(2^-5)
+    ram[6] = 32'sd16775851; // atan(2^-6)
+    ram[7] = 32'sd8388437; // atan(2^-7)
+    ram[8] = 32'sd4194283; // atan(2^-8)
+    ram[9] = 32'sd2097149; // atan(2^-9)
+    ram[10] = 32'sd1048576; // atan(2^-10)
+    ram[11] = 32'sd524288; // atan(2^-11)
+    ram[12] = 32'sd262144; // atan(2^-12)
+    ram[13] = 32'sd131072; // atan(2^-13)
+    ram[14] = 32'sd65536; // atan(2^-14)
+    ram[15] = 32'sd32768; // atan(2^-15)
+    ram[16] = 32'sd16384; // atan(2^-16)
+    ram[17] = 32'sd8192; // atan(2^-17)
+    ram[18] = 32'sd4096; // atan(2^-18)
+    ram[19] = 32'sd2048; // atan(2^-19)
+    ram[20] = 32'sd1024; // atan(2^-20)
+    ram[21] = 32'sd512; // atan(2^-21)
+    ram[22] = 32'sd256; // atan(2^-22)
+    ram[23] = 32'sd128; // atan(2^-23)
+    ram[24] = 32'sd64; // atan(2^-24)
+    ram[25] = 32'sd32; // atan(2^-25)
+    ram[26] = 32'sd16; // atan(2^-26)
+    ram[27] = 32'sd8; // atan(2^-27)
+    ram[28] = 32'sd4; // atan(2^-28)
+    ram[29] = 32'sd2; // atan(2^-29)
+end
+
+localparam int IW = WORD_LENGTH + 2;
+logic signed [IW-1:0] x, y;
+logic signed [WORD_LENGTH-1:0] z;
+logic [$clog2(ITER)-1:0] i;
+
+assign z_out = z;
+
+logic busy;
+
+always_ff @(posedge clk or posedge areset) begin
+        if (areset) begin
+            busy <= 0;
+            done <= 0;
+            i    <= 0;
+        end
+        else begin
+            if (start && !busy) begin
+                // Initialize
+                busy <= 1;
+                done <= 0;
+                i    <= 0;
+
+                x <=  {2'b00, K};
+                y <= '0;
+                z <= angle_in;
+            end
+            else if (busy) begin
+                if (i < ITER) begin
+                    logic signed [IW-1:0] x_shift;
+                    logic signed [IW-1:0] y_shift;
+
+                    x_shift = x >>> i;
+                    y_shift = y >>> i;
+
+                    if (z >= 0) begin
+                        x <= x - y_shift;
+                        y <= y + x_shift;
+                        z <= z - ram[i];
+                    end
+                    else begin
+                        x <= x + y_shift;
+                        y <= y - x_shift;
+                        z <= z + ram[i];
+                    end
+
+                    i <= i + 1;
+                end
+                else begin
+                    busy <= 0;
+                    done <= 1;
+                    
+                    // Truncate guard bits
+                    cos_out <= x[IW-3 -: WORD_LENGTH];
+                    sin_out <= y[IW-3 -: WORD_LENGTH];
+                    // cos_out <= x;
+                    // sin_out <= y;
+                end
+            end
+            else begin
+                done <= 0;
+            end
+        end
+    end
+
+
+endmodule

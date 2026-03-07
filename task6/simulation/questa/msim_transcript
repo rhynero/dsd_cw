@@ -1,0 +1,142 @@
+# Reading pref.tcl
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2023.3 win64 Jul 17 2023
+# //
+# //  Copyright 1991-2023 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do task6_run_msim_rtl_verilog.do
+# if ![file isdirectory task6_iputf_libs] {
+# 	file mkdir task6_iputf_libs
+# }
+# 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Questa Intel Starter FPGA Edition-64 vmap 2023.3 Lib Mapping Utility 2023.07 Jul 17 2023
+# vmap work rtl_work 
+# Copying c:/intelfpga_lite/23.1std/questa_fse/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+###### Libraries for IPUTF cores 
+###### End libraries for IPUTF cores 
+###### MIF file copy and HDL compilation commands for IPUTF cores 
+# 
+# 
+# vlog "D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_add_sim/fp_add.vo"
+# Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+# Start time: 00:47:23 on Feb 05,2026
+# vlog -reportprogress 300 D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_add_sim/fp_add.vo 
+# -- Compiling module fp_add
+# 
+# Top level modules:
+# 	fp_add
+# End time: 00:47:23 on Feb 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog "D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_sub_sim/fp_sub.vo"
+# Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+# Start time: 00:47:23 on Feb 05,2026
+# vlog -reportprogress 300 D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_sub_sim/fp_sub.vo 
+# -- Compiling module fp_sub
+# 
+# Top level modules:
+# 	fp_sub
+# End time: 00:47:23 on Feb 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog "D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_mul_sim/fp_mul.vo"
+# Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+# Start time: 00:47:24 on Feb 05,2026
+# vlog -reportprogress 300 D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/IP/fp_mul_sim/fp_mul.vo 
+# -- Compiling module fp_mul
+# 
+# Top level modules:
+# 	fp_mul
+# End time: 00:47:24 on Feb 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6 {D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/task6.v}
+# Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+# Start time: 00:47:24 on Feb 05,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6" D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/task6.v 
+# -- Compiling module task6
+# 
+# Top level modules:
+# 	task6
+# End time: 00:47:24 on Feb 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/../.. {D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/../../tb_task6.v}
+# Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+# Start time: 00:47:24 on Feb 05,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/../.." D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/../../tb_task6.v 
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 00:47:24 on Feb 05,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs="+acc"  tb
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" tb 
+# Start time: 00:47:24 on Feb 05,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Warning: $MODEL_TECH/../intel/verilog/src/sgate.v(320): (vopt-2685) [TFMPC] - Too few port connections for 'lpm_mult_component'.  Expected 8, found 7.
+# ** Warning: $MODEL_TECH/../intel/verilog/src/sgate.v(320): (vopt-2718) [TFMPC] - Missing connection for port 'sclr'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=3.
+# Loading work.tb(fast)
+# Loading work.task6(fast)
+# Loading work.fp_add(fast)
+# Loading sgate_ver.oper_add(fast)
+# Loading lpm_ver.lpm_add_sub(fast)
+# Loading sgate_ver.oper_add(fast__1)
+# Loading lpm_ver.lpm_add_sub(fast__1)
+# Loading sgate_ver.oper_add(fast__2)
+# Loading lpm_ver.lpm_add_sub(fast__2)
+# Loading sgate_ver.oper_add(fast__3)
+# Loading lpm_ver.lpm_add_sub(fast__3)
+# Loading sgate_ver.oper_add(fast__4)
+# Loading lpm_ver.lpm_add_sub(fast__4)
+# Loading sgate_ver.oper_add(fast__5)
+# Loading lpm_ver.lpm_add_sub(fast__5)
+# Loading sgate_ver.oper_add(fast__6)
+# Loading lpm_ver.lpm_add_sub(fast__6)
+# Loading sgate_ver.oper_mux(fast)
+# Loading sgate_ver.oper_mux(fast__1)
+# Loading sgate_ver.oper_mux(fast__2)
+# Loading sgate_ver.oper_mux(fast__3)
+# Loading work.fp_sub(fast)
+# Loading work.fp_mul(fast)
+# Loading sgate_ver.oper_add(fast__7)
+# Loading lpm_ver.lpm_add_sub(fast__7)
+# Loading sgate_ver.oper_add(fast__8)
+# Loading lpm_ver.lpm_add_sub(fast__8)
+# Loading sgate_ver.oper_add(fast__9)
+# Loading lpm_ver.lpm_add_sub(fast__9)
+# Loading sgate_ver.oper_mult(fast)
+# Loading lpm_ver.lpm_mult(fast)
+# Loading lpm_ver.LPM_HINT_EVALUATION(fast)
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+#                    0 << Starting Simulation >> 
+#                  230<< Simulation Complete >>
+# ** Note: $stop    : D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/../../tb_task6.v(64)
+#    Time: 230 ns  Iteration: 1  Instance: /tb
+# Break in Module tb at D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/task6/../../tb_task6.v line 64
+# End time: 00:48:01 on Feb 05,2026, Elapsed time: 0:00:37
+# Errors: 0, Warnings: 3

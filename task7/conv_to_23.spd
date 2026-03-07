@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simPackage>
+ <file path="conv_to_23_sim/conv_to_23.vo" type="VERILOG" />
+ <topLevel name="conv_to_23" />
+ <deviceFamily name="cyclonev" />
+</simPackage>

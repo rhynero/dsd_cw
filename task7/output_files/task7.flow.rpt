@@ -1,0 +1,136 @@
+Flow report for task7
+Sat Mar  7 15:00:10 2026
+Quartus Prime Version 23.1std.0 Build 991 11/28/2023 SC Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Flow Summary
+  3. Flow Settings
+  4. Flow Non-Default Global Settings
+  5. Flow Elapsed Time
+  6. Flow OS Summary
+  7. Flow Log
+  8. Flow Messages
+  9. Flow Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2023  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+
+
+
++------------------------------------------------------------------------------+
+; Flow Summary                                                                 ;
++-----------------------------+------------------------------------------------+
+; Flow Status                 ; Successful - Sat Mar  7 15:00:10 2026          ;
+; Quartus Prime Version       ; 23.1std.0 Build 991 11/28/2023 SC Lite Edition ;
+; Revision Name               ; task7                                          ;
+; Top-level Entity Name       ; cordic_top                                     ;
+; Family                      ; Cyclone V                                      ;
+; Device                      ; 5CGXFC7C7F23C8                                 ;
+; Timing Models               ; Final                                          ;
+; Logic utilization (in ALMs) ; N/A until Partition Merge                      ;
+; Total registers             ; N/A until Partition Merge                      ;
+; Total pins                  ; N/A until Partition Merge                      ;
+; Total virtual pins          ; N/A until Partition Merge                      ;
+; Total block memory bits     ; N/A until Partition Merge                      ;
+; Total PLLs                  ; N/A until Partition Merge                      ;
+; Total DLLs                  ; N/A until Partition Merge                      ;
++-----------------------------+------------------------------------------------+
+
+
++-----------------------------------------+
+; Flow Settings                           ;
++-------------------+---------------------+
+; Option            ; Setting             ;
++-------------------+---------------------+
+; Start date & time ; 03/07/2026 15:00:03 ;
+; Main task         ; Compilation         ;
+; Revision Name     ; task7               ;
++-------------------+---------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                                                                 ;
++--------------------------------------+-----------------------------------------+---------------+-------------+-----------------------------------+
+; Assignment Name                      ; Value                                   ; Default Value ; Entity Name ; Section Id                        ;
++--------------------------------------+-----------------------------------------+---------------+-------------+-----------------------------------+
+; COMPILER_SIGNATURE_ID                ; 91770503005.177289560334260             ; --            ; --          ; --                                ;
+; EDA_DESIGN_INSTANCE_NAME             ; NA                                      ; --            ; --          ; tb                                ;
+; EDA_GENERATE_FUNCTIONAL_NETLIST      ; Off                                     ; --            ; --          ; eda_board_design_timing           ;
+; EDA_GENERATE_FUNCTIONAL_NETLIST      ; Off                                     ; --            ; --          ; eda_board_design_boundary_scan    ;
+; EDA_GENERATE_FUNCTIONAL_NETLIST      ; Off                                     ; --            ; --          ; eda_board_design_signal_integrity ;
+; EDA_GENERATE_FUNCTIONAL_NETLIST      ; Off                                     ; --            ; --          ; eda_board_design_symbol           ;
+; EDA_NATIVELINK_SIMULATION_TEST_BENCH ; tb                                      ; --            ; --          ; eda_simulation                    ;
+; EDA_OUTPUT_DATA_FORMAT               ; Verilog Hdl                             ; --            ; --          ; eda_simulation                    ;
+; EDA_SIMULATION_TOOL                  ; Questa Intel FPGA (Verilog)             ; <None>        ; --          ; --                                ;
+; EDA_TEST_BENCH_ENABLE_STATUS         ; TEST_BENCH_MODE                         ; --            ; --          ; eda_simulation                    ;
+; EDA_TEST_BENCH_FILE                  ; ../../tb_task7.v                        ; --            ; --          ; tb                                ;
+; EDA_TEST_BENCH_MODULE_NAME           ; tb                                      ; --            ; --          ; tb                                ;
+; EDA_TEST_BENCH_NAME                  ; tb                                      ; --            ; --          ; eda_simulation                    ;
+; EDA_TIME_SCALE                       ; 1 ps                                    ; --            ; --          ; eda_simulation                    ;
+; MAX_CORE_JUNCTION_TEMP               ; 85                                      ; --            ; --          ; --                                ;
+; MIN_CORE_JUNCTION_TEMP               ; 0                                       ; --            ; --          ; --                                ;
+; MISC_FILE                            ; conv_to_23.cmp                          ; --            ; --          ; --                                ;
+; MISC_FILE                            ; conv_to_23_sim/conv_to_23.vo            ; --            ; --          ; --                                ;
+; MISC_FILE                            ; IP/conv_to_single.cmp                   ; --            ; --          ; --                                ;
+; MISC_FILE                            ; IP/conv_to_single_sim/conv_to_single.vo ; --            ; --          ; --                                ;
+; PARTITION_COLOR                      ; -- (Not supported for targeted family)  ; --            ; cordic_top  ; Top                               ;
+; PARTITION_FITTER_PRESERVATION_LEVEL  ; -- (Not supported for targeted family)  ; --            ; cordic_top  ; Top                               ;
+; PARTITION_NETLIST_TYPE               ; -- (Not supported for targeted family)  ; --            ; cordic_top  ; Top                               ;
+; POWER_BOARD_THERMAL_MODEL            ; None (CONSERVATIVE)                     ; --            ; --          ; --                                ;
+; POWER_PRESET_COOLING_SOLUTION        ; 23 MM HEAT SINK WITH 200 LFPM AIRFLOW   ; --            ; --          ; --                                ;
+; PROJECT_OUTPUT_DIRECTORY             ; output_files                            ; --            ; --          ; --                                ;
+; SPD_FILE                             ; conv_to_23.spd                          ; --            ; --          ; --                                ;
+; SPD_FILE                             ; IP/conv_to_single.spd                   ; --            ; --          ; --                                ;
+; SYNTHESIS_ONLY_QIP                   ; On                                      ; --            ; --          ; --                                ;
+; SYNTHESIS_ONLY_QIP                   ; On                                      ; --            ; --          ; --                                ;
+; TOP_LEVEL_ENTITY                     ; cordic_top                              ; task7         ; --          ; --                                ;
++--------------------------------------+-----------------------------------------+---------------+-------------+-----------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------+
+; Flow Elapsed Time                                                                                                          ;
++------------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Module Name            ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
++------------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Analysis & Elaboration ; 00:00:08     ; 1.0                     ; 4868 MB             ; 00:00:20                           ;
+; Total                  ; 00:00:08     ; --                      ; --                  ; 00:00:20                           ;
++------------------------+--------------+-------------------------+---------------------+------------------------------------+
+
+
++--------------------------------------------------------------------------------------+
+; Flow OS Summary                                                                      ;
++------------------------+------------------+------------+------------+----------------+
+; Module Name            ; Machine Hostname ; OS Name    ; OS Version ; Processor type ;
++------------------------+------------------+------------+------------+----------------+
+; Analysis & Elaboration ; DESKTOP-22UAS8O  ; Windows 10 ; 10.0       ; x86_64         ;
++------------------------+------------------+------------+------------+----------------+
+
+
+------------
+; Flow Log ;
+------------
+quartus_map --read_settings_files=on --write_settings_files=off task7 -c task7 --analysis_and_elaboration
+
+
+

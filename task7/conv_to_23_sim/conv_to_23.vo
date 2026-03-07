@@ -1,0 +1,955 @@
+//IP Functional Simulation Model
+//VERSION_BEGIN 23.1 cbx_mgl 2023:11:29:19:36:47:SC cbx_simgen 2023:11:29:19:36:39:SC  VERSION_END
+// synthesis VERILOG_INPUT_VERSION VERILOG_2001
+// altera message_off 10463
+
+
+
+// Copyright (C) 2023  Intel Corporation. All rights reserved.
+// Your use of Intel Corporation's design tools, logic functions 
+// and other software and tools, and any partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Intel Program License 
+// Subscription Agreement, the Intel Quartus Prime License Agreement,
+// the Intel FPGA IP License Agreement, or other applicable license
+// agreement, including, without limitation, that your use is for
+// the sole purpose of programming logic devices manufactured by
+// Intel and sold by Intel or its authorized distributors.  Please
+// refer to the applicable agreement for further details, at
+// https://fpgasoftware.intel.com/eula.
+
+// You may only use these simulation model output files for simulation
+// purposes and expressly not for synthesis or any other purposes (in which
+// event Intel disclaims all warranties of any kind).
+
+
+//synopsys translate_off
+
+//synthesis_resources = lut 28 mux21 28 oper_add 6 oper_mux 71 
+`timescale 1 ps / 1 ps
+module  conv_to_23
+	( 
+	a,
+	areset,
+	clk,
+	q) /* synthesis synthesis_clearbox=1 */;
+	input   [31:0]  a;
+	input   areset;
+	input   clk;
+	output   [22:0]  q;
+
+	reg	ni10i;
+	reg	ni10l;
+	reg	ni10O;
+	reg	nl0ii;
+	reg	nl0il;
+	reg	nl0ll;
+	reg	nllii;
+	reg	nllil;
+	reg	nlliO;
+	reg	nllli;
+	reg	nllll;
+	reg	nlllO;
+	reg	nllOi;
+	reg	nllOl;
+	reg	nllOO;
+	reg	nlO0i;
+	reg	nlO0l;
+	reg	nlO0O;
+	reg	nlO1i;
+	reg	nlO1l;
+	reg	nlO1O;
+	reg	nlOii;
+	reg	nlOil;
+	reg	nlOiO;
+	reg	nlOli;
+	reg	nlOll;
+	reg	nlOlO;
+	reg	nlOOl;
+	wire	wire_n00i_dataout;
+	wire	wire_n00l_dataout;
+	wire	wire_n00O_dataout;
+	wire	wire_n01i_dataout;
+	wire	wire_n01l_dataout;
+	wire	wire_n01O_dataout;
+	wire	wire_n0ii_dataout;
+	wire	wire_n0il_dataout;
+	wire	wire_n0iO_dataout;
+	wire	wire_n0li_dataout;
+	wire	wire_n0ll_dataout;
+	wire	wire_n0lO_dataout;
+	wire	wire_n10i_dataout;
+	wire	wire_n10l_dataout;
+	wire	wire_n10O_dataout;
+	wire	wire_n11i_dataout;
+	wire	wire_n11l_dataout;
+	wire	wire_n11O_dataout;
+	wire	wire_n1ii_dataout;
+	wire	wire_n1il_dataout;
+	wire	wire_n1iO_dataout;
+	wire	wire_n1li_dataout;
+	wire	wire_n1ll_dataout;
+	wire	wire_n1lO_dataout;
+	wire	wire_n1Oi_dataout;
+	wire	wire_n1Ol_dataout;
+	wire	wire_n1OO_dataout;
+	wire	wire_nlOOO_dataout;
+	wire  [12:0]   wire_n0Oi_o;
+	wire  [11:0]   wire_n0Ol_o;
+	wire  [11:0]   wire_nl0iO_o;
+	wire  [27:0]   wire_nl0li_o;
+	wire  [11:0]   wire_nl0lO_o;
+	wire  [24:0]   wire_nl0Oi_o;
+	wire  wire_n0i_o;
+	wire  wire_n0l_o;
+	wire  wire_n0O_o;
+	wire  wire_n0OO_o;
+	wire  wire_n1i_o;
+	wire  wire_n1l_o;
+	wire  wire_n1O_o;
+	wire  wire_ni_o;
+	wire  wire_ni0i_o;
+	wire  wire_ni0l_o;
+	wire  wire_ni0O_o;
+	wire  wire_ni1i_o;
+	wire  wire_ni1l_o;
+	wire  wire_ni1O_o;
+	wire  wire_nii_o;
+	wire  wire_niii_o;
+	wire  wire_niil_o;
+	wire  wire_niiO_o;
+	wire  wire_nil_o;
+	wire  wire_nili_o;
+	wire  wire_nill_o;
+	wire  wire_nilO_o;
+	wire  wire_niO_o;
+	wire  wire_niOi_o;
+	wire  wire_niOii_o;
+	wire  wire_niOil_o;
+	wire  wire_niOiO_o;
+	wire  wire_niOl_o;
+	wire  wire_niOli_o;
+	wire  wire_niOll_o;
+	wire  wire_niOlO_o;
+	wire  wire_niOO_o;
+	wire  wire_niOOi_o;
+	wire  wire_niOOl_o;
+	wire  wire_niOOO_o;
+	wire  wire_nl_o;
+	wire  wire_nl01i_o;
+	wire  wire_nl0i_o;
+	wire  wire_nl0l_o;
+	wire  wire_nl0O_o;
+	wire  wire_nl10i_o;
+	wire  wire_nl10l_o;
+	wire  wire_nl10O_o;
+	wire  wire_nl11i_o;
+	wire  wire_nl11l_o;
+	wire  wire_nl11O_o;
+	wire  wire_nl1i_o;
+	wire  wire_nl1ii_o;
+	wire  wire_nl1il_o;
+	wire  wire_nl1iO_o;
+	wire  wire_nl1l_o;
+	wire  wire_nl1li_o;
+	wire  wire_nl1ll_o;
+	wire  wire_nl1lO_o;
+	wire  wire_nl1O_o;
+	wire  wire_nl1Oi_o;
+	wire  wire_nl1Ol_o;
+	wire  wire_nl1OO_o;
+	wire  wire_nli_o;
+	wire  wire_nlii_o;
+	wire  wire_nlil_o;
+	wire  wire_nliO_o;
+	wire  wire_nll_o;
+	wire  wire_nlli_o;
+	wire  wire_nlll_o;
+	wire  wire_nllO_o;
+	wire  wire_nlO_o;
+	wire  wire_nlOi_o;
+	wire  wire_nlOl_o;
+	wire  wire_nlOO_o;
+	wire  wire_nO_o;
+	wire  n0OlO;
+	wire  n0OOi;
+	wire  n0OOl;
+	wire  n0OOO;
+	wire  ni11O;
+
+	initial
+	begin
+		ni10i = 0;
+		ni10l = 0;
+		ni10O = 0;
+		nl0ii = 0;
+		nl0il = 0;
+		nl0ll = 0;
+		nllii = 0;
+		nllil = 0;
+		nlliO = 0;
+		nllli = 0;
+		nllll = 0;
+		nlllO = 0;
+		nllOi = 0;
+		nllOl = 0;
+		nllOO = 0;
+		nlO0i = 0;
+		nlO0l = 0;
+		nlO0O = 0;
+		nlO1i = 0;
+		nlO1l = 0;
+		nlO1O = 0;
+		nlOii = 0;
+		nlOil = 0;
+		nlOiO = 0;
+		nlOli = 0;
+		nlOll = 0;
+		nlOlO = 0;
+		nlOOl = 0;
+	end
+	always @ ( posedge clk or  posedge areset)
+	begin
+		if (areset == 1'b1) 
+		begin
+			ni10i <= 0;
+			ni10l <= 0;
+			ni10O <= 0;
+			nl0ii <= 0;
+			nl0il <= 0;
+			nl0ll <= 0;
+			nllii <= 0;
+			nllil <= 0;
+			nlliO <= 0;
+			nllli <= 0;
+			nllll <= 0;
+			nlllO <= 0;
+			nllOi <= 0;
+			nllOl <= 0;
+			nllOO <= 0;
+			nlO0i <= 0;
+			nlO0l <= 0;
+			nlO0O <= 0;
+			nlO1i <= 0;
+			nlO1l <= 0;
+			nlO1O <= 0;
+			nlOii <= 0;
+			nlOil <= 0;
+			nlOiO <= 0;
+			nlOli <= 0;
+			nlOll <= 0;
+			nlOlO <= 0;
+			nlOOl <= 0;
+		end
+		else 
+		begin
+			ni10i <= a[31];
+			ni10l <= n0OOi;
+			ni10O <= n0OlO;
+			nl0ii <= wire_nl0iO_o[11];
+			nl0il <= wire_nl0lO_o[11];
+			nl0ll <= wire_nlOOO_dataout;
+			nllii <= wire_n11i_dataout;
+			nllil <= wire_n11l_dataout;
+			nlliO <= wire_n11O_dataout;
+			nllli <= wire_n10i_dataout;
+			nllll <= wire_n10l_dataout;
+			nlllO <= wire_n10O_dataout;
+			nllOi <= wire_n1ii_dataout;
+			nllOl <= wire_n1il_dataout;
+			nllOO <= wire_n1iO_dataout;
+			nlO0i <= wire_n1Oi_dataout;
+			nlO0l <= wire_n1Ol_dataout;
+			nlO0O <= wire_n1OO_dataout;
+			nlO1i <= wire_n1li_dataout;
+			nlO1l <= wire_n1ll_dataout;
+			nlO1O <= wire_n1lO_dataout;
+			nlOii <= wire_n01i_dataout;
+			nlOil <= wire_n01l_dataout;
+			nlOiO <= wire_n01O_dataout;
+			nlOli <= wire_n00i_dataout;
+			nlOll <= wire_n00l_dataout;
+			nlOlO <= wire_n00O_dataout;
+			nlOOl <= wire_n0ii_dataout;
+		end
+	end
+	assign		wire_n00i_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_nl0i_o : wire_nl0l_o;
+	assign		wire_n00l_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_nl0l_o : wire_nl0O_o;
+	assign		wire_n00O_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_nl0O_o : wire_nlii_o;
+	assign		wire_n01i_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_nl1i_o : wire_nl1l_o;
+	assign		wire_n01l_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_nl1l_o : wire_nl1O_o;
+	assign		wire_n01O_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_nl1O_o : wire_nl0i_o;
+	and(wire_n0ii_dataout, wire_nlii_o, (~ wire_n0il_dataout));
+	or(wire_n0il_dataout, wire_n0Ol_o[1], ~(wire_n0Oi_o[12]));
+	or(wire_n0iO_dataout, wire_n0Ol_o[2], ~(wire_n0Oi_o[12]));
+	or(wire_n0li_dataout, wire_n0Ol_o[3], ~(wire_n0Oi_o[12]));
+	and(wire_n0ll_dataout, wire_n0Ol_o[4], wire_n0Oi_o[12]);
+	or(wire_n0lO_dataout, wire_n0Ol_o[5], ~(wire_n0Oi_o[12]));
+	assign		wire_n10i_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_ni0i_o : wire_ni0l_o;
+	assign		wire_n10l_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_ni0l_o : wire_ni0O_o;
+	assign		wire_n10O_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_ni0O_o : wire_niii_o;
+	assign		wire_n11i_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_ni1i_o : wire_ni1l_o;
+	assign		wire_n11l_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_ni1l_o : wire_ni1O_o;
+	assign		wire_n11O_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_ni1O_o : wire_ni0i_o;
+	assign		wire_n1ii_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_niii_o : wire_niil_o;
+	assign		wire_n1il_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_niil_o : wire_niiO_o;
+	assign		wire_n1iO_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_niiO_o : wire_nili_o;
+	assign		wire_n1li_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_nili_o : wire_nill_o;
+	assign		wire_n1ll_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_nill_o : wire_nilO_o;
+	assign		wire_n1lO_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_nilO_o : wire_niOi_o;
+	assign		wire_n1Oi_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_niOi_o : wire_niOl_o;
+	assign		wire_n1Ol_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_niOl_o : wire_niOO_o;
+	assign		wire_n1OO_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_niOO_o : wire_nl1i_o;
+	assign		wire_nlOOO_dataout = ((~ wire_n0il_dataout) === 1'b1) ? wire_n0OO_o : wire_ni1i_o;
+	oper_add   n0Oi
+	( 
+	.a({{2{wire_n0Ol_o[10]}}, wire_n0Ol_o[10:1], 1'b1}),
+	.b({{7{1'b1}}, 1'b0, 1'b1, {3{1'b0}}, 1'b1}),
+	.cin(1'b0),
+	.cout(),
+	.o(wire_n0Oi_o));
+	defparam
+		n0Oi.sgate_representation = 0,
+		n0Oi.width_a = 13,
+		n0Oi.width_b = 13,
+		n0Oi.width_o = 13;
+	oper_add   n0Ol
+	( 
+	.a({{3{1'b1}}, (~ a[30]), (~ a[29]), (~ a[28]), (~ a[27]), (~ a[26]), (~ a[25]), (~ a[24]), (~ a[23]), 1'b1}),
+	.b({{4{1'b0}}, {8{1'b1}}}),
+	.cin(1'b0),
+	.cout(),
+	.o(wire_n0Ol_o));
+	defparam
+		n0Ol.sgate_representation = 0,
+		n0Ol.width_a = 12,
+		n0Ol.width_b = 12,
+		n0Ol.width_o = 12;
+	oper_add   nl0iO
+	( 
+	.a({{3{1'b0}}, a[30:23], 1'b1}),
+	.b({{3{1'b1}}, 1'b0, {8{1'b1}}}),
+	.cin(1'b0),
+	.cout(),
+	.o(wire_nl0iO_o));
+	defparam
+		nl0iO.sgate_representation = 0,
+		nl0iO.width_a = 12,
+		nl0iO.width_b = 12,
+		nl0iO.width_o = 12;
+	oper_add   nl0li
+	( 
+	.a({{4{(~ wire_nl0Oi_o[24])}}, (~ wire_nl0Oi_o[23]), (~ wire_nl0Oi_o[22]), (~ wire_nl0Oi_o[21]), (~ wire_nl0Oi_o[20]), (~ wire_nl0Oi_o[19]), (~ wire_nl0Oi_o[18]), (~ wire_nl0Oi_o[17]), (~ wire_nl0Oi_o[16]), (~ wire_nl0Oi_o[15]), (~ wire_nl0Oi_o[14]), (~ wire_nl0Oi_o[13]), (~ wire_nl0Oi_o[12]), (~ wire_nl0Oi_o[11]), (~ wire_nl0Oi_o[10]), (~ wire_nl0Oi_o[9]), (~ wire_nl0Oi_o[8]), (~ wire_nl0Oi_o[7]), (~ wire_nl0Oi_o[6]), (~ wire_nl0Oi_o[5]), (~ wire_nl0Oi_o[4]), (~ wire_nl0Oi_o[3]), (~ wire_nl0Oi_o[2]), (~ wire_nl0Oi_o[1]), 1'b1}),
+	.b({{5{1'b0}}, {23{1'b1}}}),
+	.cin(1'b0),
+	.cout(),
+	.o(wire_nl0li_o));
+	defparam
+		nl0li.sgate_representation = 0,
+		nl0li.width_a = 28,
+		nl0li.width_b = 28,
+		nl0li.width_o = 28;
+	oper_add   nl0lO
+	( 
+	.a({{3{1'b1}}, (~ a[30]), (~ a[29]), (~ a[28]), (~ a[27]), (~ a[26]), (~ a[25]), (~ a[24]), (~ a[23]), 1'b1}),
+	.b({{4{1'b0}}, {2{1'b1}}, 1'b0, 1'b1, {3{1'b0}}, 1'b1}),
+	.cin(1'b0),
+	.cout(),
+	.o(wire_nl0lO_o));
+	defparam
+		nl0lO.sgate_representation = 0,
+		nl0lO.width_a = 12,
+		nl0lO.width_b = 12,
+		nl0lO.width_o = 12;
+	oper_add   nl0Oi
+	( 
+	.a({{2{ni10i}}, (nlOOl ^ ni10i), (nlOlO ^ ni10i), (nlOll ^ ni10i), (nlOli ^ ni10i), (nlOiO ^ ni10i), (nlOil ^ ni10i), (nlOii ^ ni10i), (nlO0O ^ ni10i), (nlO0l ^ ni10i), (nlO0i ^ ni10i), (nlO1O ^ ni10i), (nlO1l ^ ni10i), (nlO1i ^ ni10i), (nllOO ^ ni10i), (nllOl ^ ni10i), (nllOi ^ ni10i), (nlllO ^ ni10i), (nllll ^ ni10i), (nllli ^ ni10i), (nlliO ^ ni10i), (nllil ^ ni10i), (nllii ^ ni10i), (nl0ll ^ ni10i)}),
+	.b({{24{1'b0}}, 1'b1}),
+	.cin(1'b0),
+	.cout(),
+	.o(wire_nl0Oi_o));
+	defparam
+		nl0Oi.sgate_representation = 0,
+		nl0Oi.width_a = 25,
+		nl0Oi.width_b = 25,
+		nl0Oi.width_o = 25;
+	oper_mux   n0i
+	( 
+	.data({{2{1'b0}}, a[20], a[12]}),
+	.o(wire_n0i_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		n0i.width_data = 4,
+		n0i.width_sel = 2;
+	oper_mux   n0l
+	( 
+	.data({{2{1'b0}}, a[21], a[13]}),
+	.o(wire_n0l_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		n0l.width_data = 4,
+		n0l.width_sel = 2;
+	oper_mux   n0O
+	( 
+	.data({{2{1'b0}}, a[22], a[14]}),
+	.o(wire_n0O_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		n0O.width_data = 4,
+		n0O.width_sel = 2;
+	oper_mux   n0OO
+	( 
+	.data({wire_nlOl_o, wire_nllO_o, wire_nlli_o, wire_nlil_o}),
+	.o(wire_n0OO_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		n0OO.width_data = 4,
+		n0OO.width_sel = 2;
+	oper_mux   n1i
+	( 
+	.data({{2{1'b0}}, a[17], a[9]}),
+	.o(wire_n1i_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		n1i.width_data = 4,
+		n1i.width_sel = 2;
+	oper_mux   n1l
+	( 
+	.data({{2{1'b0}}, a[18], a[10]}),
+	.o(wire_n1l_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		n1l.width_data = 4,
+		n1l.width_sel = 2;
+	oper_mux   n1O
+	( 
+	.data({{2{1'b0}}, a[19], a[11]}),
+	.o(wire_n1O_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		n1O.width_data = 4,
+		n1O.width_sel = 2;
+	oper_mux   ni
+	( 
+	.data({{3{1'b0}}, a[21]}),
+	.o(wire_ni_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		ni.width_data = 4,
+		ni.width_sel = 2;
+	oper_mux   ni0i
+	( 
+	.data({wire_n1O_o, wire_n1i_o, wire_nlOl_o, wire_nllO_o}),
+	.o(wire_ni0i_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		ni0i.width_data = 4,
+		ni0i.width_sel = 2;
+	oper_mux   ni0l
+	( 
+	.data({wire_n0i_o, wire_n1l_o, wire_nlOO_o, wire_nlOi_o}),
+	.o(wire_ni0l_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		ni0l.width_data = 4,
+		ni0l.width_sel = 2;
+	oper_mux   ni0O
+	( 
+	.data({wire_n0l_o, wire_n1O_o, wire_n1i_o, wire_nlOl_o}),
+	.o(wire_ni0O_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		ni0O.width_data = 4,
+		ni0O.width_sel = 2;
+	oper_mux   ni1i
+	( 
+	.data({wire_nlOO_o, wire_nlOi_o, wire_nlll_o, wire_nliO_o}),
+	.o(wire_ni1i_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		ni1i.width_data = 4,
+		ni1i.width_sel = 2;
+	oper_mux   ni1l
+	( 
+	.data({wire_n1i_o, wire_nlOl_o, wire_nllO_o, wire_nlli_o}),
+	.o(wire_ni1l_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		ni1l.width_data = 4,
+		ni1l.width_sel = 2;
+	oper_mux   ni1O
+	( 
+	.data({wire_n1l_o, wire_nlOO_o, wire_nlOi_o, wire_nlll_o}),
+	.o(wire_ni1O_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		ni1O.width_data = 4,
+		ni1O.width_sel = 2;
+	oper_mux   nii
+	( 
+	.data({{2{1'b0}}, (~ ni11O), a[15]}),
+	.o(wire_nii_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nii.width_data = 4,
+		nii.width_sel = 2;
+	oper_mux   niii
+	( 
+	.data({wire_n0O_o, wire_n0i_o, wire_n1l_o, wire_nlOO_o}),
+	.o(wire_niii_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		niii.width_data = 4,
+		niii.width_sel = 2;
+	oper_mux   niil
+	( 
+	.data({wire_nii_o, wire_n0l_o, wire_n1O_o, wire_n1i_o}),
+	.o(wire_niil_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		niil.width_data = 4,
+		niil.width_sel = 2;
+	oper_mux   niiO
+	( 
+	.data({wire_nil_o, wire_n0O_o, wire_n0i_o, wire_n1l_o}),
+	.o(wire_niiO_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		niiO.width_data = 4,
+		niiO.width_sel = 2;
+	oper_mux   nil
+	( 
+	.data({{3{1'b0}}, a[16]}),
+	.o(wire_nil_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nil.width_data = 4,
+		nil.width_sel = 2;
+	oper_mux   nili
+	( 
+	.data({wire_niO_o, wire_nii_o, wire_n0l_o, wire_n1O_o}),
+	.o(wire_nili_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		nili.width_data = 4,
+		nili.width_sel = 2;
+	oper_mux   nill
+	( 
+	.data({wire_nli_o, wire_nil_o, wire_n0O_o, wire_n0i_o}),
+	.o(wire_nill_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		nill.width_data = 4,
+		nill.width_sel = 2;
+	oper_mux   nilO
+	( 
+	.data({wire_nll_o, wire_niO_o, wire_nii_o, wire_n0l_o}),
+	.o(wire_nilO_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		nilO.width_data = 4,
+		nilO.width_sel = 2;
+	oper_mux   niO
+	( 
+	.data({{3{1'b0}}, a[17]}),
+	.o(wire_niO_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		niO.width_data = 4,
+		niO.width_sel = 2;
+	oper_mux   niOi
+	( 
+	.data({wire_nlO_o, wire_nli_o, wire_nil_o, wire_n0O_o}),
+	.o(wire_niOi_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		niOi.width_data = 4,
+		niOi.width_sel = 2;
+	oper_mux   niOii
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[1]}),
+	.o(wire_niOii_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		niOii.width_data = 4,
+		niOii.width_sel = 2;
+	oper_mux   niOil
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[2]}),
+	.o(wire_niOil_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		niOil.width_data = 4,
+		niOil.width_sel = 2;
+	oper_mux   niOiO
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[3]}),
+	.o(wire_niOiO_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		niOiO.width_data = 4,
+		niOiO.width_sel = 2;
+	oper_mux   niOl
+	( 
+	.data({wire_ni_o, wire_nll_o, wire_niO_o, wire_nii_o}),
+	.o(wire_niOl_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		niOl.width_data = 4,
+		niOl.width_sel = 2;
+	oper_mux   niOli
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[4]}),
+	.o(wire_niOli_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		niOli.width_data = 4,
+		niOli.width_sel = 2;
+	oper_mux   niOll
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[5]}),
+	.o(wire_niOll_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		niOll.width_data = 4,
+		niOll.width_sel = 2;
+	oper_mux   niOlO
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[6]}),
+	.o(wire_niOlO_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		niOlO.width_data = 4,
+		niOlO.width_sel = 2;
+	oper_mux   niOO
+	( 
+	.data({wire_nl_o, wire_nlO_o, wire_nli_o, wire_nil_o}),
+	.o(wire_niOO_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		niOO.width_data = 4,
+		niOO.width_sel = 2;
+	oper_mux   niOOi
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[7]}),
+	.o(wire_niOOi_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		niOOi.width_data = 4,
+		niOOi.width_sel = 2;
+	oper_mux   niOOl
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[8]}),
+	.o(wire_niOOl_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		niOOl.width_data = 4,
+		niOOl.width_sel = 2;
+	oper_mux   niOOO
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[9]}),
+	.o(wire_niOOO_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		niOOO.width_data = 4,
+		niOOO.width_sel = 2;
+	oper_mux   nl
+	( 
+	.data({{3{1'b0}}, a[22]}),
+	.o(wire_nl_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nl.width_data = 4,
+		nl.width_sel = 2;
+	oper_mux   nl01i
+	( 
+	.data({1'b1, 1'b0, {2{1'b1}}, {2{1'b0}}, {2{1'b1}}}),
+	.o(wire_nl01i_o),
+	.sel({ni10i, nl0il, n0OOl}));
+	defparam
+		nl01i.width_data = 8,
+		nl01i.width_sel = 3;
+	oper_mux   nl0i
+	( 
+	.data({{2{1'b0}}, wire_nl_o, wire_nlO_o}),
+	.o(wire_nl0i_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		nl0i.width_data = 4,
+		nl0i.width_sel = 2;
+	oper_mux   nl0l
+	( 
+	.data({{2{1'b0}}, wire_nO_o, wire_ni_o}),
+	.o(wire_nl0l_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		nl0l.width_data = 4,
+		nl0l.width_sel = 2;
+	oper_mux   nl0O
+	( 
+	.data({{3{1'b0}}, wire_nl_o}),
+	.o(wire_nl0O_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		nl0O.width_data = 4,
+		nl0O.width_sel = 2;
+	oper_mux   nl10i
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[13]}),
+	.o(wire_nl10i_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		nl10i.width_data = 4,
+		nl10i.width_sel = 2;
+	oper_mux   nl10l
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[14]}),
+	.o(wire_nl10l_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		nl10l.width_data = 4,
+		nl10l.width_sel = 2;
+	oper_mux   nl10O
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[15]}),
+	.o(wire_nl10O_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		nl10O.width_data = 4,
+		nl10O.width_sel = 2;
+	oper_mux   nl11i
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[10]}),
+	.o(wire_nl11i_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		nl11i.width_data = 4,
+		nl11i.width_sel = 2;
+	oper_mux   nl11l
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[11]}),
+	.o(wire_nl11l_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		nl11l.width_data = 4,
+		nl11l.width_sel = 2;
+	oper_mux   nl11O
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[12]}),
+	.o(wire_nl11O_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		nl11O.width_data = 4,
+		nl11O.width_sel = 2;
+	oper_mux   nl1i
+	( 
+	.data({wire_nO_o, wire_ni_o, wire_nll_o, wire_niO_o}),
+	.o(wire_nl1i_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		nl1i.width_data = 4,
+		nl1i.width_sel = 2;
+	oper_mux   nl1ii
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[16]}),
+	.o(wire_nl1ii_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		nl1ii.width_data = 4,
+		nl1ii.width_sel = 2;
+	oper_mux   nl1il
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[17]}),
+	.o(wire_nl1il_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		nl1il.width_data = 4,
+		nl1il.width_sel = 2;
+	oper_mux   nl1iO
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[18]}),
+	.o(wire_nl1iO_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		nl1iO.width_data = 4,
+		nl1iO.width_sel = 2;
+	oper_mux   nl1l
+	( 
+	.data({1'b0, wire_nl_o, wire_nlO_o, wire_nli_o}),
+	.o(wire_nl1l_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		nl1l.width_data = 4,
+		nl1l.width_sel = 2;
+	oper_mux   nl1li
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[19]}),
+	.o(wire_nl1li_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		nl1li.width_data = 4,
+		nl1li.width_sel = 2;
+	oper_mux   nl1ll
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[20]}),
+	.o(wire_nl1ll_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		nl1ll.width_data = 4,
+		nl1ll.width_sel = 2;
+	oper_mux   nl1lO
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[21]}),
+	.o(wire_nl1lO_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		nl1lO.width_data = 4,
+		nl1lO.width_sel = 2;
+	oper_mux   nl1O
+	( 
+	.data({1'b0, wire_nO_o, wire_ni_o, wire_nll_o}),
+	.o(wire_nl1O_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		nl1O.width_data = 4,
+		nl1O.width_sel = 2;
+	oper_mux   nl1Oi
+	( 
+	.data({{2{1'b0}}, 1'b1, wire_nl0Oi_o[22]}),
+	.o(wire_nl1Oi_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		nl1Oi.width_data = 4,
+		nl1Oi.width_sel = 2;
+	oper_mux   nl1Ol
+	( 
+	.data({1'b0, 1'b1, 1'b0, wire_nl0Oi_o[23]}),
+	.o(wire_nl1Ol_o),
+	.sel({wire_nl01i_o, wire_nl1OO_o}));
+	defparam
+		nl1Ol.width_data = 4,
+		nl1Ol.width_sel = 2;
+	oper_mux   nl1OO
+	( 
+	.data({{2{1'b0}}, {3{1'b1}}, 1'b0, {2{1'b1}}}),
+	.o(wire_nl1OO_o),
+	.sel({ni10i, nl0il, n0OOl}));
+	defparam
+		nl1OO.width_data = 8,
+		nl1OO.width_sel = 3;
+	oper_mux   nli
+	( 
+	.data({{3{1'b0}}, a[18]}),
+	.o(wire_nli_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nli.width_data = 4,
+		nli.width_sel = 2;
+	oper_mux   nlii
+	( 
+	.data({{3{1'b0}}, wire_nO_o}),
+	.o(wire_nlii_o),
+	.sel({wire_n0li_dataout, wire_n0iO_dataout}));
+	defparam
+		nlii.width_data = 4,
+		nlii.width_sel = 2;
+	oper_mux   nlil
+	( 
+	.data({1'b0, a[17], a[9], a[1]}),
+	.o(wire_nlil_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nlil.width_data = 4,
+		nlil.width_sel = 2;
+	oper_mux   nliO
+	( 
+	.data({1'b0, a[18], a[10], a[2]}),
+	.o(wire_nliO_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nliO.width_data = 4,
+		nliO.width_sel = 2;
+	oper_mux   nll
+	( 
+	.data({{3{1'b0}}, a[19]}),
+	.o(wire_nll_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nll.width_data = 4,
+		nll.width_sel = 2;
+	oper_mux   nlli
+	( 
+	.data({1'b0, a[19], a[11], a[3]}),
+	.o(wire_nlli_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nlli.width_data = 4,
+		nlli.width_sel = 2;
+	oper_mux   nlll
+	( 
+	.data({1'b0, a[20], a[12], a[4]}),
+	.o(wire_nlll_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nlll.width_data = 4,
+		nlll.width_sel = 2;
+	oper_mux   nllO
+	( 
+	.data({1'b0, a[21], a[13], a[5]}),
+	.o(wire_nllO_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nllO.width_data = 4,
+		nllO.width_sel = 2;
+	oper_mux   nlO
+	( 
+	.data({{3{1'b0}}, a[20]}),
+	.o(wire_nlO_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nlO.width_data = 4,
+		nlO.width_sel = 2;
+	oper_mux   nlOi
+	( 
+	.data({1'b0, a[22], a[14], a[6]}),
+	.o(wire_nlOi_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nlOi.width_data = 4,
+		nlOi.width_sel = 2;
+	oper_mux   nlOl
+	( 
+	.data({1'b0, (~ ni11O), a[15], a[7]}),
+	.o(wire_nlOl_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nlOl.width_data = 4,
+		nlOl.width_sel = 2;
+	oper_mux   nlOO
+	( 
+	.data({{2{1'b0}}, a[16], a[8]}),
+	.o(wire_nlOO_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nlOO.width_data = 4,
+		nlOO.width_sel = 2;
+	oper_mux   nO
+	( 
+	.data({{3{1'b0}}, (~ ni11O)}),
+	.o(wire_nO_o),
+	.sel({wire_n0lO_dataout, wire_n0ll_dataout}));
+	defparam
+		nO.width_data = 4,
+		nO.width_sel = 2;
+	assign
+		n0OlO = (((((((a[23] & a[24]) & a[25]) & a[26]) & a[27]) & a[28]) & a[29]) & a[30]),
+		n0OOi = (((((((((((((((((((((((~ a[0]) & (~ a[1])) & (~ a[2])) & (~ a[3])) & (~ a[4])) & (~ a[5])) & (~ a[6])) & (~ a[7])) & (~ a[8])) & (~ a[9])) & (~ a[10])) & (~ a[11])) & (~ a[12])) & (~ a[13])) & (~ a[14])) & (~ a[15])) & (~ a[16])) & (~ a[17])) & (~ a[18])) & (~ a[19])) & (~ a[20])) & (~ a[21])) & (~ a[22])),
+		n0OOl = (wire_nl0li_o[27] | ((~ nl0ii) | ((ni10l & ni10O) | ((~ ni10l) & ni10O)))),
+		n0OOO = 1'b1,
+		ni11O = ((((((((~ a[23]) & (~ a[24])) & (~ a[25])) & (~ a[26])) & (~ a[27])) & (~ a[28])) & (~ a[29])) & (~ a[30])),
+		q = {wire_nl1Ol_o, wire_nl1Oi_o, wire_nl1lO_o, wire_nl1ll_o, wire_nl1li_o, wire_nl1iO_o, wire_nl1il_o, wire_nl1ii_o, wire_nl10O_o, wire_nl10l_o, wire_nl10i_o, wire_nl11O_o, wire_nl11l_o, wire_nl11i_o, wire_niOOO_o, wire_niOOl_o, wire_niOOi_o, wire_niOlO_o, wire_niOll_o, wire_niOli_o, wire_niOiO_o, wire_niOil_o, wire_niOii_o};
+endmodule //conv_to_23
+//synopsys translate_on
+//VALID FILE

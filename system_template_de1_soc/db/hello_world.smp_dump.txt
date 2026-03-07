@@ -1,0 +1,7 @@
+
+State Machine - |hello_world|first_nios2_system:inst|cordic_top:cordic_v1_0|state
+Name state.CONV2 state.CORDIC state.CONV1 state.IDLE 
+state.IDLE 0 0 0 0 
+state.CONV1 0 0 1 1 
+state.CORDIC 0 1 0 1 
+state.CONV2 1 0 0 1 

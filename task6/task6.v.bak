@@ -1,0 +1,38 @@
+module mul_top 
+  (
+	input clk,
+	input reset,
+   input [31:0]  a,
+   input [31:0]  b,
+   output [31:0]  result_add,
+	output [31:0]  result_mul,
+	output [31:0]  result_sub
+   );
+    
+  
+    
+ fp_add add(
+        .clk(clk),
+        .areset(areset),
+        .a(dataa),
+        .b(datab),
+        .q(result_add)
+    );
+	
+	fp_sub sub(
+        .clk(clk),
+        .areset(areset),
+        .a(dataa),
+        .b(datab),
+        .q(result_sub)
+    );
+	
+	fp_mul mul(
+        .clk(clk),
+        .areset(areset),
+        .a(dataa),
+        .b(datab),
+        .q(result_mul)
+    );
+	 
+endmodule // mul_top 
