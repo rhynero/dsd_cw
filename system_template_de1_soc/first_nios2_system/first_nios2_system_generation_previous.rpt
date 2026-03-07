@@ -2,10 +2,22 @@ Info: Starting: Create block symbol file (.bsf)
 Info: qsys-generate D:\Imperial\2025-2026\DSD\DSD_CW_Material_Students\DE1-SoC\system_template_de1_soc\first_nios2_system.qsys --block-symbol-file --output-directory=D:\Imperial\2025-2026\DSD\DSD_CW_Material_Students\DE1-SoC\system_template_de1_soc\first_nios2_system --family="Cyclone V" --part=5CSEMA5F31C6
 Progress: Loading system_template_de1_soc/first_nios2_system.qsys
 Progress: Reading input file
+Progress: Adding a_23_to_fp_0 [23_to_fp 1.0]
+Progress: Parameterizing module a_23_to_fp_0
 Progress: Adding clk_0 [clock_source 23.1]
 Progress: Parameterizing module clk_0
+Progress: Adding cordic_v1_0 [cordic_v1 1.0]
+Progress: Parameterizing module cordic_v1_0
 Progress: Adding cpu [altera_nios2_gen2 23.1]
 Progress: Parameterizing module cpu
+Progress: Adding fp_add_single_0 [fp_add_single 1.0]
+Progress: Parameterizing module fp_add_single_0
+Progress: Adding fp_mul_single_0 [fp_mul_single 1.0]
+Progress: Parameterizing module fp_mul_single_0
+Progress: Adding fp_sub_single_0 [fp_sub_single 1.0]
+Progress: Parameterizing module fp_sub_single_0
+Progress: Adding fp_to_23_0 [fp_to_23 1.0]
+Progress: Parameterizing module fp_to_23_0
 Progress: Adding jtag_uart [altera_avalon_jtag_uart 23.1]
 Progress: Parameterizing module jtag_uart
 Progress: Adding led_pio [altera_avalon_pio 23.1]
@@ -31,10 +43,22 @@ Info: Starting: Create HDL design files for synthesis
 Info: qsys-generate D:\Imperial\2025-2026\DSD\DSD_CW_Material_Students\DE1-SoC\system_template_de1_soc\first_nios2_system.qsys --synthesis=VERILOG --output-directory=D:\Imperial\2025-2026\DSD\DSD_CW_Material_Students\DE1-SoC\system_template_de1_soc\first_nios2_system\synthesis --family="Cyclone V" --part=5CSEMA5F31C6
 Progress: Loading system_template_de1_soc/first_nios2_system.qsys
 Progress: Reading input file
+Progress: Adding a_23_to_fp_0 [23_to_fp 1.0]
+Progress: Parameterizing module a_23_to_fp_0
 Progress: Adding clk_0 [clock_source 23.1]
 Progress: Parameterizing module clk_0
+Progress: Adding cordic_v1_0 [cordic_v1 1.0]
+Progress: Parameterizing module cordic_v1_0
 Progress: Adding cpu [altera_nios2_gen2 23.1]
 Progress: Parameterizing module cpu
+Progress: Adding fp_add_single_0 [fp_add_single 1.0]
+Progress: Parameterizing module fp_add_single_0
+Progress: Adding fp_mul_single_0 [fp_mul_single 1.0]
+Progress: Parameterizing module fp_mul_single_0
+Progress: Adding fp_sub_single_0 [fp_sub_single 1.0]
+Progress: Parameterizing module fp_sub_single_0
+Progress: Adding fp_to_23_0 [fp_to_23 1.0]
+Progress: Parameterizing module fp_to_23_0
 Progress: Adding jtag_uart [altera_avalon_jtag_uart 23.1]
 Progress: Parameterizing module jtag_uart
 Progress: Adding led_pio [altera_avalon_pio 23.1]
@@ -54,24 +78,42 @@ Info: first_nios2_system.jtag_uart: JTAG UART IP input clock need to be at least
 Info: first_nios2_system.sysid: System ID is not assigned automatically. Edit the System ID parameter to provide a unique ID
 Info: first_nios2_system.sysid: Time stamp will be automatically updated when this component is generated.
 Info: first_nios2_system: Generating first_nios2_system "first_nios2_system" for QUARTUS_SYNTH
+Warning: first_nios2_system: "No matching role found for cpu_custom_instruction_master_translator:ci_slave:ci_slave_result (result)"
+Warning: first_nios2_system: "No matching role found for cpu_custom_instruction_master_multi_xconnect:ci_slave:ci_slave_ipending (ipending)"
+Warning: first_nios2_system: "No matching role found for cpu_custom_instruction_master_multi_xconnect:ci_slave:ci_slave_estatus (estatus)"
+Warning: first_nios2_system: "No matching role found for cpu_custom_instruction_master_multi_slave_translator0:ci_master:ci_master_clken (clk_en)"
+Warning: first_nios2_system: "No matching role found for cpu_custom_instruction_master_multi_slave_translator1:ci_master:ci_master_clken (clk_en)"
+Warning: first_nios2_system: "No matching role found for cpu_custom_instruction_master_multi_slave_translator2:ci_master:ci_master_clken (clk_en)"
+Warning: first_nios2_system: "No matching role found for cpu_custom_instruction_master_multi_slave_translator3:ci_master:ci_master_clken (clk_en)"
+Warning: first_nios2_system: "No matching role found for cpu_custom_instruction_master_multi_slave_translator4:ci_master:ci_master_clken (clk_en)"
+Warning: first_nios2_system: "No matching role found for cpu_custom_instruction_master_multi_slave_translator5:ci_master:ci_master_clken (clk_en)"
+Info: a_23_to_fp_0: "first_nios2_system" instantiated 23_to_fp "a_23_to_fp_0"
+Info: cordic_v1_0: "first_nios2_system" instantiated cordic_v1 "cordic_v1_0"
 Info: cpu: "first_nios2_system" instantiated altera_nios2_gen2 "cpu"
+Info: fp_add_single_0: "first_nios2_system" instantiated fp_add_single "fp_add_single_0"
+Info: fp_mul_single_0: "first_nios2_system" instantiated fp_mul_single "fp_mul_single_0"
+Info: fp_sub_single_0: "first_nios2_system" instantiated fp_sub_single "fp_sub_single_0"
+Info: fp_to_23_0: "first_nios2_system" instantiated fp_to_23 "fp_to_23_0"
 Info: jtag_uart: Starting RTL generation for module 'first_nios2_system_jtag_uart'
-Info: jtag_uart:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_jtag_uart -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_jtag_uart/generate_rtl.pl --name=first_nios2_system_jtag_uart --dir=C:/Users/KEVINH~1/AppData/Local/Temp/alt0473_3229080395413427668.dir/0002_jtag_uart_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/KEVINH~1/AppData/Local/Temp/alt0473_3229080395413427668.dir/0002_jtag_uart_gen//first_nios2_system_jtag_uart_component_configuration.pl  --do_build_sim=0  ]
+Info: jtag_uart:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_jtag_uart -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_jtag_uart/generate_rtl.pl --name=first_nios2_system_jtag_uart --dir=C:/Users/KEVINH~1/AppData/Local/Temp/alt0518_4124221678223205426.dir/0011_jtag_uart_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/KEVINH~1/AppData/Local/Temp/alt0518_4124221678223205426.dir/0011_jtag_uart_gen//first_nios2_system_jtag_uart_component_configuration.pl  --do_build_sim=0  ]
 Info: jtag_uart: Done RTL generation for module 'first_nios2_system_jtag_uart'
 Info: jtag_uart: "first_nios2_system" instantiated altera_avalon_jtag_uart "jtag_uart"
 Info: led_pio: Starting RTL generation for module 'first_nios2_system_led_pio'
-Info: led_pio:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio/generate_rtl.pl --name=first_nios2_system_led_pio --dir=C:/Users/KEVINH~1/AppData/Local/Temp/alt0473_3229080395413427668.dir/0003_led_pio_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/KEVINH~1/AppData/Local/Temp/alt0473_3229080395413427668.dir/0003_led_pio_gen//first_nios2_system_led_pio_component_configuration.pl  --do_build_sim=0  ]
+Info: led_pio:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio/generate_rtl.pl --name=first_nios2_system_led_pio --dir=C:/Users/KEVINH~1/AppData/Local/Temp/alt0518_4124221678223205426.dir/0012_led_pio_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/KEVINH~1/AppData/Local/Temp/alt0518_4124221678223205426.dir/0012_led_pio_gen//first_nios2_system_led_pio_component_configuration.pl  --do_build_sim=0  ]
 Info: led_pio: Done RTL generation for module 'first_nios2_system_led_pio'
 Info: led_pio: "first_nios2_system" instantiated altera_avalon_pio "led_pio"
 Info: onchip_mem: Starting RTL generation for module 'first_nios2_system_onchip_mem'
-Info: onchip_mem:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2 -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2/generate_rtl.pl --name=first_nios2_system_onchip_mem --dir=C:/Users/KEVINH~1/AppData/Local/Temp/alt0473_3229080395413427668.dir/0004_onchip_mem_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/KEVINH~1/AppData/Local/Temp/alt0473_3229080395413427668.dir/0004_onchip_mem_gen//first_nios2_system_onchip_mem_component_configuration.pl  --do_build_sim=0  ]
+Info: onchip_mem:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2 -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2/generate_rtl.pl --name=first_nios2_system_onchip_mem --dir=C:/Users/KEVINH~1/AppData/Local/Temp/alt0518_4124221678223205426.dir/0013_onchip_mem_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/KEVINH~1/AppData/Local/Temp/alt0518_4124221678223205426.dir/0013_onchip_mem_gen//first_nios2_system_onchip_mem_component_configuration.pl  --do_build_sim=0  ]
 Info: onchip_mem: Done RTL generation for module 'first_nios2_system_onchip_mem'
 Info: onchip_mem: "first_nios2_system" instantiated altera_avalon_onchip_memory2 "onchip_mem"
 Info: sys_clk_timer: Starting RTL generation for module 'first_nios2_system_sys_clk_timer'
-Info: sys_clk_timer:   Generation command is [exec C:/intelFPGA_lite/23.1std/quartus/bin64//perl/bin/perl.exe -I C:/intelFPGA_lite/23.1std/quartus/bin64//perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_timer -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_timer/generate_rtl.pl --name=first_nios2_system_sys_clk_timer --dir=C:/Users/KEVINH~1/AppData/Local/Temp/alt0473_3229080395413427668.dir/0005_sys_clk_timer_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/KEVINH~1/AppData/Local/Temp/alt0473_3229080395413427668.dir/0005_sys_clk_timer_gen//first_nios2_system_sys_clk_timer_component_configuration.pl  --do_build_sim=0  ]
+Info: sys_clk_timer:   Generation command is [exec C:/intelFPGA_lite/23.1std/quartus/bin64//perl/bin/perl.exe -I C:/intelFPGA_lite/23.1std/quartus/bin64//perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_timer -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_timer/generate_rtl.pl --name=first_nios2_system_sys_clk_timer --dir=C:/Users/KEVINH~1/AppData/Local/Temp/alt0518_4124221678223205426.dir/0014_sys_clk_timer_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/KEVINH~1/AppData/Local/Temp/alt0518_4124221678223205426.dir/0014_sys_clk_timer_gen//first_nios2_system_sys_clk_timer_component_configuration.pl  --do_build_sim=0  ]
 Info: sys_clk_timer: Done RTL generation for module 'first_nios2_system_sys_clk_timer'
 Info: sys_clk_timer: "first_nios2_system" instantiated altera_avalon_timer "sys_clk_timer"
 Info: sysid: "first_nios2_system" instantiated altera_avalon_sysid_qsys "sysid"
+Info: cpu_custom_instruction_master_translator: "first_nios2_system" instantiated altera_customins_master_translator "cpu_custom_instruction_master_translator"
+Info: cpu_custom_instruction_master_multi_xconnect: "first_nios2_system" instantiated altera_customins_xconnect "cpu_custom_instruction_master_multi_xconnect"
+Info: cpu_custom_instruction_master_multi_slave_translator0: "first_nios2_system" instantiated altera_customins_slave_translator "cpu_custom_instruction_master_multi_slave_translator0"
 Info: avalon_st_adapter: Inserting error_adapter: error_adapter_0
 Info: avalon_st_adapter_001: Inserting error_adapter: error_adapter_0
 Info: avalon_st_adapter_002: Inserting error_adapter: error_adapter_0
@@ -82,21 +124,21 @@ Info: mm_interconnect_0: "first_nios2_system" instantiated altera_mm_interconnec
 Info: irq_mapper: "first_nios2_system" instantiated altera_irq_mapper "irq_mapper"
 Info: rst_controller: "first_nios2_system" instantiated altera_reset_controller "rst_controller"
 Info: cpu: Starting RTL generation for module 'first_nios2_system_cpu_cpu'
-Info: cpu:   Generation command is [exec C:/intelFPGA_lite/23.1std/quartus/bin64//perl/bin/perl.exe -I C:/intelFPGA_lite/23.1std/quartus/bin64//perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/cpu_lib -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/nios_lib -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2 -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2 -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/generate_rtl.pl --name=first_nios2_system_cpu_cpu --dir=C:/Users/KEVINH~1/AppData/Local/Temp/alt0473_3229080395413427668.dir/0009_cpu_gen/ --quartus_bindir=C:/intelFPGA_lite/23.1std/quartus/bin64/ --verilog --config=C:/Users/KEVINH~1/AppData/Local/Temp/alt0473_3229080395413427668.dir/0009_cpu_gen//first_nios2_system_cpu_cpu_processor_configuration.pl  --do_build_sim=0  ]
-Info: cpu: # 2026.01.20 16:33:20 (*) Starting Nios II generation
-Info: cpu: # 2026.01.20 16:33:20 (*)   Elaborating CPU configuration settings
-Info: cpu: # 2026.01.20 16:33:20 (*)   Creating all objects for CPU
-Info: cpu: # 2026.01.20 16:33:20 (*)     Testbench
-Info: cpu: # 2026.01.20 16:33:20 (*)     Instruction decoding
-Info: cpu: # 2026.01.20 16:33:20 (*)       Instruction fields
-Info: cpu: # 2026.01.20 16:33:20 (*)       Instruction decodes
-Info: cpu: # 2026.01.20 16:33:21 (*)       Signals for RTL simulation waveforms
-Info: cpu: # 2026.01.20 16:33:21 (*)       Instruction controls
-Info: cpu: # 2026.01.20 16:33:21 (*)     Pipeline frontend
-Info: cpu: # 2026.01.20 16:33:21 (*)     Pipeline backend
-Info: cpu: # 2026.01.20 16:33:22 (*)   Generating RTL from CPU objects
-Info: cpu: # 2026.01.20 16:33:22 (*)   Creating plain-text RTL
-Info: cpu: # 2026.01.20 16:33:22 (*) Done Nios II generation
+Info: cpu:   Generation command is [exec C:/intelFPGA_lite/23.1std/quartus/bin64//perl/bin/perl.exe -I C:/intelFPGA_lite/23.1std/quartus/bin64//perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/cpu_lib -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/nios_lib -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2 -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2 -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/generate_rtl.pl --name=first_nios2_system_cpu_cpu --dir=C:/Users/KEVINH~1/AppData/Local/Temp/alt0518_4124221678223205426.dir/0021_cpu_gen/ --quartus_bindir=C:/intelFPGA_lite/23.1std/quartus/bin64/ --verilog --config=C:/Users/KEVINH~1/AppData/Local/Temp/alt0518_4124221678223205426.dir/0021_cpu_gen//first_nios2_system_cpu_cpu_processor_configuration.pl  --do_build_sim=0  ]
+Info: cpu: # 2026.03.06 22:53:28 (*) Starting Nios II generation
+Info: cpu: # 2026.03.06 22:53:28 (*)   Elaborating CPU configuration settings
+Info: cpu: # 2026.03.06 22:53:28 (*)   Creating all objects for CPU
+Info: cpu: # 2026.03.06 22:53:28 (*)     Testbench
+Info: cpu: # 2026.03.06 22:53:28 (*)     Instruction decoding
+Info: cpu: # 2026.03.06 22:53:28 (*)       Instruction fields
+Info: cpu: # 2026.03.06 22:53:28 (*)       Instruction decodes
+Info: cpu: # 2026.03.06 22:53:29 (*)       Signals for RTL simulation waveforms
+Info: cpu: # 2026.03.06 22:53:29 (*)       Instruction controls
+Info: cpu: # 2026.03.06 22:53:29 (*)     Pipeline frontend
+Info: cpu: # 2026.03.06 22:53:29 (*)     Pipeline backend
+Info: cpu: # 2026.03.06 22:53:30 (*)   Generating RTL from CPU objects
+Info: cpu: # 2026.03.06 22:53:30 (*)   Creating plain-text RTL
+Info: cpu: # 2026.03.06 22:53:31 (*) Done Nios II generation
 Info: cpu: Done RTL generation for module 'first_nios2_system_cpu_cpu'
 Info: cpu: "cpu" instantiated altera_nios2_gen2_unit "cpu"
 Info: cpu_data_master_translator: "mm_interconnect_0" instantiated altera_merlin_master_translator "cpu_data_master_translator"
@@ -123,6 +165,6 @@ Info: rsp_mux_001: "mm_interconnect_0" instantiated altera_merlin_multiplexer "r
 Info: Reusing file D:/Imperial/2025-2026/DSD/DSD_CW_Material_Students/DE1-SoC/system_template_de1_soc/first_nios2_system/synthesis/submodules/altera_merlin_arbitrator.sv
 Info: avalon_st_adapter: "mm_interconnect_0" instantiated altera_avalon_st_adapter "avalon_st_adapter"
 Info: error_adapter_0: "avalon_st_adapter" instantiated error_adapter "error_adapter_0"
-Info: first_nios2_system: Done "first_nios2_system" with 31 modules, 52 files
+Info: first_nios2_system: Done "first_nios2_system" with 40 modules, 60 files
 Info: qsys-generate succeeded.
 Info: Finished: Create HDL design files for synthesis

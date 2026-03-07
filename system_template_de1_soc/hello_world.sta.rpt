@@ -1,5 +1,5 @@
 Timing Analyzer report for hello_world
-Tue Jan 20 16:55:08 2026
+Sat Mar  7 15:20:42 2026
 Quartus Prime Version 23.1std.0 Build 991 11/28/2023 SC Lite Edition
 
 
@@ -99,26 +99,26 @@ https://fpgasoftware.intel.com/eula.
 ; Number detected on machine ; 16          ;
 ; Maximum allowed            ; 16          ;
 ;                            ;             ;
-; Average used               ; 3.69        ;
+; Average used               ; 4.06        ;
 ; Maximum used               ; 16          ;
 ;                            ;             ;
 ; Usage by Processor         ; % Time Used ;
 ;     Processor 1            ; 100.0%      ;
-;     Processor 2            ;  25.5%      ;
-;     Processor 3            ;  22.8%      ;
-;     Processor 4            ;  22.5%      ;
-;     Processor 5            ;  16.6%      ;
-;     Processor 6            ;  16.6%      ;
-;     Processor 7            ;  16.6%      ;
-;     Processor 8            ;  16.6%      ;
-;     Processor 9            ;  16.5%      ;
-;     Processor 10           ;  16.5%      ;
-;     Processor 11           ;  16.5%      ;
-;     Processor 12           ;  16.5%      ;
-;     Processor 13           ;  16.5%      ;
-;     Processor 14           ;  16.5%      ;
-;     Processor 15           ;  16.3%      ;
-;     Processor 16           ;  16.3%      ;
+;     Processor 2            ;  27.1%      ;
+;     Processor 3            ;  26.6%      ;
+;     Processor 4            ;  26.3%      ;
+;     Processor 5            ;  19.2%      ;
+;     Processor 6            ;  19.1%      ;
+;     Processor 7            ;  19.0%      ;
+;     Processor 8            ;  18.9%      ;
+;     Processor 9            ;  18.9%      ;
+;     Processor 10           ;  18.9%      ;
+;     Processor 11           ;  18.9%      ;
+;     Processor 12           ;  18.8%      ;
+;     Processor 13           ;  18.8%      ;
+;     Processor 14           ;  18.6%      ;
+;     Processor 15           ;  18.5%      ;
+;     Processor 16           ;  18.3%      ;
 +----------------------------+-------------+
 
 
@@ -127,9 +127,9 @@ https://fpgasoftware.intel.com/eula.
 +-------------------------------------------------------------------------------------------------------------------------------------------------------+--------+--------------------------+
 ; SDC File Path                                                                                                                                         ; Status ; Read at                  ;
 +-------------------------------------------------------------------------------------------------------------------------------------------------------+--------+--------------------------+
-; hw_dev_tutorial.sdc                                                                                                                                   ; OK     ; Tue Jan 20 16:54:58 2026 ;
-; d:/imperial/2025-2026/dsd/dsd_cw_material_students/de1-soc/system_template_de1_soc/db/ip/first_nios2_system/submodules/altera_reset_controller.sdc    ; OK     ; Tue Jan 20 16:54:58 2026 ;
-; d:/imperial/2025-2026/dsd/dsd_cw_material_students/de1-soc/system_template_de1_soc/db/ip/first_nios2_system/submodules/first_nios2_system_cpu_cpu.sdc ; OK     ; Tue Jan 20 16:54:58 2026 ;
+; hw_dev_tutorial.sdc                                                                                                                                   ; OK     ; Sat Mar  7 15:20:32 2026 ;
+; d:/imperial/2025-2026/dsd/dsd_cw_material_students/de1-soc/system_template_de1_soc/db/ip/first_nios2_system/submodules/altera_reset_controller.sdc    ; OK     ; Sat Mar  7 15:20:32 2026 ;
+; d:/imperial/2025-2026/dsd/dsd_cw_material_students/de1-soc/system_template_de1_soc/db/ip/first_nios2_system/submodules/first_nios2_system_cpu_cpu.sdc ; OK     ; Sat Mar  7 15:20:32 2026 ;
 +-------------------------------------------------------------------------------------------------------------------------------------------------------+--------+--------------------------+
 
 
@@ -149,7 +149,7 @@ https://fpgasoftware.intel.com/eula.
 ; Fmax      ; Restricted Fmax ; Clock Name          ; Note ;
 +-----------+-----------------+---------------------+------+
 ; 18.73 MHz ; 18.73 MHz       ; altera_reserved_tck ;      ;
-; 78.69 MHz ; 78.69 MHz       ; sopc_clk            ;      ;
+; 77.5 MHz  ; 77.5 MHz        ; sopc_clk            ;      ;
 +-----------+-----------------+---------------------+------+
 This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
 
@@ -165,7 +165,7 @@ HTML report is unavailable in plain text report export.
 +---------------------+--------+---------------+
 ; Clock               ; Slack  ; End Point TNS ;
 +---------------------+--------+---------------+
-; sopc_clk            ; 7.292  ; 0.000         ;
+; sopc_clk            ; 7.097  ; 0.000         ;
 ; altera_reserved_tck ; 23.300 ; 0.000         ;
 +---------------------+--------+---------------+
 
@@ -175,8 +175,8 @@ HTML report is unavailable in plain text report export.
 +---------------------+-------+---------------+
 ; Clock               ; Slack ; End Point TNS ;
 +---------------------+-------+---------------+
-; sopc_clk            ; 0.283 ; 0.000         ;
-; altera_reserved_tck ; 0.349 ; 0.000         ;
+; sopc_clk            ; 0.169 ; 0.000         ;
+; altera_reserved_tck ; 0.321 ; 0.000         ;
 +---------------------+-------+---------------+
 
 
@@ -185,8 +185,8 @@ HTML report is unavailable in plain text report export.
 +---------------------+--------+---------------+
 ; Clock               ; Slack  ; End Point TNS ;
 +---------------------+--------+---------------+
-; sopc_clk            ; 14.719 ; 0.000         ;
-; altera_reserved_tck ; 48.045 ; 0.000         ;
+; sopc_clk            ; 14.738 ; 0.000         ;
+; altera_reserved_tck ; 49.007 ; 0.000         ;
 +---------------------+--------+---------------+
 
 
@@ -195,8 +195,8 @@ HTML report is unavailable in plain text report export.
 +---------------------+-------+---------------+
 ; Clock               ; Slack ; End Point TNS ;
 +---------------------+-------+---------------+
-; sopc_clk            ; 0.419 ; 0.000         ;
-; altera_reserved_tck ; 0.748 ; 0.000         ;
+; altera_reserved_tck ; 0.807 ; 0.000         ;
+; sopc_clk            ; 1.198 ; 0.000         ;
 +---------------------+-------+---------------+
 
 
@@ -205,8 +205,8 @@ HTML report is unavailable in plain text report export.
 +---------------------+--------+--------------------+
 ; Clock               ; Slack  ; End Point TNS      ;
 +---------------------+--------+--------------------+
-; sopc_clk            ; 8.866  ; 0.000              ;
-; altera_reserved_tck ; 48.886 ; 0.000              ;
+; sopc_clk            ; 8.871  ; 0.000              ;
+; altera_reserved_tck ; 48.846 ; 0.000              ;
 +---------------------+--------+--------------------+
 
 
@@ -219,7 +219,7 @@ Typical MTBF of Design is 1e+09 years or 3.15e+16 seconds.
 Number of Synchronizer Chains Found: 10
 Shortest Synchronizer Chain: 2 Registers
 Fraction of Chains for which MTBFs Could Not be Calculated: 0.400
-Worst Case Available Settling Time: 18.451 ns
+Worst Case Available Settling Time: 18.736 ns
 
 Worst-Case MTBF values are calculated based on the worst-case silicon characteristics, with worst-case operating conditions.
   - Under worst-case conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 79.4
@@ -234,7 +234,7 @@ Typical MTBF values are calculated based on the nominal silicon characteristics,
 ; Fmax      ; Restricted Fmax ; Clock Name          ; Note ;
 +-----------+-----------------+---------------------+------+
 ; 18.83 MHz ; 18.83 MHz       ; altera_reserved_tck ;      ;
-; 81.54 MHz ; 81.54 MHz       ; sopc_clk            ;      ;
+; 80.22 MHz ; 80.22 MHz       ; sopc_clk            ;      ;
 +-----------+-----------------+---------------------+------+
 This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
 
@@ -244,7 +244,7 @@ This panel reports FMAX for every clock in the design, regardless of the user-sp
 +---------------------+--------+---------------+
 ; Clock               ; Slack  ; End Point TNS ;
 +---------------------+--------+---------------+
-; sopc_clk            ; 7.736  ; 0.000         ;
+; sopc_clk            ; 7.535  ; 0.000         ;
 ; altera_reserved_tck ; 23.440 ; 0.000         ;
 +---------------------+--------+---------------+
 
@@ -254,8 +254,8 @@ This panel reports FMAX for every clock in the design, regardless of the user-sp
 +---------------------+-------+---------------+
 ; Clock               ; Slack ; End Point TNS ;
 +---------------------+-------+---------------+
-; sopc_clk            ; 0.253 ; 0.000         ;
-; altera_reserved_tck ; 0.330 ; 0.000         ;
+; sopc_clk            ; 0.061 ; 0.000         ;
+; altera_reserved_tck ; 0.298 ; 0.000         ;
 +---------------------+-------+---------------+
 
 
@@ -264,8 +264,8 @@ This panel reports FMAX for every clock in the design, regardless of the user-sp
 +---------------------+--------+---------------+
 ; Clock               ; Slack  ; End Point TNS ;
 +---------------------+--------+---------------+
-; sopc_clk            ; 14.966 ; 0.000         ;
-; altera_reserved_tck ; 48.213 ; 0.000         ;
+; sopc_clk            ; 14.948 ; 0.000         ;
+; altera_reserved_tck ; 49.060 ; 0.000         ;
 +---------------------+--------+---------------+
 
 
@@ -274,8 +274,8 @@ This panel reports FMAX for every clock in the design, regardless of the user-sp
 +---------------------+-------+---------------+
 ; Clock               ; Slack ; End Point TNS ;
 +---------------------+-------+---------------+
-; sopc_clk            ; 0.329 ; 0.000         ;
-; altera_reserved_tck ; 0.685 ; 0.000         ;
+; altera_reserved_tck ; 0.750 ; 0.000         ;
+; sopc_clk            ; 1.106 ; 0.000         ;
 +---------------------+-------+---------------+
 
 
@@ -284,8 +284,8 @@ This panel reports FMAX for every clock in the design, regardless of the user-sp
 +---------------------+--------+-------------------+
 ; Clock               ; Slack  ; End Point TNS     ;
 +---------------------+--------+-------------------+
-; sopc_clk            ; 8.903  ; 0.000             ;
-; altera_reserved_tck ; 48.858 ; 0.000             ;
+; sopc_clk            ; 8.904  ; 0.000             ;
+; altera_reserved_tck ; 48.843 ; 0.000             ;
 +---------------------+--------+-------------------+
 
 
@@ -298,7 +298,7 @@ Typical MTBF of Design is 1e+09 years or 3.15e+16 seconds.
 Number of Synchronizer Chains Found: 10
 Shortest Synchronizer Chain: 2 Registers
 Fraction of Chains for which MTBFs Could Not be Calculated: 0.400
-Worst Case Available Settling Time: 18.473 ns
+Worst Case Available Settling Time: 18.707 ns
 
 Worst-Case MTBF values are calculated based on the worst-case silicon characteristics, with worst-case operating conditions.
   - Under worst-case conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 5.2
@@ -312,7 +312,7 @@ Typical MTBF values are calculated based on the nominal silicon characteristics,
 +---------------------+--------+---------------+
 ; Clock               ; Slack  ; End Point TNS ;
 +---------------------+--------+---------------+
-; sopc_clk            ; 11.042 ; 0.000         ;
+; sopc_clk            ; 10.894 ; 0.000         ;
 ; altera_reserved_tck ; 25.357 ; 0.000         ;
 +---------------------+--------+---------------+
 
@@ -322,8 +322,8 @@ Typical MTBF values are calculated based on the nominal silicon characteristics,
 +---------------------+-------+---------------+
 ; Clock               ; Slack ; End Point TNS ;
 +---------------------+-------+---------------+
-; altera_reserved_tck ; 0.139 ; 0.000         ;
-; sopc_clk            ; 0.165 ; 0.000         ;
+; sopc_clk            ; 0.098 ; 0.000         ;
+; altera_reserved_tck ; 0.131 ; 0.000         ;
 +---------------------+-------+---------------+
 
 
@@ -332,8 +332,8 @@ Typical MTBF values are calculated based on the nominal silicon characteristics,
 +---------------------+--------+---------------+
 ; Clock               ; Slack  ; End Point TNS ;
 +---------------------+--------+---------------+
-; sopc_clk            ; 16.294 ; 0.000         ;
-; altera_reserved_tck ; 49.201 ; 0.000         ;
+; sopc_clk            ; 16.389 ; 0.000         ;
+; altera_reserved_tck ; 49.823 ; 0.000         ;
 +---------------------+--------+---------------+
 
 
@@ -342,8 +342,8 @@ Typical MTBF values are calculated based on the nominal silicon characteristics,
 +---------------------+-------+---------------+
 ; Clock               ; Slack ; End Point TNS ;
 +---------------------+-------+---------------+
-; sopc_clk            ; 0.281 ; 0.000         ;
-; altera_reserved_tck ; 0.319 ; 0.000         ;
+; altera_reserved_tck ; 0.389 ; 0.000         ;
+; sopc_clk            ; 0.757 ; 0.000         ;
 +---------------------+-------+---------------+
 
 
@@ -353,7 +353,7 @@ Typical MTBF values are calculated based on the nominal silicon characteristics,
 ; Clock               ; Slack  ; End Point TNS      ;
 +---------------------+--------+--------------------+
 ; sopc_clk            ; 8.478  ; 0.000              ;
-; altera_reserved_tck ; 48.784 ; 0.000              ;
+; altera_reserved_tck ; 48.761 ; 0.000              ;
 +---------------------+--------+--------------------+
 
 
@@ -366,7 +366,7 @@ Typical MTBF of Design is 1e+09 years or 3.15e+16 seconds.
 Number of Synchronizer Chains Found: 10
 Shortest Synchronizer Chain: 2 Registers
 Fraction of Chains for which MTBFs Could Not be Calculated: 0.400
-Worst Case Available Settling Time: 19.006 ns
+Worst Case Available Settling Time: 19.283 ns
 
 Worst-Case MTBF values are calculated based on the worst-case silicon characteristics, with worst-case operating conditions.
   - Under worst-case conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 79.4
@@ -380,7 +380,7 @@ Typical MTBF values are calculated based on the nominal silicon characteristics,
 +---------------------+--------+---------------+
 ; Clock               ; Slack  ; End Point TNS ;
 +---------------------+--------+---------------+
-; sopc_clk            ; 12.230 ; 0.000         ;
+; sopc_clk            ; 12.100 ; 0.000         ;
 ; altera_reserved_tck ; 25.535 ; 0.000         ;
 +---------------------+--------+---------------+
 
@@ -390,8 +390,8 @@ Typical MTBF values are calculated based on the nominal silicon characteristics,
 +---------------------+-------+---------------+
 ; Clock               ; Slack ; End Point TNS ;
 +---------------------+-------+---------------+
-; altera_reserved_tck ; 0.110 ; 0.000         ;
-; sopc_clk            ; 0.139 ; 0.000         ;
+; sopc_clk            ; 0.033 ; 0.000         ;
+; altera_reserved_tck ; 0.105 ; 0.000         ;
 +---------------------+-------+---------------+
 
 
@@ -400,8 +400,8 @@ Typical MTBF values are calculated based on the nominal silicon characteristics,
 +---------------------+--------+---------------+
 ; Clock               ; Slack  ; End Point TNS ;
 +---------------------+--------+---------------+
-; sopc_clk            ; 16.755 ; 0.000         ;
-; altera_reserved_tck ; 49.388 ; 0.000         ;
+; sopc_clk            ; 16.805 ; 0.000         ;
+; altera_reserved_tck ; 49.933 ; 0.000         ;
 +---------------------+--------+---------------+
 
 
@@ -410,8 +410,8 @@ Typical MTBF values are calculated based on the nominal silicon characteristics,
 +---------------------+-------+---------------+
 ; Clock               ; Slack ; End Point TNS ;
 +---------------------+-------+---------------+
-; sopc_clk            ; 0.201 ; 0.000         ;
-; altera_reserved_tck ; 0.274 ; 0.000         ;
+; altera_reserved_tck ; 0.339 ; 0.000         ;
+; sopc_clk            ; 0.659 ; 0.000         ;
 +---------------------+-------+---------------+
 
 
@@ -420,8 +420,8 @@ Typical MTBF values are calculated based on the nominal silicon characteristics,
 +---------------------+--------+-------------------+
 ; Clock               ; Slack  ; End Point TNS     ;
 +---------------------+--------+-------------------+
-; sopc_clk            ; 8.431  ; 0.000             ;
-; altera_reserved_tck ; 48.759 ; 0.000             ;
+; sopc_clk            ; 8.432  ; 0.000             ;
+; altera_reserved_tck ; 48.738 ; 0.000             ;
 +---------------------+--------+-------------------+
 
 
@@ -434,7 +434,7 @@ Typical MTBF of Design is 1e+09 years or 3.15e+16 seconds.
 Number of Synchronizer Chains Found: 10
 Shortest Synchronizer Chain: 2 Registers
 Fraction of Chains for which MTBFs Could Not be Calculated: 0.400
-Worst Case Available Settling Time: 19.081 ns
+Worst Case Available Settling Time: 19.311 ns
 
 Worst-Case MTBF values are calculated based on the worst-case silicon characteristics, with worst-case operating conditions.
   - Under worst-case conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 5.2
@@ -448,9 +448,9 @@ Typical MTBF values are calculated based on the nominal silicon characteristics,
 +----------------------+--------+-------+----------+---------+---------------------+
 ; Clock                ; Setup  ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
 +----------------------+--------+-------+----------+---------+---------------------+
-; Worst-case Slack     ; 7.292  ; 0.110 ; 14.719   ; 0.201   ; 8.431               ;
-;  altera_reserved_tck ; 23.300 ; 0.110 ; 48.045   ; 0.274   ; 48.759              ;
-;  sopc_clk            ; 7.292  ; 0.139 ; 14.719   ; 0.201   ; 8.431               ;
+; Worst-case Slack     ; 7.097  ; 0.033 ; 14.738   ; 0.339   ; 8.432               ;
+;  altera_reserved_tck ; 23.300 ; 0.105 ; 49.007   ; 0.339   ; 48.738              ;
+;  sopc_clk            ; 7.097  ; 0.033 ; 14.738   ; 0.659   ; 8.432               ;
 ; Design-wide TNS      ; 0.0    ; 0.0   ; 0.0      ; 0.0     ; 0.0                 ;
 ;  altera_reserved_tck ; 0.000  ; 0.000 ; 0.000    ; 0.000   ; 0.000               ;
 ;  sopc_clk            ; 0.000  ; 0.000 ; 0.000    ; 0.000   ; 0.000               ;
@@ -765,10 +765,10 @@ Typical MTBF values are calculated based on the nominal silicon characteristics,
 +---------------------+---------------------+------------+------------+----------+----------+
 ; From Clock          ; To Clock            ; RR Paths   ; FR Paths   ; RF Paths ; FF Paths ;
 +---------------------+---------------------+------------+------------+----------+----------+
-; altera_reserved_tck ; altera_reserved_tck ; 2074       ; 2          ; 44       ; 2        ;
+; altera_reserved_tck ; altera_reserved_tck ; 2024       ; 2          ; 44       ; 2        ;
 ; sopc_clk            ; altera_reserved_tck ; false path ; 0          ; 0        ; 0        ;
 ; altera_reserved_tck ; sopc_clk            ; false path ; false path ; 0        ; 0        ;
-; sopc_clk            ; sopc_clk            ; 202827     ; 0          ; 0        ; 0        ;
+; sopc_clk            ; sopc_clk            ; 3459167    ; 0          ; 0        ; 0        ;
 +---------------------+---------------------+------------+------------+----------+----------+
 Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
 
@@ -778,10 +778,10 @@ Entries labeled "false path" only account for clock-to-clock false paths and not
 +---------------------+---------------------+------------+------------+----------+----------+
 ; From Clock          ; To Clock            ; RR Paths   ; FR Paths   ; RF Paths ; FF Paths ;
 +---------------------+---------------------+------------+------------+----------+----------+
-; altera_reserved_tck ; altera_reserved_tck ; 2074       ; 2          ; 44       ; 2        ;
+; altera_reserved_tck ; altera_reserved_tck ; 2024       ; 2          ; 44       ; 2        ;
 ; sopc_clk            ; altera_reserved_tck ; false path ; 0          ; 0        ; 0        ;
 ; altera_reserved_tck ; sopc_clk            ; false path ; false path ; 0        ; 0        ;
-; sopc_clk            ; sopc_clk            ; 202827     ; 0          ; 0        ; 0        ;
+; sopc_clk            ; sopc_clk            ; 3459167    ; 0          ; 0        ; 0        ;
 +---------------------+---------------------+------------+------------+----------+----------+
 Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
 
@@ -791,8 +791,8 @@ Entries labeled "false path" only account for clock-to-clock false paths and not
 +---------------------+---------------------+----------+----------+----------+----------+
 ; From Clock          ; To Clock            ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
 +---------------------+---------------------+----------+----------+----------+----------+
-; altera_reserved_tck ; altera_reserved_tck ; 108      ; 0        ; 2        ; 0        ;
-; sopc_clk            ; sopc_clk            ; 1709     ; 0        ; 0        ; 0        ;
+; altera_reserved_tck ; altera_reserved_tck ; 101      ; 0        ; 2        ; 0        ;
+; sopc_clk            ; sopc_clk            ; 2236     ; 0        ; 0        ; 0        ;
 +---------------------+---------------------+----------+----------+----------+----------+
 Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
 
@@ -802,8 +802,8 @@ Entries labeled "false path" only account for clock-to-clock false paths and not
 +---------------------+---------------------+----------+----------+----------+----------+
 ; From Clock          ; To Clock            ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
 +---------------------+---------------------+----------+----------+----------+----------+
-; altera_reserved_tck ; altera_reserved_tck ; 108      ; 0        ; 2        ; 0        ;
-; sopc_clk            ; sopc_clk            ; 1709     ; 0        ; 0        ; 0        ;
+; altera_reserved_tck ; altera_reserved_tck ; 101      ; 0        ; 2        ; 0        ;
+; sopc_clk            ; sopc_clk            ; 2236     ; 0        ; 0        ; 0        ;
 +---------------------+---------------------+----------+----------+----------+----------+
 Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
 
@@ -850,7 +850,7 @@ No non-DPA dedicated SERDES Receiver circuitry present in device or used in desi
 Info: *******************************************************************
 Info: Running Quartus Prime Timing Analyzer
     Info: Version 23.1std.0 Build 991 11/28/2023 SC Lite Edition
-    Info: Processing started: Tue Jan 20 16:54:56 2026
+    Info: Processing started: Sat Mar  7 15:20:29 2026
 Info: Command: quartus_sta hello_world -c hello_world
 Info: qsta_default_script.tcl version: #1
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
@@ -914,31 +914,31 @@ Info (332143): No user constrained clock uncertainty found in the design. Callin
 Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
 Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
 Info: Analyzing Slow 1100mV 85C Model
-Info (332146): Worst-case setup slack is 7.292
+Info (332146): Worst-case setup slack is 7.097
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):     7.292               0.000 sopc_clk 
+    Info (332119):     7.097               0.000 sopc_clk 
     Info (332119):    23.300               0.000 altera_reserved_tck 
-Info (332146): Worst-case hold slack is 0.283
+Info (332146): Worst-case hold slack is 0.169
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):     0.283               0.000 sopc_clk 
-    Info (332119):     0.349               0.000 altera_reserved_tck 
-Info (332146): Worst-case recovery slack is 14.719
+    Info (332119):     0.169               0.000 sopc_clk 
+    Info (332119):     0.321               0.000 altera_reserved_tck 
+Info (332146): Worst-case recovery slack is 14.738
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):    14.719               0.000 sopc_clk 
-    Info (332119):    48.045               0.000 altera_reserved_tck 
-Info (332146): Worst-case removal slack is 0.419
+    Info (332119):    14.738               0.000 sopc_clk 
+    Info (332119):    49.007               0.000 altera_reserved_tck 
+Info (332146): Worst-case removal slack is 0.807
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):     0.419               0.000 sopc_clk 
-    Info (332119):     0.748               0.000 altera_reserved_tck 
-Info (332146): Worst-case minimum pulse width slack is 8.866
+    Info (332119):     0.807               0.000 altera_reserved_tck 
+    Info (332119):     1.198               0.000 sopc_clk 
+Info (332146): Worst-case minimum pulse width slack is 8.871
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):     8.866               0.000 sopc_clk 
-    Info (332119):    48.886               0.000 altera_reserved_tck 
+    Info (332119):     8.871               0.000 sopc_clk 
+    Info (332119):    48.846               0.000 altera_reserved_tck 
 Info (332114): Report Metastability: Found 10 synchronizer chains.
     Info (332114): Worst-Case MTBF of Design is 1e+09 years or 3.15e+16 seconds.
     Info (332114): Typical MTBF of Design is 1e+09 years or 3.15e+16 seconds.
@@ -946,20 +946,20 @@ Info (332114): Report Metastability: Found 10 synchronizer chains.
     Info (332114): Number of Synchronizer Chains Found: 10
     Info (332114): Shortest Synchronizer Chain: 2 Registers
     Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 0.400
-    Info (332114): Worst Case Available Settling Time: 18.451 ns
+    Info (332114): Worst Case Available Settling Time: 18.736 ns
     Info (332114): 
     Info (332114): Worst-Case MTBF values are calculated based on the worst-case silicon characteristics, with worst-case operating conditions.
     Info (332114):   - Under worst-case conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 79.4
     Info (332114): Typical MTBF values are calculated based on the nominal silicon characteristics, at nominal operating conditions.
     Info (332114):   - Under typical conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 17.8
-Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 7.292
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 7.097
     Info (332115): -to_clock [get_clocks {sopc_clk}]
     Info (332115): -setup
     Info (332115): -stdout
-Info (332115): Path #1: Setup slack is 7.292 
+Info (332115): Path #1: Setup slack is 7.097 
     Info (332115): ===================================================================
-    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|d_address_tag_field[1]
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a39~porta_re_reg
+    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|d_address_tag_field[7]
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a49~porta_re_reg
     Info (332115): Launch Clock : sopc_clk
     Info (332115): Latch Clock  : sopc_clk
     Info (332115): 
@@ -968,33 +968,33 @@ Info (332115): Path #1: Setup slack is 7.292
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      3.828      3.828  R        clock network delay
-    Info (332115):      3.828      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|d_address_tag_field[1]
-    Info (332115):      3.828      0.000 RR  CELL  inst|cpu|cpu|d_address_tag_field[1]|q
-    Info (332115):      4.807      0.979 RR    IC  inst|mm_interconnect_0|router|Equal1~2|datae
-    Info (332115):      5.064      0.257 RF  CELL  inst|mm_interconnect_0|router|Equal1~2|combout
-    Info (332115):      6.042      0.978 FF    IC  inst|mm_interconnect_0|router|src_channel~0|datad
-    Info (332115):      6.530      0.488 FF  CELL  inst|mm_interconnect_0|router|src_channel~0|combout
-    Info (332115):      7.356      0.826 FF    IC  inst|mm_interconnect_0|cmd_mux_003|src_valid~0|datab
-    Info (332115):      7.846      0.490 FR  CELL  inst|mm_interconnect_0|cmd_mux_003|src_valid~0|combout
-    Info (332115):      8.572      0.726 RR    IC  inst|onchip_mem|wren~1|dataa
-    Info (332115):      9.055      0.483 RF  CELL  inst|onchip_mem|wren~1|combout
-    Info (332115):     15.448      6.393 FF    IC  inst|onchip_mem|the_altsyncram|auto_generated|ram_block1a39|portare
-    Info (332115):     15.910      0.462 FF  CELL  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a39~porta_re_reg
+    Info (332115):      3.836      3.836  R        clock network delay
+    Info (332115):      3.836      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|d_address_tag_field[7]
+    Info (332115):      3.836      0.000 RR  CELL  inst|cpu|cpu|d_address_tag_field[7]|q
+    Info (332115):      4.522      0.686 RR    IC  inst|mm_interconnect_0|router|Equal1~0|datab
+    Info (332115):      5.016      0.494 RF  CELL  inst|mm_interconnect_0|router|Equal1~0|combout
+    Info (332115):      6.327      1.311 FF    IC  inst|mm_interconnect_0|router|always1~1|dataa
+    Info (332115):      6.801      0.474 FF  CELL  inst|mm_interconnect_0|router|always1~1|combout
+    Info (332115):      7.117      0.316 FF    IC  inst|mm_interconnect_0|cmd_mux_003|src_valid~0|datab
+    Info (332115):      7.603      0.486 FR  CELL  inst|mm_interconnect_0|cmd_mux_003|src_valid~0|combout
+    Info (332115):      9.047      1.444 RR    IC  inst|onchip_mem|wren~1|datac
+    Info (332115):      9.449      0.402 RF  CELL  inst|onchip_mem|wren~1|combout
+    Info (332115):     15.644      6.195 FF    IC  inst|onchip_mem|the_altsyncram|auto_generated|ram_block1a49|portare
+    Info (332115):     16.106      0.462 FF  CELL  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a49~porta_re_reg
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):     20.000     20.000           latch edge time
-    Info (332115):     23.332      3.332  R        clock network delay
-    Info (332115):     23.372      0.040           clock pessimism removed
-    Info (332115):     23.202     -0.170           clock uncertainty
-    Info (332115):     23.202      0.000     uTsu  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a39~porta_re_reg
+    Info (332115):     23.333      3.333  R        clock network delay
+    Info (332115):     23.373      0.040           clock pessimism removed
+    Info (332115):     23.203     -0.170           clock uncertainty
+    Info (332115):     23.203      0.000     uTsu  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a49~porta_re_reg
     Info (332115): 
-    Info (332115): Data Arrival Time  :    15.910
-    Info (332115): Data Required Time :    23.202
-    Info (332115): Slack              :     7.292 
+    Info (332115): Data Arrival Time  :    16.106
+    Info (332115): Data Required Time :    23.203
+    Info (332115): Slack              :     7.097 
     Info (332115): ===================================================================
     Info (332115): 
 Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 23.300
@@ -1034,14 +1034,14 @@ Info (332115): Path #1: Setup slack is 23.300
     Info (332115): Slack              :    23.300 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.283
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.169
     Info (332115): -to_clock [get_clocks {sopc_clk}]
     Info (332115): -hold
     Info (332115): -stdout
-Info (332115): Path #1: Hold slack is 0.283 
+Info (332115): Path #1: Hold slack is 0.169 
     Info (332115): ===================================================================
-    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_dc_wb_tag[2]
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|d_address_tag_field[2]
+    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ci_multi_src1[10]
+    Info (332115): To Node      : first_nios2_system:inst|fp_mul:fp_mul_single_0|fp_mul_0002:fp_mul_inst|prodXY_uid105_prod_uid47_fpMulTest_cma_a0[0][10]
     Info (332115): Launch Clock : sopc_clk
     Info (332115): Latch Clock  : sopc_clk
     Info (332115): 
@@ -1050,34 +1050,32 @@ Info (332115): Path #1: Hold slack is 0.283
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      3.346      3.346  R        clock network delay
-    Info (332115):      3.346      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_dc_wb_tag[2]
-    Info (332115):      3.346      0.000 FF  CELL  inst|cpu|cpu|A_dc_wb_tag[2]|q
-    Info (332115):      3.622      0.276 FF    IC  inst|cpu|cpu|d_address_tag_field_nxt[2]~8|dataf
-    Info (332115):      3.666      0.044 FF  CELL  inst|cpu|cpu|d_address_tag_field_nxt[2]~8|combout
-    Info (332115):      3.666      0.000 FF    IC  inst|cpu|cpu|d_address_tag_field[2]|d
-    Info (332115):      3.723      0.057 FF  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|d_address_tag_field[2]
+    Info (332115):      3.318      3.318  R        clock network delay
+    Info (332115):      3.318      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ci_multi_src1[10]
+    Info (332115):      3.318      0.000 RR  CELL  inst|cpu|cpu|A_ci_multi_src1[10]|q
+    Info (332115):      3.871      0.553 RR    IC  inst|fp_mul_single_0|fp_mul_inst|Mult0~mac|ax[10]
+    Info (332115):      3.892      0.021 RR  CELL  first_nios2_system:inst|fp_mul:fp_mul_single_0|fp_mul_0002:fp_mul_inst|prodXY_uid105_prod_uid47_fpMulTest_cma_a0[0][10]
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      3.834      3.834  R        clock network delay
-    Info (332115):      3.440     -0.394           clock pessimism removed
-    Info (332115):      3.440      0.000           clock uncertainty
-    Info (332115):      3.440      0.000      uTh  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|d_address_tag_field[2]
+    Info (332115):      4.087      4.087  R        clock network delay
+    Info (332115):      3.723     -0.364           clock pessimism removed
+    Info (332115):      3.723      0.000           clock uncertainty
+    Info (332115):      3.723      0.000      uTh  first_nios2_system:inst|fp_mul:fp_mul_single_0|fp_mul_0002:fp_mul_inst|prodXY_uid105_prod_uid47_fpMulTest_cma_a0[0][10]
     Info (332115): 
-    Info (332115): Data Arrival Time  :     3.723
-    Info (332115): Data Required Time :     3.440
-    Info (332115): Slack              :     0.283 
+    Info (332115): Data Arrival Time  :     3.892
+    Info (332115): Data Required Time :     3.723
+    Info (332115): Slack              :     0.169 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.349
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.321
     Info (332115): -to_clock [get_clocks {altera_reserved_tck}]
     Info (332115): -hold
     Info (332115): -stdout
-Info (332115): Path #1: Hold slack is 0.349 
+Info (332115): Path #1: Hold slack is 0.321 
     Info (332115): ===================================================================
     Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
     Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
@@ -1089,37 +1087,37 @@ Info (332115): Path #1: Hold slack is 0.349
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      2.092      2.092  R        clock network delay
-    Info (332115):      2.092      0.000     uTco  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
-    Info (332115):      2.092      0.000 FF  CELL  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state|q
-    Info (332115):      2.420      0.328 FF    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state~1|datae
-    Info (332115):      2.558      0.138 FR  CELL  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state~1|combout
-    Info (332115):      2.558      0.000 RR    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state|d
-    Info (332115):      2.613      0.055 RR  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
+    Info (332115):      1.868      1.868  R        clock network delay
+    Info (332115):      1.868      0.000     uTco  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
+    Info (332115):      1.868      0.000 FF  CELL  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state|q
+    Info (332115):      2.168      0.300 FF    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state~1|datae
+    Info (332115):      2.306      0.138 FR  CELL  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state~1|combout
+    Info (332115):      2.306      0.000 RR    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state|d
+    Info (332115):      2.361      0.055 RR  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      2.405      2.405  R        clock network delay
-    Info (332115):      2.264     -0.141           clock pessimism removed
-    Info (332115):      2.264      0.000           clock uncertainty
-    Info (332115):      2.264      0.000      uTh  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
+    Info (332115):      2.140      2.140  R        clock network delay
+    Info (332115):      2.040     -0.100           clock pessimism removed
+    Info (332115):      2.040      0.000           clock uncertainty
+    Info (332115):      2.040      0.000      uTh  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
     Info (332115): 
-    Info (332115): Data Arrival Time  :     2.613
-    Info (332115): Data Required Time :     2.264
-    Info (332115): Slack              :     0.349 
+    Info (332115): Data Arrival Time  :     2.361
+    Info (332115): Data Required Time :     2.040
+    Info (332115): Slack              :     0.321 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 14.719
+Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 14.738
     Info (332115): -to_clock [get_clocks {sopc_clk}]
     Info (332115): -recovery
     Info (332115): -stdout
-Info (332115): Path #1: Recovery slack is 14.719 
+Info (332115): Path #1: Recovery slack is 14.738 
     Info (332115): ===================================================================
     Info (332115): From Node    : first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ctrl_dc_index_inv
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_iw[19]
     Info (332115): Launch Clock : sopc_clk
     Info (332115): Latch Clock  : sopc_clk
     Info (332115): 
@@ -1128,32 +1126,32 @@ Info (332115): Path #1: Recovery slack is 14.719
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      3.758      3.758  R        clock network delay
-    Info (332115):      3.758      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115):      3.758      0.000 FF  CELL  inst|rst_controller|r_sync_rst|q
-    Info (332115):      8.014      4.256 FF    IC  inst|cpu|cpu|A_ctrl_dc_index_inv|clrn
-    Info (332115):      8.482      0.468 FR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ctrl_dc_index_inv
+    Info (332115):      3.765      3.765  R        clock network delay
+    Info (332115):      3.765      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
+    Info (332115):      3.765      0.000 FF  CELL  inst|rst_controller|r_sync_rst|q
+    Info (332115):      7.977      4.212 FF    IC  inst|cpu|cpu|D_iw[19]|clrn
+    Info (332115):      8.445      0.468 FR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_iw[19]
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):     20.000     20.000           latch edge time
-    Info (332115):     23.331      3.331  R        clock network delay
-    Info (332115):     23.371      0.040           clock pessimism removed
-    Info (332115):     23.201     -0.170           clock uncertainty
-    Info (332115):     23.201      0.000     uTsu  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ctrl_dc_index_inv
+    Info (332115):     23.313      3.313  R        clock network delay
+    Info (332115):     23.353      0.040           clock pessimism removed
+    Info (332115):     23.183     -0.170           clock uncertainty
+    Info (332115):     23.183      0.000     uTsu  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_iw[19]
     Info (332115): 
-    Info (332115): Data Arrival Time  :     8.482
-    Info (332115): Data Required Time :    23.201
-    Info (332115): Slack              :    14.719 
+    Info (332115): Data Arrival Time  :     8.445
+    Info (332115): Data Required Time :    23.183
+    Info (332115): Slack              :    14.738 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 48.045
+Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 49.007
     Info (332115): -to_clock [get_clocks {altera_reserved_tck}]
     Info (332115): -recovery
     Info (332115): -stdout
-Info (332115): Path #1: Recovery slack is 48.045 
+Info (332115): Path #1: Recovery slack is 49.007 
     Info (332115): ===================================================================
     Info (332115): From Node    : sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
     Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate
@@ -1165,72 +1163,35 @@ Info (332115): Path #1: Recovery slack is 48.045
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      2.278      2.278  R        clock network delay
-    Info (332115):      2.278      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115):      2.278      0.000 FF  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
-    Info (332115):      3.553      1.275 FF    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate|clrn
-    Info (332115):      4.021      0.468 FR  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate
+    Info (332115):      2.185      2.185  R        clock network delay
+    Info (332115):      2.185      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
+    Info (332115):      2.185      0.000 RR  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
+    Info (332115):      2.903      0.718 RR    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate|clrn
+    Info (332115):      3.396      0.493 RF  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):     50.000     50.000           latch edge time
-    Info (332115):     52.333      2.333  F        clock network delay
-    Info (332115):     52.376      0.043           clock pessimism removed
-    Info (332115):     52.066     -0.310           clock uncertainty
-    Info (332115):     52.066      0.000     uTsu  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate
+    Info (332115):     52.670      2.670  F        clock network delay
+    Info (332115):     52.713      0.043           clock pessimism removed
+    Info (332115):     52.403     -0.310           clock uncertainty
+    Info (332115):     52.403      0.000     uTsu  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate
     Info (332115): 
-    Info (332115): Data Arrival Time  :     4.021
-    Info (332115): Data Required Time :    52.066
-    Info (332115): Slack              :    48.045 
+    Info (332115): Data Arrival Time  :     3.396
+    Info (332115): Data Required Time :    52.403
+    Info (332115): Slack              :    49.007 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 0.419
-    Info (332115): -to_clock [get_clocks {sopc_clk}]
-    Info (332115): -removal
-    Info (332115): -stdout
-Info (332115): Path #1: Removal slack is 0.419 
-    Info (332115): ===================================================================
-    Info (332115): From Node    : first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_data[0]
-    Info (332115): Launch Clock : sopc_clk
-    Info (332115): Latch Clock  : sopc_clk
-    Info (332115): 
-    Info (332115): Data Arrival Path:
-    Info (332115): 
-    Info (332115): Total (ns)  Incr (ns)     Type  Element
-    Info (332115): ==========  ========= ==  ====  ===================================
-    Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      3.305      3.305  R        clock network delay
-    Info (332115):      3.305      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115):      3.305      0.000 RR  CELL  inst|rst_controller|r_sync_rst|q
-    Info (332115):      4.134      0.829 RR    IC  inst|cpu|cpu|first_nios2_system_cpu_cpu_bht|the_altsyncram|auto_generated|ram_block1a0|clr0
-    Info (332115):      4.359      0.225 RR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_data[0]
-    Info (332115): 
-    Info (332115): Data Required Path:
-    Info (332115): 
-    Info (332115): Total (ns)  Incr (ns)     Type  Element
-    Info (332115): ==========  ========= ==  ====  ===================================
-    Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      3.980      3.980  R        clock network delay
-    Info (332115):      3.940     -0.040           clock pessimism removed
-    Info (332115):      3.940      0.000           clock uncertainty
-    Info (332115):      3.940      0.000      uTh  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_data[0]
-    Info (332115): 
-    Info (332115): Data Arrival Time  :     4.359
-    Info (332115): Data Required Time :     3.940
-    Info (332115): Slack              :     0.419 
-    Info (332115): ===================================================================
-    Info (332115): 
-Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 0.748
+Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 0.807
     Info (332115): -to_clock [get_clocks {altera_reserved_tck}]
     Info (332115): -removal
     Info (332115): -stdout
-Info (332115): Path #1: Removal slack is 0.748 
+Info (332115): Path #1: Removal slack is 0.807 
     Info (332115): ===================================================================
     Info (332115): From Node    : sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE
+    Info (332115): To Node      : sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|splitter_nodes_receive_1[3]
     Info (332115): Launch Clock : altera_reserved_tck
     Info (332115): Latch Clock  : altera_reserved_tck
     Info (332115): 
@@ -1239,79 +1200,35 @@ Info (332115): Path #1: Removal slack is 0.748
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      1.987      1.987  R        clock network delay
-    Info (332115):      1.987      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115):      1.987      0.000 RR  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
-    Info (332115):      2.766      0.779 RR    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE|clrn
-    Info (332115):      3.197      0.431 RF  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE
+    Info (332115):      1.905      1.905  R        clock network delay
+    Info (332115):      1.905      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
+    Info (332115):      1.905      0.000 RR  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
+    Info (332115):      2.779      0.874 RR    IC  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|splitter_nodes_receive_1[3]|clrn
+    Info (332115):      3.210      0.431 RF  CELL  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|splitter_nodes_receive_1[3]
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      2.492      2.492  R        clock network delay
-    Info (332115):      2.449     -0.043           clock pessimism removed
-    Info (332115):      2.449      0.000           clock uncertainty
-    Info (332115):      2.449      0.000      uTh  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE
+    Info (332115):      2.446      2.446  R        clock network delay
+    Info (332115):      2.403     -0.043           clock pessimism removed
+    Info (332115):      2.403      0.000           clock uncertainty
+    Info (332115):      2.403      0.000      uTh  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|splitter_nodes_receive_1[3]
     Info (332115): 
-    Info (332115): Data Arrival Time  :     3.197
-    Info (332115): Data Required Time :     2.449
-    Info (332115): Slack              :     0.748 
+    Info (332115): Data Arrival Time  :     3.210
+    Info (332115): Data Required Time :     2.403
+    Info (332115): Slack              :     0.807 
     Info (332115): ===================================================================
     Info (332115): 
-Info: Analyzing Slow 1100mV 0C Model
-Info (334003): Started post-fitting delay annotation
-Info (334004): Delay annotation completed successfully
-Info (332097): The following timing edges are non-unate.  The Timing Analyzer will assume pos-unate behavior for these edges in the clock network.
-    Info (332098): From: inst|cpu|cpu|the_first_nios2_system_cpu_cpu_nios2_oci|the_first_nios2_system_cpu_cpu_nios2_ocimem|first_nios2_system_cpu_cpu_ociram_sp_ram|the_altsyncram|auto_generated|ram_block1a8|clk0  to: first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_nios2_ocimem:the_first_nios2_system_cpu_cpu_nios2_ocimem|first_nios2_system_cpu_cpu_ociram_sp_ram_module:first_nios2_system_cpu_cpu_ociram_sp_ram|altsyncram:the_altsyncram|altsyncram_qid1:auto_generated|ram_block1a8~CLOCK1_ENABLE1_0
-Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
-Info (332146): Worst-case setup slack is 7.736
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):     7.736               0.000 sopc_clk 
-    Info (332119):    23.440               0.000 altera_reserved_tck 
-Info (332146): Worst-case hold slack is 0.253
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):     0.253               0.000 sopc_clk 
-    Info (332119):     0.330               0.000 altera_reserved_tck 
-Info (332146): Worst-case recovery slack is 14.966
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):    14.966               0.000 sopc_clk 
-    Info (332119):    48.213               0.000 altera_reserved_tck 
-Info (332146): Worst-case removal slack is 0.329
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):     0.329               0.000 sopc_clk 
-    Info (332119):     0.685               0.000 altera_reserved_tck 
-Info (332146): Worst-case minimum pulse width slack is 8.903
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):     8.903               0.000 sopc_clk 
-    Info (332119):    48.858               0.000 altera_reserved_tck 
-Info (332114): Report Metastability: Found 10 synchronizer chains.
-    Info (332114): Worst-Case MTBF of Design is 1e+09 years or 3.15e+16 seconds.
-    Info (332114): Typical MTBF of Design is 1e+09 years or 3.15e+16 seconds.
-
-    Info (332114): Number of Synchronizer Chains Found: 10
-    Info (332114): Shortest Synchronizer Chain: 2 Registers
-    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 0.400
-    Info (332114): Worst Case Available Settling Time: 18.473 ns
-    Info (332114): 
-    Info (332114): Worst-Case MTBF values are calculated based on the worst-case silicon characteristics, with worst-case operating conditions.
-    Info (332114):   - Under worst-case conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 5.2
-    Info (332114): Typical MTBF values are calculated based on the nominal silicon characteristics, at nominal operating conditions.
-    Info (332114):   - Under typical conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 17.8
-Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 7.736
+Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 1.198
     Info (332115): -to_clock [get_clocks {sopc_clk}]
-    Info (332115): -setup
+    Info (332115): -removal
     Info (332115): -stdout
-Info (332115): Path #1: Setup slack is 7.736 
+Info (332115): Path #1: Removal slack is 1.198 
     Info (332115): ===================================================================
-    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|d_address_tag_field[1]
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a39~porta_re_reg
+    Info (332115): From Node    : first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|altera_avalon_sc_fifo:sysid_control_slave_agent_rsp_fifo|mem[1][98]
     Info (332115): Launch Clock : sopc_clk
     Info (332115): Latch Clock  : sopc_clk
     Info (332115): 
@@ -1320,19 +1237,100 @@ Info (332115): Path #1: Setup slack is 7.736
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      3.871      3.871  R        clock network delay
-    Info (332115):      3.871      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|d_address_tag_field[1]
-    Info (332115):      3.871      0.000 RR  CELL  inst|cpu|cpu|d_address_tag_field[1]|q
-    Info (332115):      4.791      0.920 RR    IC  inst|mm_interconnect_0|router|Equal1~2|datae
-    Info (332115):      5.068      0.277 RF  CELL  inst|mm_interconnect_0|router|Equal1~2|combout
-    Info (332115):      5.992      0.924 FF    IC  inst|mm_interconnect_0|router|src_channel~0|datad
-    Info (332115):      6.526      0.534 FF  CELL  inst|mm_interconnect_0|router|src_channel~0|combout
-    Info (332115):      7.298      0.772 FF    IC  inst|mm_interconnect_0|cmd_mux_003|src_valid~0|datab
-    Info (332115):      7.833      0.535 FR  CELL  inst|mm_interconnect_0|cmd_mux_003|src_valid~0|combout
-    Info (332115):      8.518      0.685 RR    IC  inst|onchip_mem|wren~1|dataa
-    Info (332115):      9.039      0.521 RF  CELL  inst|onchip_mem|wren~1|combout
-    Info (332115):     15.075      6.036 FF    IC  inst|onchip_mem|the_altsyncram|auto_generated|ram_block1a39|portare
-    Info (332115):     15.545      0.470 FF  CELL  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a39~porta_re_reg
+    Info (332115):      3.313      3.313  R        clock network delay
+    Info (332115):      3.313      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
+    Info (332115):      3.313      0.000 RR  CELL  inst|rst_controller|r_sync_rst|q
+    Info (332115):      4.549      1.236 RR    IC  inst|mm_interconnect_0|sysid_control_slave_agent_rsp_fifo|mem[1][98]|clrn
+    Info (332115):      4.980      0.431 RF  CELL  first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|altera_avalon_sc_fifo:sysid_control_slave_agent_rsp_fifo|mem[1][98]
+    Info (332115): 
+    Info (332115): Data Required Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      3.822      3.822  R        clock network delay
+    Info (332115):      3.782     -0.040           clock pessimism removed
+    Info (332115):      3.782      0.000           clock uncertainty
+    Info (332115):      3.782      0.000      uTh  first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|altera_avalon_sc_fifo:sysid_control_slave_agent_rsp_fifo|mem[1][98]
+    Info (332115): 
+    Info (332115): Data Arrival Time  :     4.980
+    Info (332115): Data Required Time :     3.782
+    Info (332115): Slack              :     1.198 
+    Info (332115): ===================================================================
+    Info (332115): 
+Info: Analyzing Slow 1100mV 0C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (332097): The following timing edges are non-unate.  The Timing Analyzer will assume pos-unate behavior for these edges in the clock network.
+    Info (332098): From: inst|cpu|cpu|the_first_nios2_system_cpu_cpu_nios2_oci|the_first_nios2_system_cpu_cpu_nios2_ocimem|first_nios2_system_cpu_cpu_ociram_sp_ram|the_altsyncram|auto_generated|ram_block1a8|clk0  to: first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_nios2_ocimem:the_first_nios2_system_cpu_cpu_nios2_ocimem|first_nios2_system_cpu_cpu_ociram_sp_ram_module:first_nios2_system_cpu_cpu_ociram_sp_ram|altsyncram:the_altsyncram|altsyncram_qid1:auto_generated|ram_block1a8~CLOCK1_ENABLE1_0
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 7.535
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     7.535               0.000 sopc_clk 
+    Info (332119):    23.440               0.000 altera_reserved_tck 
+Info (332146): Worst-case hold slack is 0.061
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.061               0.000 sopc_clk 
+    Info (332119):     0.298               0.000 altera_reserved_tck 
+Info (332146): Worst-case recovery slack is 14.948
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    14.948               0.000 sopc_clk 
+    Info (332119):    49.060               0.000 altera_reserved_tck 
+Info (332146): Worst-case removal slack is 0.750
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.750               0.000 altera_reserved_tck 
+    Info (332119):     1.106               0.000 sopc_clk 
+Info (332146): Worst-case minimum pulse width slack is 8.904
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     8.904               0.000 sopc_clk 
+    Info (332119):    48.843               0.000 altera_reserved_tck 
+Info (332114): Report Metastability: Found 10 synchronizer chains.
+    Info (332114): Worst-Case MTBF of Design is 1e+09 years or 3.15e+16 seconds.
+    Info (332114): Typical MTBF of Design is 1e+09 years or 3.15e+16 seconds.
+
+    Info (332114): Number of Synchronizer Chains Found: 10
+    Info (332114): Shortest Synchronizer Chain: 2 Registers
+    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 0.400
+    Info (332114): Worst Case Available Settling Time: 18.707 ns
+    Info (332114): 
+    Info (332114): Worst-Case MTBF values are calculated based on the worst-case silicon characteristics, with worst-case operating conditions.
+    Info (332114):   - Under worst-case conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 5.2
+    Info (332114): Typical MTBF values are calculated based on the nominal silicon characteristics, at nominal operating conditions.
+    Info (332114):   - Under typical conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 17.8
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 7.535
+    Info (332115): -to_clock [get_clocks {sopc_clk}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is 7.535 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|d_address_tag_field[7]
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a49~porta_re_reg
+    Info (332115): Launch Clock : sopc_clk
+    Info (332115): Latch Clock  : sopc_clk
+    Info (332115): 
+    Info (332115): Data Arrival Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      3.877      3.877  R        clock network delay
+    Info (332115):      3.877      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|d_address_tag_field[7]
+    Info (332115):      3.877      0.000 RR  CELL  inst|cpu|cpu|d_address_tag_field[7]|q
+    Info (332115):      4.523      0.646 RR    IC  inst|mm_interconnect_0|router|Equal1~0|datab
+    Info (332115):      5.062      0.539 RF  CELL  inst|mm_interconnect_0|router|Equal1~0|combout
+    Info (332115):      6.300      1.238 FF    IC  inst|mm_interconnect_0|router|always1~1|dataa
+    Info (332115):      6.815      0.515 FF  CELL  inst|mm_interconnect_0|router|always1~1|combout
+    Info (332115):      7.099      0.284 FF    IC  inst|mm_interconnect_0|cmd_mux_003|src_valid~0|datab
+    Info (332115):      7.630      0.531 FR  CELL  inst|mm_interconnect_0|cmd_mux_003|src_valid~0|combout
+    Info (332115):      8.956      1.326 RR    IC  inst|onchip_mem|wren~1|datac
+    Info (332115):      9.394      0.438 RF  CELL  inst|onchip_mem|wren~1|combout
+    Info (332115):     15.276      5.882 FF    IC  inst|onchip_mem|the_altsyncram|auto_generated|ram_block1a49|portare
+    Info (332115):     15.746      0.470 FF  CELL  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a49~porta_re_reg
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
@@ -1342,11 +1340,11 @@ Info (332115): Path #1: Setup slack is 7.736
     Info (332115):     23.416      3.416  R        clock network delay
     Info (332115):     23.451      0.035           clock pessimism removed
     Info (332115):     23.281     -0.170           clock uncertainty
-    Info (332115):     23.281      0.000     uTsu  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a39~porta_re_reg
+    Info (332115):     23.281      0.000     uTsu  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a49~porta_re_reg
     Info (332115): 
-    Info (332115): Data Arrival Time  :    15.545
+    Info (332115): Data Arrival Time  :    15.746
     Info (332115): Data Required Time :    23.281
-    Info (332115): Slack              :     7.736 
+    Info (332115): Slack              :     7.535 
     Info (332115): ===================================================================
     Info (332115): 
 Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 23.440
@@ -1386,14 +1384,14 @@ Info (332115): Path #1: Setup slack is 23.440
     Info (332115): Slack              :    23.440 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.253
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.061
     Info (332115): -to_clock [get_clocks {sopc_clk}]
     Info (332115): -hold
     Info (332115): -stdout
-Info (332115): Path #1: Hold slack is 0.253 
+Info (332115): Path #1: Hold slack is 0.061 
     Info (332115): ===================================================================
-    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|F_bht_ptr[0]
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_ptr[0]
+    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ci_multi_src1[10]
+    Info (332115): To Node      : first_nios2_system:inst|fp_mul:fp_mul_single_0|fp_mul_0002:fp_mul_inst|prodXY_uid105_prod_uid47_fpMulTest_cma_a0[0][10]
     Info (332115): Launch Clock : sopc_clk
     Info (332115): Latch Clock  : sopc_clk
     Info (332115): 
@@ -1402,32 +1400,32 @@ Info (332115): Path #1: Hold slack is 0.253
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      3.344      3.344  R        clock network delay
-    Info (332115):      3.344      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|F_bht_ptr[0]
-    Info (332115):      3.344      0.000 RR  CELL  inst|cpu|cpu|F_bht_ptr[0]|q
-    Info (332115):      3.829      0.485 RR    IC  inst|cpu|cpu|D_bht_ptr[0]|asdata
-    Info (332115):      4.080      0.251 RR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_ptr[0]
+    Info (332115):      3.365      3.365  R        clock network delay
+    Info (332115):      3.365      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ci_multi_src1[10]
+    Info (332115):      3.365      0.000 RR  CELL  inst|cpu|cpu|A_ci_multi_src1[10]|q
+    Info (332115):      3.880      0.515 RR    IC  inst|fp_mul_single_0|fp_mul_inst|Mult0~mac|ax[10]
+    Info (332115):      3.902      0.022 RR  CELL  first_nios2_system:inst|fp_mul:fp_mul_single_0|fp_mul_0002:fp_mul_inst|prodXY_uid105_prod_uid47_fpMulTest_cma_a0[0][10]
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      3.862      3.862  R        clock network delay
-    Info (332115):      3.827     -0.035           clock pessimism removed
-    Info (332115):      3.827      0.000           clock uncertainty
-    Info (332115):      3.827      0.000      uTh  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_ptr[0]
+    Info (332115):      4.200      4.200  R        clock network delay
+    Info (332115):      3.841     -0.359           clock pessimism removed
+    Info (332115):      3.841      0.000           clock uncertainty
+    Info (332115):      3.841      0.000      uTh  first_nios2_system:inst|fp_mul:fp_mul_single_0|fp_mul_0002:fp_mul_inst|prodXY_uid105_prod_uid47_fpMulTest_cma_a0[0][10]
     Info (332115): 
-    Info (332115): Data Arrival Time  :     4.080
-    Info (332115): Data Required Time :     3.827
-    Info (332115): Slack              :     0.253 
+    Info (332115): Data Arrival Time  :     3.902
+    Info (332115): Data Required Time :     3.841
+    Info (332115): Slack              :     0.061 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.330
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.298
     Info (332115): -to_clock [get_clocks {altera_reserved_tck}]
     Info (332115): -hold
     Info (332115): -stdout
-Info (332115): Path #1: Hold slack is 0.330 
+Info (332115): Path #1: Hold slack is 0.298 
     Info (332115): ===================================================================
     Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
     Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
@@ -1439,37 +1437,37 @@ Info (332115): Path #1: Hold slack is 0.330
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      2.035      2.035  R        clock network delay
-    Info (332115):      2.035      0.000     uTco  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
-    Info (332115):      2.035      0.000 FF  CELL  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state|q
-    Info (332115):      2.340      0.305 FF    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state~1|datae
-    Info (332115):      2.479      0.139 FR  CELL  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state~1|combout
-    Info (332115):      2.479      0.000 RR    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state|d
-    Info (332115):      2.536      0.057 RR  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
+    Info (332115):      1.802      1.802  R        clock network delay
+    Info (332115):      1.802      0.000     uTco  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
+    Info (332115):      1.802      0.000 FF  CELL  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state|q
+    Info (332115):      2.075      0.273 FF    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state~1|datae
+    Info (332115):      2.214      0.139 FR  CELL  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state~1|combout
+    Info (332115):      2.214      0.000 RR    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state|d
+    Info (332115):      2.271      0.057 RR  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      2.337      2.337  R        clock network delay
-    Info (332115):      2.206     -0.131           clock pessimism removed
-    Info (332115):      2.206      0.000           clock uncertainty
-    Info (332115):      2.206      0.000      uTh  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
+    Info (332115):      2.064      2.064  R        clock network delay
+    Info (332115):      1.973     -0.091           clock pessimism removed
+    Info (332115):      1.973      0.000           clock uncertainty
+    Info (332115):      1.973      0.000      uTh  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
     Info (332115): 
-    Info (332115): Data Arrival Time  :     2.536
-    Info (332115): Data Required Time :     2.206
-    Info (332115): Slack              :     0.330 
+    Info (332115): Data Arrival Time  :     2.271
+    Info (332115): Data Required Time :     1.973
+    Info (332115): Slack              :     0.298 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 14.966
+Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 14.948
     Info (332115): -to_clock [get_clocks {sopc_clk}]
     Info (332115): -recovery
     Info (332115): -stdout
-Info (332115): Path #1: Recovery slack is 14.966 
+Info (332115): Path #1: Recovery slack is 14.948 
     Info (332115): ===================================================================
     Info (332115): From Node    : first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ctrl_dc_index_inv
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_iw[6]
     Info (332115): Launch Clock : sopc_clk
     Info (332115): Latch Clock  : sopc_clk
     Info (332115): 
@@ -1478,35 +1476,35 @@ Info (332115): Path #1: Recovery slack is 14.966
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      3.788      3.788  R        clock network delay
-    Info (332115):      3.788      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115):      3.788      0.000 FF  CELL  inst|rst_controller|r_sync_rst|q
-    Info (332115):      7.822      4.034 FF    IC  inst|cpu|cpu|A_ctrl_dc_index_inv|clrn
-    Info (332115):      8.281      0.459 FR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ctrl_dc_index_inv
+    Info (332115):      3.799      3.799  R        clock network delay
+    Info (332115):      3.799      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
+    Info (332115):      3.799      0.000 FF  CELL  inst|rst_controller|r_sync_rst|q
+    Info (332115):      7.820      4.021 FF    IC  inst|cpu|cpu|D_iw[6]|clrn
+    Info (332115):      8.279      0.459 FR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_iw[6]
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):     20.000     20.000           latch edge time
-    Info (332115):     23.382      3.382  R        clock network delay
-    Info (332115):     23.417      0.035           clock pessimism removed
-    Info (332115):     23.247     -0.170           clock uncertainty
-    Info (332115):     23.247      0.000     uTsu  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ctrl_dc_index_inv
+    Info (332115):     23.362      3.362  R        clock network delay
+    Info (332115):     23.397      0.035           clock pessimism removed
+    Info (332115):     23.227     -0.170           clock uncertainty
+    Info (332115):     23.227      0.000     uTsu  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_iw[6]
     Info (332115): 
-    Info (332115): Data Arrival Time  :     8.281
-    Info (332115): Data Required Time :    23.247
-    Info (332115): Slack              :    14.966 
+    Info (332115): Data Arrival Time  :     8.279
+    Info (332115): Data Required Time :    23.227
+    Info (332115): Slack              :    14.948 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 48.213
+Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 49.060
     Info (332115): -to_clock [get_clocks {altera_reserved_tck}]
     Info (332115): -recovery
     Info (332115): -stdout
-Info (332115): Path #1: Recovery slack is 48.213 
+Info (332115): Path #1: Recovery slack is 49.060 
     Info (332115): ===================================================================
     Info (332115): From Node    : sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|adapted_tdo
     Info (332115): Launch Clock : altera_reserved_tck
     Info (332115): Latch Clock  : altera_reserved_tck (INVERTED)
     Info (332115): 
@@ -1515,72 +1513,35 @@ Info (332115): Path #1: Recovery slack is 48.213
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      2.194      2.194  R        clock network delay
-    Info (332115):      2.194      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115):      2.194      0.000 FF  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
-    Info (332115):      3.401      1.207 FF    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate|clrn
-    Info (332115):      3.860      0.459 FR  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate
+    Info (332115):      2.112      2.112  R        clock network delay
+    Info (332115):      2.112      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
+    Info (332115):      2.112      0.000 FF  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
+    Info (332115):      2.806      0.694 FF    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|adapted_tdo|clrn
+    Info (332115):      3.265      0.459 FR  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|adapted_tdo
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):     50.000     50.000           latch edge time
-    Info (332115):     52.343      2.343  F        clock network delay
-    Info (332115):     52.383      0.040           clock pessimism removed
-    Info (332115):     52.073     -0.310           clock uncertainty
-    Info (332115):     52.073      0.000     uTsu  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate
+    Info (332115):     52.595      2.595  F        clock network delay
+    Info (332115):     52.635      0.040           clock pessimism removed
+    Info (332115):     52.325     -0.310           clock uncertainty
+    Info (332115):     52.325      0.000     uTsu  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|adapted_tdo
     Info (332115): 
-    Info (332115): Data Arrival Time  :     3.860
-    Info (332115): Data Required Time :    52.073
-    Info (332115): Slack              :    48.213 
+    Info (332115): Data Arrival Time  :     3.265
+    Info (332115): Data Required Time :    52.325
+    Info (332115): Slack              :    49.060 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 0.329
-    Info (332115): -to_clock [get_clocks {sopc_clk}]
-    Info (332115): -removal
-    Info (332115): -stdout
-Info (332115): Path #1: Removal slack is 0.329 
-    Info (332115): ===================================================================
-    Info (332115): From Node    : first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_data[0]
-    Info (332115): Launch Clock : sopc_clk
-    Info (332115): Latch Clock  : sopc_clk
-    Info (332115): 
-    Info (332115): Data Arrival Path:
-    Info (332115): 
-    Info (332115): Total (ns)  Incr (ns)     Type  Element
-    Info (332115): ==========  ========= ==  ====  ===================================
-    Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      3.341      3.341  R        clock network delay
-    Info (332115):      3.341      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115):      3.341      0.000 RR  CELL  inst|rst_controller|r_sync_rst|q
-    Info (332115):      4.122      0.781 RR    IC  inst|cpu|cpu|first_nios2_system_cpu_cpu_bht|the_altsyncram|auto_generated|ram_block1a0|clr0
-    Info (332115):      4.352      0.230 RR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_data[0]
-    Info (332115): 
-    Info (332115): Data Required Path:
-    Info (332115): 
-    Info (332115): Total (ns)  Incr (ns)     Type  Element
-    Info (332115): ==========  ========= ==  ====  ===================================
-    Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      4.058      4.058  R        clock network delay
-    Info (332115):      4.023     -0.035           clock pessimism removed
-    Info (332115):      4.023      0.000           clock uncertainty
-    Info (332115):      4.023      0.000      uTh  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_data[0]
-    Info (332115): 
-    Info (332115): Data Arrival Time  :     4.352
-    Info (332115): Data Required Time :     4.023
-    Info (332115): Slack              :     0.329 
-    Info (332115): ===================================================================
-    Info (332115): 
-Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 0.685
+Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 0.750
     Info (332115): -to_clock [get_clocks {altera_reserved_tck}]
     Info (332115): -removal
     Info (332115): -stdout
-Info (332115): Path #1: Removal slack is 0.685 
+Info (332115): Path #1: Removal slack is 0.750 
     Info (332115): ===================================================================
     Info (332115): From Node    : sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE
+    Info (332115): To Node      : sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|splitter_nodes_receive_1[3]
     Info (332115): Launch Clock : altera_reserved_tck
     Info (332115): Latch Clock  : altera_reserved_tck
     Info (332115): 
@@ -1589,79 +1550,35 @@ Info (332115): Path #1: Removal slack is 0.685
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      1.914      1.914  R        clock network delay
-    Info (332115):      1.914      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115):      1.914      0.000 RR  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
-    Info (332115):      2.633      0.719 RR    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE|clrn
-    Info (332115):      3.054      0.421 RF  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE
+    Info (332115):      1.842      1.842  R        clock network delay
+    Info (332115):      1.842      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
+    Info (332115):      1.842      0.000 RR  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
+    Info (332115):      2.649      0.807 RR    IC  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|splitter_nodes_receive_1[3]|clrn
+    Info (332115):      3.070      0.421 RF  CELL  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|splitter_nodes_receive_1[3]
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      2.409      2.409  R        clock network delay
-    Info (332115):      2.369     -0.040           clock pessimism removed
-    Info (332115):      2.369      0.000           clock uncertainty
-    Info (332115):      2.369      0.000      uTh  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE
+    Info (332115):      2.360      2.360  R        clock network delay
+    Info (332115):      2.320     -0.040           clock pessimism removed
+    Info (332115):      2.320      0.000           clock uncertainty
+    Info (332115):      2.320      0.000      uTh  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|splitter_nodes_receive_1[3]
     Info (332115): 
-    Info (332115): Data Arrival Time  :     3.054
-    Info (332115): Data Required Time :     2.369
-    Info (332115): Slack              :     0.685 
+    Info (332115): Data Arrival Time  :     3.070
+    Info (332115): Data Required Time :     2.320
+    Info (332115): Slack              :     0.750 
     Info (332115): ===================================================================
     Info (332115): 
-Info: Analyzing Fast 1100mV 85C Model
-Info (334003): Started post-fitting delay annotation
-Info (334004): Delay annotation completed successfully
-Info (332097): The following timing edges are non-unate.  The Timing Analyzer will assume pos-unate behavior for these edges in the clock network.
-    Info (332098): From: inst|cpu|cpu|the_first_nios2_system_cpu_cpu_nios2_oci|the_first_nios2_system_cpu_cpu_nios2_ocimem|first_nios2_system_cpu_cpu_ociram_sp_ram|the_altsyncram|auto_generated|ram_block1a8|clk0  to: first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_nios2_ocimem:the_first_nios2_system_cpu_cpu_nios2_ocimem|first_nios2_system_cpu_cpu_ociram_sp_ram_module:first_nios2_system_cpu_cpu_ociram_sp_ram|altsyncram:the_altsyncram|altsyncram_qid1:auto_generated|ram_block1a8~CLOCK1_ENABLE1_0
-Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
-Info (332146): Worst-case setup slack is 11.042
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):    11.042               0.000 sopc_clk 
-    Info (332119):    25.357               0.000 altera_reserved_tck 
-Info (332146): Worst-case hold slack is 0.139
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):     0.139               0.000 altera_reserved_tck 
-    Info (332119):     0.165               0.000 sopc_clk 
-Info (332146): Worst-case recovery slack is 16.294
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):    16.294               0.000 sopc_clk 
-    Info (332119):    49.201               0.000 altera_reserved_tck 
-Info (332146): Worst-case removal slack is 0.281
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):     0.281               0.000 sopc_clk 
-    Info (332119):     0.319               0.000 altera_reserved_tck 
-Info (332146): Worst-case minimum pulse width slack is 8.478
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):     8.478               0.000 sopc_clk 
-    Info (332119):    48.784               0.000 altera_reserved_tck 
-Info (332114): Report Metastability: Found 10 synchronizer chains.
-    Info (332114): Worst-Case MTBF of Design is 1e+09 years or 3.15e+16 seconds.
-    Info (332114): Typical MTBF of Design is 1e+09 years or 3.15e+16 seconds.
-
-    Info (332114): Number of Synchronizer Chains Found: 10
-    Info (332114): Shortest Synchronizer Chain: 2 Registers
-    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 0.400
-    Info (332114): Worst Case Available Settling Time: 19.006 ns
-    Info (332114): 
-    Info (332114): Worst-Case MTBF values are calculated based on the worst-case silicon characteristics, with worst-case operating conditions.
-    Info (332114):   - Under worst-case conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 79.4
-    Info (332114): Typical MTBF values are calculated based on the nominal silicon characteristics, at nominal operating conditions.
-    Info (332114):   - Under typical conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 17.8
-Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 11.042
+Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 1.106
     Info (332115): -to_clock [get_clocks {sopc_clk}]
-    Info (332115): -setup
+    Info (332115): -removal
     Info (332115): -stdout
-Info (332115): Path #1: Setup slack is 11.042 
+Info (332115): Path #1: Removal slack is 1.106 
     Info (332115): ===================================================================
-    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|ic_fill_line[4]
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a281~porta_address_reg7
+    Info (332115): From Node    : first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|altera_avalon_sc_fifo:sysid_control_slave_agent_rsp_fifo|mem[1][98]
     Info (332115): Launch Clock : sopc_clk
     Info (332115): Latch Clock  : sopc_clk
     Info (332115): 
@@ -1670,27 +1587,108 @@ Info (332115): Path #1: Setup slack is 11.042
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      1.998      1.998  R        clock network delay
-    Info (332115):      1.998      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|ic_fill_line[4]
-    Info (332115):      1.998      0.000 FF  CELL  inst|cpu|cpu|ic_fill_line[4]|q
-    Info (332115):      3.442      1.444 FF    IC  inst|mm_interconnect_0|cmd_mux_003|src_data[45]|datac
-    Info (332115):      3.635      0.193 FF  CELL  inst|mm_interconnect_0|cmd_mux_003|src_data[45]|combout
-    Info (332115):     10.418      6.783 FF    IC  inst|onchip_mem|the_altsyncram|auto_generated|ram_block1a281|portaaddr[7]
-    Info (332115):     10.631      0.213 FF  CELL  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a281~porta_address_reg7
+    Info (332115):      3.352      3.352  R        clock network delay
+    Info (332115):      3.352      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
+    Info (332115):      3.352      0.000 RR  CELL  inst|rst_controller|r_sync_rst|q
+    Info (332115):      4.509      1.157 RR    IC  inst|mm_interconnect_0|sysid_control_slave_agent_rsp_fifo|mem[1][98]|clrn
+    Info (332115):      4.930      0.421 RF  CELL  first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|altera_avalon_sc_fifo:sysid_control_slave_agent_rsp_fifo|mem[1][98]
+    Info (332115): 
+    Info (332115): Data Required Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      3.859      3.859  R        clock network delay
+    Info (332115):      3.824     -0.035           clock pessimism removed
+    Info (332115):      3.824      0.000           clock uncertainty
+    Info (332115):      3.824      0.000      uTh  first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|altera_avalon_sc_fifo:sysid_control_slave_agent_rsp_fifo|mem[1][98]
+    Info (332115): 
+    Info (332115): Data Arrival Time  :     4.930
+    Info (332115): Data Required Time :     3.824
+    Info (332115): Slack              :     1.106 
+    Info (332115): ===================================================================
+    Info (332115): 
+Info: Analyzing Fast 1100mV 85C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (332097): The following timing edges are non-unate.  The Timing Analyzer will assume pos-unate behavior for these edges in the clock network.
+    Info (332098): From: inst|cpu|cpu|the_first_nios2_system_cpu_cpu_nios2_oci|the_first_nios2_system_cpu_cpu_nios2_ocimem|first_nios2_system_cpu_cpu_ociram_sp_ram|the_altsyncram|auto_generated|ram_block1a8|clk0  to: first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_nios2_ocimem:the_first_nios2_system_cpu_cpu_nios2_ocimem|first_nios2_system_cpu_cpu_ociram_sp_ram_module:first_nios2_system_cpu_cpu_ociram_sp_ram|altsyncram:the_altsyncram|altsyncram_qid1:auto_generated|ram_block1a8~CLOCK1_ENABLE1_0
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 10.894
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    10.894               0.000 sopc_clk 
+    Info (332119):    25.357               0.000 altera_reserved_tck 
+Info (332146): Worst-case hold slack is 0.098
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.098               0.000 sopc_clk 
+    Info (332119):     0.131               0.000 altera_reserved_tck 
+Info (332146): Worst-case recovery slack is 16.389
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    16.389               0.000 sopc_clk 
+    Info (332119):    49.823               0.000 altera_reserved_tck 
+Info (332146): Worst-case removal slack is 0.389
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.389               0.000 altera_reserved_tck 
+    Info (332119):     0.757               0.000 sopc_clk 
+Info (332146): Worst-case minimum pulse width slack is 8.478
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     8.478               0.000 sopc_clk 
+    Info (332119):    48.761               0.000 altera_reserved_tck 
+Info (332114): Report Metastability: Found 10 synchronizer chains.
+    Info (332114): Worst-Case MTBF of Design is 1e+09 years or 3.15e+16 seconds.
+    Info (332114): Typical MTBF of Design is 1e+09 years or 3.15e+16 seconds.
+
+    Info (332114): Number of Synchronizer Chains Found: 10
+    Info (332114): Shortest Synchronizer Chain: 2 Registers
+    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 0.400
+    Info (332114): Worst Case Available Settling Time: 19.283 ns
+    Info (332114): 
+    Info (332114): Worst-Case MTBF values are calculated based on the worst-case silicon characteristics, with worst-case operating conditions.
+    Info (332114):   - Under worst-case conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 79.4
+    Info (332114): Typical MTBF values are calculated based on the nominal silicon characteristics, at nominal operating conditions.
+    Info (332114):   - Under typical conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 17.8
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 10.894
+    Info (332115): -to_clock [get_clocks {sopc_clk}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is 10.894 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|first_nios2_system_mm_interconnect_0_cmd_mux_002:cmd_mux_003|saved_grant[1]
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a190~porta_address_reg10
+    Info (332115): Launch Clock : sopc_clk
+    Info (332115): Latch Clock  : sopc_clk
+    Info (332115): 
+    Info (332115): Data Arrival Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      2.021      2.021  R        clock network delay
+    Info (332115):      2.021      0.000     uTco  first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|first_nios2_system_mm_interconnect_0_cmd_mux_002:cmd_mux_003|saved_grant[1]
+    Info (332115):      2.021      0.000 FF  CELL  inst|mm_interconnect_0|cmd_mux_003|saved_grant[1]|q
+    Info (332115):      2.858      0.837 FF    IC  inst|mm_interconnect_0|cmd_mux_003|src_data[48]|dataa
+    Info (332115):      3.070      0.212 FF  CELL  inst|mm_interconnect_0|cmd_mux_003|src_data[48]|combout
+    Info (332115):     10.572      7.502 FF    IC  inst|onchip_mem|the_altsyncram|auto_generated|ram_block1a190|portaaddr[10]
+    Info (332115):     10.764      0.192 FF  CELL  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a190~porta_address_reg10
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):     20.000     20.000           latch edge time
-    Info (332115):     21.801      1.801  R        clock network delay
-    Info (332115):     21.843      0.042           clock pessimism removed
-    Info (332115):     21.673     -0.170           clock uncertainty
-    Info (332115):     21.673      0.000     uTsu  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a281~porta_address_reg7
+    Info (332115):     21.786      1.786  R        clock network delay
+    Info (332115):     21.828      0.042           clock pessimism removed
+    Info (332115):     21.658     -0.170           clock uncertainty
+    Info (332115):     21.658      0.000     uTsu  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a190~porta_address_reg10
     Info (332115): 
-    Info (332115): Data Arrival Time  :    10.631
-    Info (332115): Data Required Time :    21.673
-    Info (332115): Slack              :    11.042 
+    Info (332115): Data Arrival Time  :    10.764
+    Info (332115): Data Required Time :    21.658
+    Info (332115): Slack              :    10.894 
     Info (332115): ===================================================================
     Info (332115): 
 Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 25.357
@@ -1730,14 +1728,51 @@ Info (332115): Path #1: Setup slack is 25.357
     Info (332115): Slack              :    25.357 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.139
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.098
+    Info (332115): -to_clock [get_clocks {sopc_clk}]
+    Info (332115): -hold
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.098 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ci_multi_src1[10]
+    Info (332115): To Node      : first_nios2_system:inst|fp_mul:fp_mul_single_0|fp_mul_0002:fp_mul_inst|prodXY_uid105_prod_uid47_fpMulTest_cma_a0[0][10]
+    Info (332115): Launch Clock : sopc_clk
+    Info (332115): Latch Clock  : sopc_clk
+    Info (332115): 
+    Info (332115): Data Arrival Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      1.740      1.740  R        clock network delay
+    Info (332115):      1.740      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ci_multi_src1[10]
+    Info (332115):      1.740      0.000 RR  CELL  inst|cpu|cpu|A_ci_multi_src1[10]|q
+    Info (332115):      2.050      0.310 RR    IC  inst|fp_mul_single_0|fp_mul_inst|Mult0~mac|ax[10]
+    Info (332115):      2.099      0.049 RR  CELL  first_nios2_system:inst|fp_mul:fp_mul_single_0|fp_mul_0002:fp_mul_inst|prodXY_uid105_prod_uid47_fpMulTest_cma_a0[0][10]
+    Info (332115): 
+    Info (332115): Data Required Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      2.215      2.215  R        clock network delay
+    Info (332115):      2.001     -0.214           clock pessimism removed
+    Info (332115):      2.001      0.000           clock uncertainty
+    Info (332115):      2.001      0.000      uTh  first_nios2_system:inst|fp_mul:fp_mul_single_0|fp_mul_0002:fp_mul_inst|prodXY_uid105_prod_uid47_fpMulTest_cma_a0[0][10]
+    Info (332115): 
+    Info (332115): Data Arrival Time  :     2.099
+    Info (332115): Data Required Time :     2.001
+    Info (332115): Slack              :     0.098 
+    Info (332115): ===================================================================
+    Info (332115): 
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.131
     Info (332115): -to_clock [get_clocks {altera_reserved_tck}]
     Info (332115): -hold
     Info (332115): -stdout
-Info (332115): Path #1: Hold slack is 0.139 
+Info (332115): Path #1: Hold slack is 0.131 
     Info (332115): ===================================================================
-    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_debug_slave_wrapper:the_first_nios2_system_cpu_cpu_debug_slave_wrapper|first_nios2_system_cpu_cpu_debug_slave_tck:the_first_nios2_system_cpu_cpu_debug_slave_tck|sr[35]
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_debug_slave_wrapper:the_first_nios2_system_cpu_cpu_debug_slave_wrapper|first_nios2_system_cpu_cpu_debug_slave_tck:the_first_nios2_system_cpu_cpu_debug_slave_tck|sr[35]
+    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
     Info (332115): Launch Clock : altera_reserved_tck
     Info (332115): Latch Clock  : altera_reserved_tck
     Info (332115): 
@@ -1746,76 +1781,37 @@ Info (332115): Path #1: Hold slack is 0.139
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      1.009      1.009  R        clock network delay
-    Info (332115):      1.009      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_debug_slave_wrapper:the_first_nios2_system_cpu_cpu_debug_slave_wrapper|first_nios2_system_cpu_cpu_debug_slave_tck:the_first_nios2_system_cpu_cpu_debug_slave_tck|sr[35]
-    Info (332115):      1.009      0.000 RR  CELL  inst|cpu|cpu|the_first_nios2_system_cpu_cpu_nios2_oci|the_first_nios2_system_cpu_cpu_debug_slave_wrapper|the_first_nios2_system_cpu_cpu_debug_slave_tck|sr[35]|q
-    Info (332115):      1.240      0.231 RR    IC  inst|cpu|cpu|the_first_nios2_system_cpu_cpu_nios2_oci|the_first_nios2_system_cpu_cpu_debug_slave_wrapper|the_first_nios2_system_cpu_cpu_debug_slave_tck|sr~75|dataf
-    Info (332115):      1.266      0.026 RR  CELL  inst|cpu|cpu|the_first_nios2_system_cpu_cpu_nios2_oci|the_first_nios2_system_cpu_cpu_debug_slave_wrapper|the_first_nios2_system_cpu_cpu_debug_slave_tck|sr~75|combout
-    Info (332115):      1.266      0.000 RR    IC  inst|cpu|cpu|the_first_nios2_system_cpu_cpu_nios2_oci|the_first_nios2_system_cpu_cpu_debug_slave_wrapper|the_first_nios2_system_cpu_cpu_debug_slave_tck|sr[35]|d
-    Info (332115):      1.291      0.025 RR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_debug_slave_wrapper:the_first_nios2_system_cpu_cpu_debug_slave_wrapper|first_nios2_system_cpu_cpu_debug_slave_tck:the_first_nios2_system_cpu_cpu_debug_slave_tck|sr[35]
+    Info (332115):      0.873      0.873  R        clock network delay
+    Info (332115):      0.873      0.000     uTco  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
+    Info (332115):      0.873      0.000 RR  CELL  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state|q
+    Info (332115):      1.046      0.173 RR    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state~1|datae
+    Info (332115):      1.122      0.076 RR  CELL  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state~1|combout
+    Info (332115):      1.122      0.000 RR    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state|d
+    Info (332115):      1.147      0.025 RR  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      1.220      1.220  R        clock network delay
-    Info (332115):      1.152     -0.068           clock pessimism removed
-    Info (332115):      1.152      0.000           clock uncertainty
-    Info (332115):      1.152      0.000      uTh  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_debug_slave_wrapper:the_first_nios2_system_cpu_cpu_debug_slave_wrapper|first_nios2_system_cpu_cpu_debug_slave_tck:the_first_nios2_system_cpu_cpu_debug_slave_tck|sr[35]
+    Info (332115):      1.063      1.063  R        clock network delay
+    Info (332115):      1.016     -0.047           clock pessimism removed
+    Info (332115):      1.016      0.000           clock uncertainty
+    Info (332115):      1.016      0.000      uTh  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
     Info (332115): 
-    Info (332115): Data Arrival Time  :     1.291
-    Info (332115): Data Required Time :     1.152
-    Info (332115): Slack              :     0.139 
+    Info (332115): Data Arrival Time  :     1.147
+    Info (332115): Data Required Time :     1.016
+    Info (332115): Slack              :     0.131 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.165
-    Info (332115): -to_clock [get_clocks {sopc_clk}]
-    Info (332115): -hold
-    Info (332115): -stdout
-Info (332115): Path #1: Hold slack is 0.165 
-    Info (332115): ===================================================================
-    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_dc_wb_tag[2]
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|d_address_tag_field[2]
-    Info (332115): Launch Clock : sopc_clk
-    Info (332115): Latch Clock  : sopc_clk
-    Info (332115): 
-    Info (332115): Data Arrival Path:
-    Info (332115): 
-    Info (332115): Total (ns)  Incr (ns)     Type  Element
-    Info (332115): ==========  ========= ==  ====  ===================================
-    Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      1.760      1.760  R        clock network delay
-    Info (332115):      1.760      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_dc_wb_tag[2]
-    Info (332115):      1.760      0.000 RR  CELL  inst|cpu|cpu|A_dc_wb_tag[2]|q
-    Info (332115):      1.915      0.155 RR    IC  inst|cpu|cpu|d_address_tag_field_nxt[2]~8|dataf
-    Info (332115):      1.941      0.026 RR  CELL  inst|cpu|cpu|d_address_tag_field_nxt[2]~8|combout
-    Info (332115):      1.941      0.000 RR    IC  inst|cpu|cpu|d_address_tag_field[2]|d
-    Info (332115):      1.966      0.025 RR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|d_address_tag_field[2]
-    Info (332115): 
-    Info (332115): Data Required Path:
-    Info (332115): 
-    Info (332115): Total (ns)  Incr (ns)     Type  Element
-    Info (332115): ==========  ========= ==  ====  ===================================
-    Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      2.029      2.029  R        clock network delay
-    Info (332115):      1.801     -0.228           clock pessimism removed
-    Info (332115):      1.801      0.000           clock uncertainty
-    Info (332115):      1.801      0.000      uTh  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|d_address_tag_field[2]
-    Info (332115): 
-    Info (332115): Data Arrival Time  :     1.966
-    Info (332115): Data Required Time :     1.801
-    Info (332115): Slack              :     0.165 
-    Info (332115): ===================================================================
-    Info (332115): 
-Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 16.294
+Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 16.389
     Info (332115): -to_clock [get_clocks {sopc_clk}]
     Info (332115): -recovery
     Info (332115): -stdout
-Info (332115): Path #1: Recovery slack is 16.294 
+Info (332115): Path #1: Recovery slack is 16.389 
     Info (332115): ===================================================================
     Info (332115): From Node    : first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ctrl_dc_index_inv
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_iw[19]
     Info (332115): Launch Clock : sopc_clk
     Info (332115): Latch Clock  : sopc_clk
     Info (332115): 
@@ -1824,35 +1820,35 @@ Info (332115): Path #1: Recovery slack is 16.294
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      1.981      1.981  R        clock network delay
-    Info (332115):      1.981      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115):      1.981      0.000 FF  CELL  inst|rst_controller|r_sync_rst|q
-    Info (332115):      5.099      3.118 FF    IC  inst|cpu|cpu|A_ctrl_dc_index_inv|clrn
-    Info (332115):      5.330      0.231 FR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ctrl_dc_index_inv
+    Info (332115):      1.985      1.985  R        clock network delay
+    Info (332115):      1.985      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
+    Info (332115):      1.985      0.000 FF  CELL  inst|rst_controller|r_sync_rst|q
+    Info (332115):      4.989      3.004 FF    IC  inst|cpu|cpu|D_iw[19]|clrn
+    Info (332115):      5.220      0.231 FR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_iw[19]
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):     20.000     20.000           latch edge time
-    Info (332115):     21.752      1.752  R        clock network delay
-    Info (332115):     21.794      0.042           clock pessimism removed
-    Info (332115):     21.624     -0.170           clock uncertainty
-    Info (332115):     21.624      0.000     uTsu  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ctrl_dc_index_inv
+    Info (332115):     21.737      1.737  R        clock network delay
+    Info (332115):     21.779      0.042           clock pessimism removed
+    Info (332115):     21.609     -0.170           clock uncertainty
+    Info (332115):     21.609      0.000     uTsu  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_iw[19]
     Info (332115): 
-    Info (332115): Data Arrival Time  :     5.330
-    Info (332115): Data Required Time :    21.624
-    Info (332115): Slack              :    16.294 
+    Info (332115): Data Arrival Time  :     5.220
+    Info (332115): Data Required Time :    21.609
+    Info (332115): Slack              :    16.389 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 49.201
+Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 49.823
     Info (332115): -to_clock [get_clocks {altera_reserved_tck}]
     Info (332115): -recovery
     Info (332115): -stdout
-Info (332115): Path #1: Recovery slack is 49.201 
+Info (332115): Path #1: Recovery slack is 49.823 
     Info (332115): ===================================================================
     Info (332115): From Node    : sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|adapted_tdo
     Info (332115): Launch Clock : altera_reserved_tck
     Info (332115): Latch Clock  : altera_reserved_tck (INVERTED)
     Info (332115): 
@@ -1861,72 +1857,35 @@ Info (332115): Path #1: Recovery slack is 49.201
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      1.143      1.143  R        clock network delay
-    Info (332115):      1.143      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115):      1.143      0.000 FF  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
-    Info (332115):      1.995      0.852 FF    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate|clrn
-    Info (332115):      2.226      0.231 FR  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate
+    Info (332115):      1.093      1.093  R        clock network delay
+    Info (332115):      1.093      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
+    Info (332115):      1.093      0.000 FF  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
+    Info (332115):      1.567      0.474 FF    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|adapted_tdo|clrn
+    Info (332115):      1.798      0.231 FR  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|adapted_tdo
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):     50.000     50.000           latch edge time
-    Info (332115):     51.719      1.719  F        clock network delay
-    Info (332115):     51.737      0.018           clock pessimism removed
-    Info (332115):     51.427     -0.310           clock uncertainty
-    Info (332115):     51.427      0.000     uTsu  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate
+    Info (332115):     51.913      1.913  F        clock network delay
+    Info (332115):     51.931      0.018           clock pessimism removed
+    Info (332115):     51.621     -0.310           clock uncertainty
+    Info (332115):     51.621      0.000     uTsu  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|adapted_tdo
     Info (332115): 
-    Info (332115): Data Arrival Time  :     2.226
-    Info (332115): Data Required Time :    51.427
-    Info (332115): Slack              :    49.201 
+    Info (332115): Data Arrival Time  :     1.798
+    Info (332115): Data Required Time :    51.621
+    Info (332115): Slack              :    49.823 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 0.281
-    Info (332115): -to_clock [get_clocks {sopc_clk}]
-    Info (332115): -removal
-    Info (332115): -stdout
-Info (332115): Path #1: Removal slack is 0.281 
-    Info (332115): ===================================================================
-    Info (332115): From Node    : first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_data[1]
-    Info (332115): Launch Clock : sopc_clk
-    Info (332115): Latch Clock  : sopc_clk
-    Info (332115): 
-    Info (332115): Data Arrival Path:
-    Info (332115): 
-    Info (332115): Total (ns)  Incr (ns)     Type  Element
-    Info (332115): ==========  ========= ==  ====  ===================================
-    Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      1.728      1.728  R        clock network delay
-    Info (332115):      1.728      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115):      1.728      0.000 RR  CELL  inst|rst_controller|r_sync_rst|q
-    Info (332115):      2.268      0.540 RR    IC  inst|cpu|cpu|first_nios2_system_cpu_cpu_bht|the_altsyncram|auto_generated|ram_block1a0|clr0
-    Info (332115):      2.403      0.135 RR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_data[1]
-    Info (332115): 
-    Info (332115): Data Required Path:
-    Info (332115): 
-    Info (332115): Total (ns)  Incr (ns)     Type  Element
-    Info (332115): ==========  ========= ==  ====  ===================================
-    Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      2.164      2.164  R        clock network delay
-    Info (332115):      2.122     -0.042           clock pessimism removed
-    Info (332115):      2.122      0.000           clock uncertainty
-    Info (332115):      2.122      0.000      uTh  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_data[1]
-    Info (332115): 
-    Info (332115): Data Arrival Time  :     2.403
-    Info (332115): Data Required Time :     2.122
-    Info (332115): Slack              :     0.281 
-    Info (332115): ===================================================================
-    Info (332115): 
-Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 0.319
+Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 0.389
     Info (332115): -to_clock [get_clocks {altera_reserved_tck}]
     Info (332115): -removal
     Info (332115): -stdout
-Info (332115): Path #1: Removal slack is 0.319 
+Info (332115): Path #1: Removal slack is 0.389 
     Info (332115): ===================================================================
     Info (332115): From Node    : sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE
+    Info (332115): To Node      : sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|splitter_nodes_receive_1[3]
     Info (332115): Launch Clock : altera_reserved_tck
     Info (332115): Latch Clock  : altera_reserved_tck
     Info (332115): 
@@ -1935,77 +1894,35 @@ Info (332115): Path #1: Removal slack is 0.319
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      0.943      0.943  R        clock network delay
-    Info (332115):      0.943      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115):      0.943      0.000 RR  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
-    Info (332115):      1.408      0.465 RR    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE|clrn
-    Info (332115):      1.618      0.210 RF  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE
+    Info (332115):      0.898      0.898  R        clock network delay
+    Info (332115):      0.898      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
+    Info (332115):      0.898      0.000 RR  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
+    Info (332115):      1.411      0.513 RR    IC  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|splitter_nodes_receive_1[3]|clrn
+    Info (332115):      1.621      0.210 RF  CELL  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|splitter_nodes_receive_1[3]
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      1.317      1.317  R        clock network delay
-    Info (332115):      1.299     -0.018           clock pessimism removed
-    Info (332115):      1.299      0.000           clock uncertainty
-    Info (332115):      1.299      0.000      uTh  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE
+    Info (332115):      1.250      1.250  R        clock network delay
+    Info (332115):      1.232     -0.018           clock pessimism removed
+    Info (332115):      1.232      0.000           clock uncertainty
+    Info (332115):      1.232      0.000      uTh  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|splitter_nodes_receive_1[3]
     Info (332115): 
-    Info (332115): Data Arrival Time  :     1.618
-    Info (332115): Data Required Time :     1.299
-    Info (332115): Slack              :     0.319 
+    Info (332115): Data Arrival Time  :     1.621
+    Info (332115): Data Required Time :     1.232
+    Info (332115): Slack              :     0.389 
     Info (332115): ===================================================================
     Info (332115): 
-Info: Analyzing Fast 1100mV 0C Model
-Info (332097): The following timing edges are non-unate.  The Timing Analyzer will assume pos-unate behavior for these edges in the clock network.
-    Info (332098): From: inst|cpu|cpu|the_first_nios2_system_cpu_cpu_nios2_oci|the_first_nios2_system_cpu_cpu_nios2_ocimem|first_nios2_system_cpu_cpu_ociram_sp_ram|the_altsyncram|auto_generated|ram_block1a8|clk0  to: first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_nios2_ocimem:the_first_nios2_system_cpu_cpu_nios2_ocimem|first_nios2_system_cpu_cpu_ociram_sp_ram_module:first_nios2_system_cpu_cpu_ociram_sp_ram|altsyncram:the_altsyncram|altsyncram_qid1:auto_generated|ram_block1a8~CLOCK1_ENABLE1_0
-Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
-Info (332146): Worst-case setup slack is 12.230
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):    12.230               0.000 sopc_clk 
-    Info (332119):    25.535               0.000 altera_reserved_tck 
-Info (332146): Worst-case hold slack is 0.110
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):     0.110               0.000 altera_reserved_tck 
-    Info (332119):     0.139               0.000 sopc_clk 
-Info (332146): Worst-case recovery slack is 16.755
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):    16.755               0.000 sopc_clk 
-    Info (332119):    49.388               0.000 altera_reserved_tck 
-Info (332146): Worst-case removal slack is 0.201
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):     0.201               0.000 sopc_clk 
-    Info (332119):     0.274               0.000 altera_reserved_tck 
-Info (332146): Worst-case minimum pulse width slack is 8.431
-    Info (332119):     Slack       End Point TNS Clock 
-    Info (332119): ========= =================== =====================
-    Info (332119):     8.431               0.000 sopc_clk 
-    Info (332119):    48.759               0.000 altera_reserved_tck 
-Info (332114): Report Metastability: Found 10 synchronizer chains.
-    Info (332114): Worst-Case MTBF of Design is 1e+09 years or 3.15e+16 seconds.
-    Info (332114): Typical MTBF of Design is 1e+09 years or 3.15e+16 seconds.
-
-    Info (332114): Number of Synchronizer Chains Found: 10
-    Info (332114): Shortest Synchronizer Chain: 2 Registers
-    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 0.400
-    Info (332114): Worst Case Available Settling Time: 19.081 ns
-    Info (332114): 
-    Info (332114): Worst-Case MTBF values are calculated based on the worst-case silicon characteristics, with worst-case operating conditions.
-    Info (332114):   - Under worst-case conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 5.2
-    Info (332114): Typical MTBF values are calculated based on the nominal silicon characteristics, at nominal operating conditions.
-    Info (332114):   - Under typical conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 17.8
-Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 12.230
+Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 0.757
     Info (332115): -to_clock [get_clocks {sopc_clk}]
-    Info (332115): -setup
+    Info (332115): -removal
     Info (332115): -stdout
-Info (332115): Path #1: Setup slack is 12.230 
+Info (332115): Path #1: Removal slack is 0.757 
     Info (332115): ===================================================================
-    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|ic_fill_line[4]
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a281~porta_address_reg7
+    Info (332115): From Node    : first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|altera_avalon_sc_fifo:sysid_control_slave_agent_rsp_fifo|mem[1][98]
     Info (332115): Launch Clock : sopc_clk
     Info (332115): Latch Clock  : sopc_clk
     Info (332115): 
@@ -2014,27 +1931,106 @@ Info (332115): Path #1: Setup slack is 12.230
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      1.926      1.926  R        clock network delay
-    Info (332115):      1.926      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|ic_fill_line[4]
-    Info (332115):      1.926      0.000 FF  CELL  inst|cpu|cpu|ic_fill_line[4]|q
-    Info (332115):      3.170      1.244 FF    IC  inst|mm_interconnect_0|cmd_mux_003|src_data[45]|datac
-    Info (332115):      3.364      0.194 FF  CELL  inst|mm_interconnect_0|cmd_mux_003|src_data[45]|combout
-    Info (332115):      9.185      5.821 FF    IC  inst|onchip_mem|the_altsyncram|auto_generated|ram_block1a281|portaaddr[7]
-    Info (332115):      9.396      0.211 FF  CELL  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a281~porta_address_reg7
+    Info (332115):      1.732      1.732  R        clock network delay
+    Info (332115):      1.732      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
+    Info (332115):      1.732      0.000 RR  CELL  inst|rst_controller|r_sync_rst|q
+    Info (332115):      2.523      0.791 RR    IC  inst|mm_interconnect_0|sysid_control_slave_agent_rsp_fifo|mem[1][98]|clrn
+    Info (332115):      2.733      0.210 RF  CELL  first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|altera_avalon_sc_fifo:sysid_control_slave_agent_rsp_fifo|mem[1][98]
+    Info (332115): 
+    Info (332115): Data Required Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      2.018      2.018  R        clock network delay
+    Info (332115):      1.976     -0.042           clock pessimism removed
+    Info (332115):      1.976      0.000           clock uncertainty
+    Info (332115):      1.976      0.000      uTh  first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|altera_avalon_sc_fifo:sysid_control_slave_agent_rsp_fifo|mem[1][98]
+    Info (332115): 
+    Info (332115): Data Arrival Time  :     2.733
+    Info (332115): Data Required Time :     1.976
+    Info (332115): Slack              :     0.757 
+    Info (332115): ===================================================================
+    Info (332115): 
+Info: Analyzing Fast 1100mV 0C Model
+Info (332097): The following timing edges are non-unate.  The Timing Analyzer will assume pos-unate behavior for these edges in the clock network.
+    Info (332098): From: inst|cpu|cpu|the_first_nios2_system_cpu_cpu_nios2_oci|the_first_nios2_system_cpu_cpu_nios2_ocimem|first_nios2_system_cpu_cpu_ociram_sp_ram|the_altsyncram|auto_generated|ram_block1a8|clk0  to: first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_nios2_ocimem:the_first_nios2_system_cpu_cpu_nios2_ocimem|first_nios2_system_cpu_cpu_ociram_sp_ram_module:first_nios2_system_cpu_cpu_ociram_sp_ram|altsyncram:the_altsyncram|altsyncram_qid1:auto_generated|ram_block1a8~CLOCK1_ENABLE1_0
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 12.100
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    12.100               0.000 sopc_clk 
+    Info (332119):    25.535               0.000 altera_reserved_tck 
+Info (332146): Worst-case hold slack is 0.033
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.033               0.000 sopc_clk 
+    Info (332119):     0.105               0.000 altera_reserved_tck 
+Info (332146): Worst-case recovery slack is 16.805
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    16.805               0.000 sopc_clk 
+    Info (332119):    49.933               0.000 altera_reserved_tck 
+Info (332146): Worst-case removal slack is 0.339
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.339               0.000 altera_reserved_tck 
+    Info (332119):     0.659               0.000 sopc_clk 
+Info (332146): Worst-case minimum pulse width slack is 8.432
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     8.432               0.000 sopc_clk 
+    Info (332119):    48.738               0.000 altera_reserved_tck 
+Info (332114): Report Metastability: Found 10 synchronizer chains.
+    Info (332114): Worst-Case MTBF of Design is 1e+09 years or 3.15e+16 seconds.
+    Info (332114): Typical MTBF of Design is 1e+09 years or 3.15e+16 seconds.
+
+    Info (332114): Number of Synchronizer Chains Found: 10
+    Info (332114): Shortest Synchronizer Chain: 2 Registers
+    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 0.400
+    Info (332114): Worst Case Available Settling Time: 19.311 ns
+    Info (332114): 
+    Info (332114): Worst-Case MTBF values are calculated based on the worst-case silicon characteristics, with worst-case operating conditions.
+    Info (332114):   - Under worst-case conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 5.2
+    Info (332114): Typical MTBF values are calculated based on the nominal silicon characteristics, at nominal operating conditions.
+    Info (332114):   - Under typical conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 17.8
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 12.100
+    Info (332115): -to_clock [get_clocks {sopc_clk}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is 12.100 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|first_nios2_system_mm_interconnect_0_cmd_mux_002:cmd_mux_003|saved_grant[1]
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a190~porta_address_reg10
+    Info (332115): Launch Clock : sopc_clk
+    Info (332115): Latch Clock  : sopc_clk
+    Info (332115): 
+    Info (332115): Data Arrival Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      1.953      1.953  R        clock network delay
+    Info (332115):      1.953      0.000     uTco  first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|first_nios2_system_mm_interconnect_0_cmd_mux_002:cmd_mux_003|saved_grant[1]
+    Info (332115):      1.953      0.000 FF  CELL  inst|mm_interconnect_0|cmd_mux_003|saved_grant[1]|q
+    Info (332115):      2.672      0.719 FF    IC  inst|mm_interconnect_0|cmd_mux_003|src_data[48]|dataa
+    Info (332115):      2.883      0.211 FF  CELL  inst|mm_interconnect_0|cmd_mux_003|src_data[48]|combout
+    Info (332115):      9.321      6.438 FF    IC  inst|onchip_mem|the_altsyncram|auto_generated|ram_block1a190|portaaddr[10]
+    Info (332115):      9.511      0.190 FF  CELL  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a190~porta_address_reg10
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):     20.000     20.000           latch edge time
-    Info (332115):     21.753      1.753  R        clock network delay
-    Info (332115):     21.796      0.043           clock pessimism removed
-    Info (332115):     21.626     -0.170           clock uncertainty
-    Info (332115):     21.626      0.000     uTsu  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a281~porta_address_reg7
+    Info (332115):     21.738      1.738  R        clock network delay
+    Info (332115):     21.781      0.043           clock pessimism removed
+    Info (332115):     21.611     -0.170           clock uncertainty
+    Info (332115):     21.611      0.000     uTsu  first_nios2_system:inst|first_nios2_system_onchip_mem:onchip_mem|altsyncram:the_altsyncram|altsyncram_u2o1:auto_generated|ram_block1a190~porta_address_reg10
     Info (332115): 
-    Info (332115): Data Arrival Time  :     9.396
-    Info (332115): Data Required Time :    21.626
-    Info (332115): Slack              :    12.230 
+    Info (332115): Data Arrival Time  :     9.511
+    Info (332115): Data Required Time :    21.611
+    Info (332115): Slack              :    12.100 
     Info (332115): ===================================================================
     Info (332115): 
 Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 25.535
@@ -2074,14 +2070,51 @@ Info (332115): Path #1: Setup slack is 25.535
     Info (332115): Slack              :    25.535 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.110
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.033
+    Info (332115): -to_clock [get_clocks {sopc_clk}]
+    Info (332115): -hold
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.033 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ci_multi_src1[10]
+    Info (332115): To Node      : first_nios2_system:inst|fp_mul:fp_mul_single_0|fp_mul_0002:fp_mul_inst|prodXY_uid105_prod_uid47_fpMulTest_cma_a0[0][10]
+    Info (332115): Launch Clock : sopc_clk
+    Info (332115): Latch Clock  : sopc_clk
+    Info (332115): 
+    Info (332115): Data Arrival Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      1.676      1.676  R        clock network delay
+    Info (332115):      1.676      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ci_multi_src1[10]
+    Info (332115):      1.676      0.000 RR  CELL  inst|cpu|cpu|A_ci_multi_src1[10]|q
+    Info (332115):      1.945      0.269 RR    IC  inst|fp_mul_single_0|fp_mul_inst|Mult0~mac|ax[10]
+    Info (332115):      2.007      0.062 RR  CELL  first_nios2_system:inst|fp_mul:fp_mul_single_0|fp_mul_0002:fp_mul_inst|prodXY_uid105_prod_uid47_fpMulTest_cma_a0[0][10]
+    Info (332115): 
+    Info (332115): Data Required Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      2.189      2.189  R        clock network delay
+    Info (332115):      1.974     -0.215           clock pessimism removed
+    Info (332115):      1.974      0.000           clock uncertainty
+    Info (332115):      1.974      0.000      uTh  first_nios2_system:inst|fp_mul:fp_mul_single_0|fp_mul_0002:fp_mul_inst|prodXY_uid105_prod_uid47_fpMulTest_cma_a0[0][10]
+    Info (332115): 
+    Info (332115): Data Arrival Time  :     2.007
+    Info (332115): Data Required Time :     1.974
+    Info (332115): Slack              :     0.033 
+    Info (332115): ===================================================================
+    Info (332115): 
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.105
     Info (332115): -to_clock [get_clocks {altera_reserved_tck}]
     Info (332115): -hold
     Info (332115): -stdout
-Info (332115): Path #1: Hold slack is 0.110 
+Info (332115): Path #1: Hold slack is 0.105 
     Info (332115): ===================================================================
-    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_debug_slave_wrapper:the_first_nios2_system_cpu_cpu_debug_slave_wrapper|first_nios2_system_cpu_cpu_debug_slave_tck:the_first_nios2_system_cpu_cpu_debug_slave_tck|sr[35]
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_debug_slave_wrapper:the_first_nios2_system_cpu_cpu_debug_slave_wrapper|first_nios2_system_cpu_cpu_debug_slave_tck:the_first_nios2_system_cpu_cpu_debug_slave_tck|sr[35]
+    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
     Info (332115): Launch Clock : altera_reserved_tck
     Info (332115): Latch Clock  : altera_reserved_tck
     Info (332115): 
@@ -2090,74 +2123,37 @@ Info (332115): Path #1: Hold slack is 0.110
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      0.911      0.911  R        clock network delay
-    Info (332115):      0.911      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_debug_slave_wrapper:the_first_nios2_system_cpu_cpu_debug_slave_wrapper|first_nios2_system_cpu_cpu_debug_slave_tck:the_first_nios2_system_cpu_cpu_debug_slave_tck|sr[35]
-    Info (332115):      0.911      0.000 RR  CELL  inst|cpu|cpu|the_first_nios2_system_cpu_cpu_nios2_oci|the_first_nios2_system_cpu_cpu_debug_slave_wrapper|the_first_nios2_system_cpu_cpu_debug_slave_tck|sr[35]|q
-    Info (332115):      1.111      0.200 RR    IC  inst|cpu|cpu|the_first_nios2_system_cpu_cpu_nios2_oci|the_first_nios2_system_cpu_cpu_debug_slave_wrapper|the_first_nios2_system_cpu_cpu_debug_slave_tck|sr~75|dataf
-    Info (332115):      1.138      0.027 RR  CELL  inst|cpu|cpu|the_first_nios2_system_cpu_cpu_nios2_oci|the_first_nios2_system_cpu_cpu_debug_slave_wrapper|the_first_nios2_system_cpu_cpu_debug_slave_tck|sr~75|combout
-    Info (332115):      1.138      0.000 RR    IC  inst|cpu|cpu|the_first_nios2_system_cpu_cpu_nios2_oci|the_first_nios2_system_cpu_cpu_debug_slave_wrapper|the_first_nios2_system_cpu_cpu_debug_slave_tck|sr[35]|d
-    Info (332115):      1.162      0.024 RR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_debug_slave_wrapper:the_first_nios2_system_cpu_cpu_debug_slave_wrapper|first_nios2_system_cpu_cpu_debug_slave_tck:the_first_nios2_system_cpu_cpu_debug_slave_tck|sr[35]
+    Info (332115):      0.789      0.789  R        clock network delay
+    Info (332115):      0.789      0.000     uTco  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
+    Info (332115):      0.789      0.000 RR  CELL  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state|q
+    Info (332115):      0.939      0.150 RR    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state~1|datae
+    Info (332115):      1.011      0.072 RR  CELL  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state~1|combout
+    Info (332115):      1.011      0.000 RR    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|state|d
+    Info (332115):      1.034      0.023 RR  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      1.112      1.112  R        clock network delay
-    Info (332115):      1.052     -0.060           clock pessimism removed
-    Info (332115):      1.052      0.000           clock uncertainty
-    Info (332115):      1.052      0.000      uTh  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_nios2_oci:the_first_nios2_system_cpu_cpu_nios2_oci|first_nios2_system_cpu_cpu_debug_slave_wrapper:the_first_nios2_system_cpu_cpu_debug_slave_wrapper|first_nios2_system_cpu_cpu_debug_slave_tck:the_first_nios2_system_cpu_cpu_debug_slave_tck|sr[35]
+    Info (332115):      0.972      0.972  R        clock network delay
+    Info (332115):      0.929     -0.043           clock pessimism removed
+    Info (332115):      0.929      0.000           clock uncertainty
+    Info (332115):      0.929      0.000      uTh  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|state
     Info (332115): 
-    Info (332115): Data Arrival Time  :     1.162
-    Info (332115): Data Required Time :     1.052
-    Info (332115): Slack              :     0.110 
+    Info (332115): Data Arrival Time  :     1.034
+    Info (332115): Data Required Time :     0.929
+    Info (332115): Slack              :     0.105 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.139
-    Info (332115): -to_clock [get_clocks {sopc_clk}]
-    Info (332115): -hold
-    Info (332115): -stdout
-Info (332115): Path #1: Hold slack is 0.139 
-    Info (332115): ===================================================================
-    Info (332115): From Node    : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_mem_baddr[16]
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_dc_tag_module:first_nios2_system_cpu_cpu_dc_tag|altsyncram:the_altsyncram|altsyncram_7pi1:auto_generated|ram_block1a0~porta_datain_reg5
-    Info (332115): Launch Clock : sopc_clk
-    Info (332115): Latch Clock  : sopc_clk
-    Info (332115): 
-    Info (332115): Data Arrival Path:
-    Info (332115): 
-    Info (332115): Total (ns)  Incr (ns)     Type  Element
-    Info (332115): ==========  ========= ==  ====  ===================================
-    Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      1.694      1.694  R        clock network delay
-    Info (332115):      1.694      0.000     uTco  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_mem_baddr[16]
-    Info (332115):      1.694      0.000 RR  CELL  inst|cpu|cpu|A_mem_baddr[16]|q
-    Info (332115):      1.945      0.251 RR    IC  inst|cpu|cpu|first_nios2_system_cpu_cpu_dc_tag|the_altsyncram|auto_generated|ram_block1a0|portadatain[5]
-    Info (332115):      1.978      0.033 RR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_dc_tag_module:first_nios2_system_cpu_cpu_dc_tag|altsyncram:the_altsyncram|altsyncram_7pi1:auto_generated|ram_block1a0~porta_datain_reg5
-    Info (332115): 
-    Info (332115): Data Required Path:
-    Info (332115): 
-    Info (332115): Total (ns)  Incr (ns)     Type  Element
-    Info (332115): ==========  ========= ==  ====  ===================================
-    Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      2.068      2.068  R        clock network delay
-    Info (332115):      1.839     -0.229           clock pessimism removed
-    Info (332115):      1.839      0.000           clock uncertainty
-    Info (332115):      1.839      0.000      uTh  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|first_nios2_system_cpu_cpu_dc_tag_module:first_nios2_system_cpu_cpu_dc_tag|altsyncram:the_altsyncram|altsyncram_7pi1:auto_generated|ram_block1a0~porta_datain_reg5
-    Info (332115): 
-    Info (332115): Data Arrival Time  :     1.978
-    Info (332115): Data Required Time :     1.839
-    Info (332115): Slack              :     0.139 
-    Info (332115): ===================================================================
-    Info (332115): 
-Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 16.755
+Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 16.805
     Info (332115): -to_clock [get_clocks {sopc_clk}]
     Info (332115): -recovery
     Info (332115): -stdout
-Info (332115): Path #1: Recovery slack is 16.755 
+Info (332115): Path #1: Recovery slack is 16.805 
     Info (332115): ===================================================================
     Info (332115): From Node    : first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ctrl_dc_index_inv
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_iw[19]
     Info (332115): Launch Clock : sopc_clk
     Info (332115): Latch Clock  : sopc_clk
     Info (332115): 
@@ -2166,35 +2162,35 @@ Info (332115): Path #1: Recovery slack is 16.755
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      1.910      1.910  R        clock network delay
-    Info (332115):      1.910      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115):      1.910      0.000 FF  CELL  inst|rst_controller|r_sync_rst|q
-    Info (332115):      4.588      2.678 FF    IC  inst|cpu|cpu|A_ctrl_dc_index_inv|clrn
-    Info (332115):      4.804      0.216 FR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ctrl_dc_index_inv
+    Info (332115):      1.916      1.916  R        clock network delay
+    Info (332115):      1.916      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
+    Info (332115):      1.916      0.000 FF  CELL  inst|rst_controller|r_sync_rst|q
+    Info (332115):      4.526      2.610 FF    IC  inst|cpu|cpu|D_iw[19]|clrn
+    Info (332115):      4.742      0.216 FR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_iw[19]
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):     20.000     20.000           latch edge time
-    Info (332115):     21.686      1.686  R        clock network delay
-    Info (332115):     21.729      0.043           clock pessimism removed
-    Info (332115):     21.559     -0.170           clock uncertainty
-    Info (332115):     21.559      0.000     uTsu  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|A_ctrl_dc_index_inv
+    Info (332115):     21.674      1.674  R        clock network delay
+    Info (332115):     21.717      0.043           clock pessimism removed
+    Info (332115):     21.547     -0.170           clock uncertainty
+    Info (332115):     21.547      0.000     uTsu  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_iw[19]
     Info (332115): 
-    Info (332115): Data Arrival Time  :     4.804
-    Info (332115): Data Required Time :    21.559
-    Info (332115): Slack              :    16.755 
+    Info (332115): Data Arrival Time  :     4.742
+    Info (332115): Data Required Time :    21.547
+    Info (332115): Slack              :    16.805 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 49.388
+Info (332115): Report Timing: Found 1 recovery paths (0 violated).  Worst case slack is 49.933
     Info (332115): -to_clock [get_clocks {altera_reserved_tck}]
     Info (332115): -recovery
     Info (332115): -stdout
-Info (332115): Path #1: Recovery slack is 49.388 
+Info (332115): Path #1: Recovery slack is 49.933 
     Info (332115): ===================================================================
     Info (332115): From Node    : sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|adapted_tdo
     Info (332115): Launch Clock : altera_reserved_tck
     Info (332115): Latch Clock  : altera_reserved_tck (INVERTED)
     Info (332115): 
@@ -2203,72 +2199,35 @@ Info (332115): Path #1: Recovery slack is 49.388
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      1.045      1.045  R        clock network delay
-    Info (332115):      1.045      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115):      1.045      0.000 FF  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
-    Info (332115):      1.785      0.740 FF    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate|clrn
-    Info (332115):      2.001      0.216 FR  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate
+    Info (332115):      1.004      1.004  R        clock network delay
+    Info (332115):      1.004      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
+    Info (332115):      1.004      0.000 FF  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
+    Info (332115):      1.421      0.417 FF    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|adapted_tdo|clrn
+    Info (332115):      1.637      0.216 FR  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|adapted_tdo
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):     50.000     50.000           latch edge time
-    Info (332115):     51.682      1.682  F        clock network delay
-    Info (332115):     51.699      0.017           clock pessimism removed
-    Info (332115):     51.389     -0.310           clock uncertainty
-    Info (332115):     51.389      0.000     uTsu  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|jupdate
+    Info (332115):     51.863      1.863  F        clock network delay
+    Info (332115):     51.880      0.017           clock pessimism removed
+    Info (332115):     51.570     -0.310           clock uncertainty
+    Info (332115):     51.570      0.000     uTsu  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|adapted_tdo
     Info (332115): 
-    Info (332115): Data Arrival Time  :     2.001
-    Info (332115): Data Required Time :    51.389
-    Info (332115): Slack              :    49.388 
+    Info (332115): Data Arrival Time  :     1.637
+    Info (332115): Data Required Time :    51.570
+    Info (332115): Slack              :    49.933 
     Info (332115): ===================================================================
     Info (332115): 
-Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 0.201
-    Info (332115): -to_clock [get_clocks {sopc_clk}]
-    Info (332115): -removal
-    Info (332115): -stdout
-Info (332115): Path #1: Removal slack is 0.201 
-    Info (332115): ===================================================================
-    Info (332115): From Node    : first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_data[1]
-    Info (332115): Launch Clock : sopc_clk
-    Info (332115): Latch Clock  : sopc_clk
-    Info (332115): 
-    Info (332115): Data Arrival Path:
-    Info (332115): 
-    Info (332115): Total (ns)  Incr (ns)     Type  Element
-    Info (332115): ==========  ========= ==  ====  ===================================
-    Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      1.661      1.661  R        clock network delay
-    Info (332115):      1.661      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
-    Info (332115):      1.661      0.000 RR  CELL  inst|rst_controller|r_sync_rst|q
-    Info (332115):      2.139      0.478 RR    IC  inst|cpu|cpu|first_nios2_system_cpu_cpu_bht|the_altsyncram|auto_generated|ram_block1a0|clr0
-    Info (332115):      2.271      0.132 RR  CELL  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_data[1]
-    Info (332115): 
-    Info (332115): Data Required Path:
-    Info (332115): 
-    Info (332115): Total (ns)  Incr (ns)     Type  Element
-    Info (332115): ==========  ========= ==  ====  ===================================
-    Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      2.113      2.113  R        clock network delay
-    Info (332115):      2.070     -0.043           clock pessimism removed
-    Info (332115):      2.070      0.000           clock uncertainty
-    Info (332115):      2.070      0.000      uTh  first_nios2_system:inst|first_nios2_system_cpu:cpu|first_nios2_system_cpu_cpu:cpu|D_bht_data[1]
-    Info (332115): 
-    Info (332115): Data Arrival Time  :     2.271
-    Info (332115): Data Required Time :     2.070
-    Info (332115): Slack              :     0.201 
-    Info (332115): ===================================================================
-    Info (332115): 
-Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 0.274
+Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 0.339
     Info (332115): -to_clock [get_clocks {altera_reserved_tck}]
     Info (332115): -removal
     Info (332115): -stdout
-Info (332115): Path #1: Removal slack is 0.274 
+Info (332115): Path #1: Removal slack is 0.339 
     Info (332115): ===================================================================
     Info (332115): From Node    : sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE
+    Info (332115): To Node      : sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|splitter_nodes_receive_1[3]
     Info (332115): Launch Clock : altera_reserved_tck
     Info (332115): Latch Clock  : altera_reserved_tck
     Info (332115): 
@@ -2277,33 +2236,70 @@ Info (332115): Path #1: Removal slack is 0.274
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           launch edge time
-    Info (332115):      0.853      0.853  R        clock network delay
-    Info (332115):      0.853      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
-    Info (332115):      0.853      0.000 RR  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
-    Info (332115):      1.266      0.413 RR    IC  inst|jtag_uart|first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE|clrn
-    Info (332115):      1.462      0.196 RF  CELL  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE
+    Info (332115):      0.816      0.816  R        clock network delay
+    Info (332115):      0.816      0.000     uTco  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|alt_sld_fab_alt_sld_fab_sldfabric:sldfabric|sld_jtag_hub:\jtag_hub_gen:real_sld_jtag_hub|clr_reg
+    Info (332115):      0.816      0.000 RR  CELL  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|sldfabric|\jtag_hub_gen:real_sld_jtag_hub|clr_reg|q
+    Info (332115):      1.271      0.455 RR    IC  auto_hub|\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|instrumentation_fabric|alt_sld_fab|splitter_nodes_receive_1[3]|clrn
+    Info (332115):      1.467      0.196 RF  CELL  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|splitter_nodes_receive_1[3]
     Info (332115): 
     Info (332115): Data Required Path:
     Info (332115): 
     Info (332115): Total (ns)  Incr (ns)     Type  Element
     Info (332115): ==========  ========= ==  ====  ===================================
     Info (332115):      0.000      0.000           latch edge time
-    Info (332115):      1.206      1.206  R        clock network delay
-    Info (332115):      1.188     -0.018           clock pessimism removed
-    Info (332115):      1.188      0.000           clock uncertainty
-    Info (332115):      1.188      0.000      uTh  first_nios2_system:inst|first_nios2_system_jtag_uart:jtag_uart|alt_jtag_atlantic:first_nios2_system_jtag_uart_alt_jtag_atlantic|read~DUPLICATE
+    Info (332115):      1.146      1.146  R        clock network delay
+    Info (332115):      1.128     -0.018           clock pessimism removed
+    Info (332115):      1.128      0.000           clock uncertainty
+    Info (332115):      1.128      0.000      uTh  sld_hub:auto_hub|alt_sld_fab_with_jtag_input:\instrumentation_fabric_with_node_gen:fabric_gen_new_way:with_jtag_input_gen:instrumentation_fabric|alt_sld_fab:instrumentation_fabric|alt_sld_fab_alt_sld_fab:alt_sld_fab|splitter_nodes_receive_1[3]
     Info (332115): 
-    Info (332115): Data Arrival Time  :     1.462
-    Info (332115): Data Required Time :     1.188
-    Info (332115): Slack              :     0.274 
+    Info (332115): Data Arrival Time  :     1.467
+    Info (332115): Data Required Time :     1.128
+    Info (332115): Slack              :     0.339 
+    Info (332115): ===================================================================
+    Info (332115): 
+Info (332115): Report Timing: Found 1 removal paths (0 violated).  Worst case slack is 0.659
+    Info (332115): -to_clock [get_clocks {sopc_clk}]
+    Info (332115): -removal
+    Info (332115): -stdout
+Info (332115): Path #1: Removal slack is 0.659 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
+    Info (332115): To Node      : first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|altera_avalon_sc_fifo:sysid_control_slave_agent_rsp_fifo|mem[1][98]
+    Info (332115): Launch Clock : sopc_clk
+    Info (332115): Latch Clock  : sopc_clk
+    Info (332115): 
+    Info (332115): Data Arrival Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      1.667      1.667  R        clock network delay
+    Info (332115):      1.667      0.000     uTco  first_nios2_system:inst|altera_reset_controller:rst_controller|r_sync_rst
+    Info (332115):      1.667      0.000 RR  CELL  inst|rst_controller|r_sync_rst|q
+    Info (332115):      2.369      0.702 RR    IC  inst|mm_interconnect_0|sysid_control_slave_agent_rsp_fifo|mem[1][98]|clrn
+    Info (332115):      2.565      0.196 RF  CELL  first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|altera_avalon_sc_fifo:sysid_control_slave_agent_rsp_fifo|mem[1][98]
+    Info (332115): 
+    Info (332115): Data Required Path:
+    Info (332115): 
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      1.949      1.949  R        clock network delay
+    Info (332115):      1.906     -0.043           clock pessimism removed
+    Info (332115):      1.906      0.000           clock uncertainty
+    Info (332115):      1.906      0.000      uTh  first_nios2_system:inst|first_nios2_system_mm_interconnect_0:mm_interconnect_0|altera_avalon_sc_fifo:sysid_control_slave_agent_rsp_fifo|mem[1][98]
+    Info (332115): 
+    Info (332115): Data Arrival Time  :     2.565
+    Info (332115): Data Required Time :     1.906
+    Info (332115): Slack              :     0.659 
     Info (332115): ===================================================================
     Info (332115): 
 Info (332101): Design is fully constrained for setup requirements
 Info (332101): Design is fully constrained for hold requirements
 Info: Quartus Prime Timing Analyzer was successful. 0 errors, 2 warnings
-    Info: Peak virtual memory: 5536 megabytes
-    Info: Processing ended: Tue Jan 20 16:55:08 2026
-    Info: Elapsed time: 00:00:12
-    Info: Total CPU time (on all processors): 00:00:35
+    Info: Peak virtual memory: 5577 megabytes
+    Info: Processing ended: Sat Mar  7 15:20:42 2026
+    Info: Elapsed time: 00:00:13
+    Info: Total CPU time (on all processors): 00:00:39
 
 
